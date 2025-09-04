@@ -1,0 +1,3001 @@
+customer_id,signup_date,segment,city,region
+1,2025-06-05,new,Pau,Nouvelle-Aquitaine
+2,2025-06-23,repeat,Perpignan,Occitanie
+3,2025-04-10,new,Blois,Centre-Val de Loire
+4,2025-03-26,repeat,Nantes,Pays de la Loire
+5,2025-02-24,new,Tourcoing,Hauts-de-France
+6,2024-08-05,repeat,Bordeaux,Nouvelle-Aquitaine
+7,2024-06-24,repeat,Lorient,Bretagne
+8,2025-02-28,repeat,Avignon,Provence-Alpes-Côte d'Azur
+9,2025-03-15,repeat,Pau,Nouvelle-Aquitaine
+10,2024-06-19,repeat,Tours,Centre-Val de Loire
+11,2025-06-01,new,Blois,Centre-Val de Loire
+12,2024-07-06,new,Le Mans,Pays de la Loire
+13,2024-09-21,new,Tourcoing,Hauts-de-France
+14,2025-02-20,repeat,Montpellier,Occitanie
+15,2024-08-06,repeat,Angers,Pays de la Loire
+16,2024-06-22,repeat,Nantes,Pays de la Loire
+17,2024-10-09,new,Avignon,Provence-Alpes-Côte d'Azur
+18,2025-03-29,repeat,Nancy,Grand Est
+19,2024-11-10,repeat,Lille,Hauts-de-France
+20,2025-02-13,new,Annecy,Auvergne-Rhône-Alpes
+21,2025-01-15,new,Saint-Nazaire,Pays de la Loire
+22,2024-06-09,new,Nevers,Bourgogne-Franche-Comté
+23,2025-06-25,repeat,Nancy,Grand Est
+24,2024-06-17,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+25,2025-06-17,new,Besançon,Bourgogne-Franche-Comté
+26,2025-01-03,repeat,Roubaix,Hauts-de-France
+27,2025-06-15,new,Paris,Île-de-France
+28,2024-07-16,repeat,Mâcon,Bourgogne-Franche-Comté
+29,2024-12-11,repeat,Lorient,Bretagne
+30,2024-08-06,repeat,Reims,Grand Est
+31,2024-06-21,new,Dijon,Bourgogne-Franche-Comté
+32,2025-01-30,repeat,Caen,Normandie
+33,2024-08-21,repeat,Boulogne-Billancourt,Île-de-France
+34,2025-01-18,new,Bourges,Centre-Val de Loire
+35,2024-07-15,new,Blois,Centre-Val de Loire
+36,2024-10-09,repeat,Vannes,Bretagne
+37,2025-04-04,repeat,Besançon,Bourgogne-Franche-Comté
+38,2024-11-20,repeat,Besançon,Bourgogne-Franche-Comté
+39,2025-02-03,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+40,2025-02-11,repeat,Dijon,Bourgogne-Franche-Comté
+41,2025-04-29,new,La Rochelle,Nouvelle-Aquitaine
+42,2024-10-07,new,Montpellier,Occitanie
+43,2025-02-26,repeat,Évreux,Normandie
+44,2025-06-14,repeat,Nice,Provence-Alpes-Côte d'Azur
+45,2025-03-15,repeat,Dunkerque,Hauts-de-France
+46,2024-12-11,repeat,Toulon,Provence-Alpes-Côte d'Azur
+47,2025-02-04,repeat,Limoges,Nouvelle-Aquitaine
+48,2025-03-19,repeat,Dunkerque,Hauts-de-France
+49,2025-01-28,repeat,Rouen,Normandie
+50,2024-06-07,repeat,Poitiers,Nouvelle-Aquitaine
+51,2024-08-16,new,Grenoble,Auvergne-Rhône-Alpes
+52,2025-04-16,repeat,Toulouse,Occitanie
+53,2024-09-16,new,Évreux,Normandie
+54,2025-03-16,repeat,Belfort,Bourgogne-Franche-Comté
+55,2024-10-25,repeat,Lyon,Auvergne-Rhône-Alpes
+56,2024-12-23,repeat,Vannes,Bretagne
+57,2024-06-27,repeat,Rouen,Normandie
+58,2024-08-11,new,Rennes,Bretagne
+59,2025-06-13,new,Amiens,Hauts-de-France
+60,2025-05-17,repeat,Annecy,Auvergne-Rhône-Alpes
+61,2025-02-12,repeat,Perpignan,Occitanie
+62,2024-11-29,new,Besançon,Bourgogne-Franche-Comté
+63,2025-02-22,repeat,Dijon,Bourgogne-Franche-Comté
+64,2025-01-30,repeat,Bordeaux,Nouvelle-Aquitaine
+65,2025-01-11,repeat,Dijon,Bourgogne-Franche-Comté
+66,2024-06-24,new,Cholet,Pays de la Loire
+67,2025-02-05,repeat,Avignon,Provence-Alpes-Côte d'Azur
+68,2025-03-30,repeat,Boulogne-Billancourt,Île-de-France
+69,2025-06-27,repeat,Perpignan,Occitanie
+70,2024-06-05,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+71,2025-03-15,repeat,Le Mans,Pays de la Loire
+72,2025-01-12,repeat,Toulouse,Occitanie
+73,2024-11-19,new,Lyon,Auvergne-Rhône-Alpes
+74,2024-07-21,new,Strasbourg,Grand Est
+75,2024-11-09,new,Reims,Grand Est
+76,2024-10-18,new,Brest,Bretagne
+77,2024-09-28,repeat,Toulouse,Occitanie
+78,2025-03-15,repeat,Reims,Grand Est
+79,2025-03-04,repeat,Annecy,Auvergne-Rhône-Alpes
+80,2025-01-19,new,Vannes,Bretagne
+81,2025-06-05,repeat,Besançon,Bourgogne-Franche-Comté
+82,2024-10-16,new,Lyon,Auvergne-Rhône-Alpes
+83,2024-09-05,new,Brest,Bretagne
+84,2025-02-14,new,Montpellier,Occitanie
+85,2024-08-18,repeat,Angers,Pays de la Loire
+86,2024-10-03,new,Poitiers,Nouvelle-Aquitaine
+87,2024-08-28,repeat,Mâcon,Bourgogne-Franche-Comté
+88,2024-06-28,new,Cherbourg,Normandie
+89,2025-04-23,repeat,Saint-Nazaire,Pays de la Loire
+90,2024-09-09,repeat,Roubaix,Hauts-de-France
+91,2024-12-04,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+92,2024-06-18,repeat,Roubaix,Hauts-de-France
+93,2025-03-03,repeat,Le Mans,Pays de la Loire
+94,2024-10-09,repeat,Rennes,Bretagne
+95,2025-03-21,repeat,Évreux,Normandie
+96,2024-11-10,new,Belfort,Bourgogne-Franche-Comté
+97,2024-08-17,new,Besançon,Bourgogne-Franche-Comté
+98,2024-12-20,new,Belfort,Bourgogne-Franche-Comté
+99,2024-07-22,repeat,Cherbourg,Normandie
+100,2024-11-21,repeat,Montreuil,Île-de-France
+101,2024-10-04,repeat,Cherbourg,Normandie
+102,2025-05-26,repeat,Pau,Nouvelle-Aquitaine
+103,2024-06-25,repeat,Caen,Normandie
+104,2025-03-01,repeat,Cholet,Pays de la Loire
+105,2024-08-12,repeat,Paris,Île-de-France
+106,2024-10-04,new,Besançon,Bourgogne-Franche-Comté
+107,2024-11-11,repeat,Saint-Nazaire,Pays de la Loire
+108,2025-05-24,new,Angers,Pays de la Loire
+109,2024-09-04,repeat,Orléans,Centre-Val de Loire
+110,2024-07-06,new,Nice,Provence-Alpes-Côte d'Azur
+111,2024-10-04,repeat,Paris,Île-de-France
+112,2024-07-12,repeat,Le Mans,Pays de la Loire
+113,2024-07-21,new,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+114,2025-01-13,new,Marseille,Provence-Alpes-Côte d'Azur
+115,2024-06-24,repeat,Boulogne-Billancourt,Île-de-France
+116,2024-06-13,repeat,Blois,Centre-Val de Loire
+117,2025-03-09,repeat,Roubaix,Hauts-de-France
+118,2024-10-21,repeat,Lorient,Bretagne
+119,2024-07-20,new,Bordeaux,Nouvelle-Aquitaine
+120,2024-09-08,repeat,Quimper,Bretagne
+121,2025-02-08,repeat,Le Havre,Normandie
+122,2024-09-17,repeat,Nevers,Bourgogne-Franche-Comté
+123,2024-12-12,new,Poitiers,Nouvelle-Aquitaine
+124,2024-07-18,repeat,Évreux,Normandie
+125,2025-01-18,repeat,Le Mans,Pays de la Loire
+126,2024-10-03,repeat,Nevers,Bourgogne-Franche-Comté
+127,2025-02-03,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+128,2025-04-15,repeat,Boulogne-Billancourt,Île-de-France
+129,2025-01-27,repeat,Pau,Nouvelle-Aquitaine
+130,2024-09-25,new,Pau,Nouvelle-Aquitaine
+131,2024-09-09,repeat,Nantes,Pays de la Loire
+132,2024-10-08,repeat,Tourcoing,Hauts-de-France
+133,2024-08-04,new,Avignon,Provence-Alpes-Côte d'Azur
+134,2024-08-11,repeat,Mâcon,Bourgogne-Franche-Comté
+135,2025-04-08,repeat,Nantes,Pays de la Loire
+136,2024-10-30,new,Reims,Grand Est
+137,2024-11-19,repeat,Tours,Centre-Val de Loire
+138,2025-01-21,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+139,2025-01-19,new,Argenteuil,Île-de-France
+140,2024-06-27,new,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+141,2025-04-24,repeat,Amiens,Hauts-de-France
+142,2024-08-09,repeat,Toulon,Provence-Alpes-Côte d'Azur
+143,2025-03-12,new,Montreuil,Île-de-France
+144,2025-04-01,repeat,Roubaix,Hauts-de-France
+145,2025-03-09,repeat,Quimper,Bretagne
+146,2025-01-15,repeat,Limoges,Nouvelle-Aquitaine
+147,2024-06-06,repeat,Poitiers,Nouvelle-Aquitaine
+148,2024-10-20,repeat,Orléans,Centre-Val de Loire
+149,2025-01-25,repeat,Cherbourg,Normandie
+150,2024-10-31,new,Rennes,Bretagne
+151,2025-05-07,repeat,Vannes,Bretagne
+152,2024-09-30,repeat,Belfort,Bourgogne-Franche-Comté
+153,2024-09-24,new,Toulon,Provence-Alpes-Côte d'Azur
+154,2024-09-13,repeat,La Rochelle,Nouvelle-Aquitaine
+155,2024-10-10,repeat,Argenteuil,Île-de-France
+156,2025-01-06,repeat,Nîmes,Occitanie
+157,2025-03-06,repeat,Toulouse,Occitanie
+158,2025-02-17,new,Tourcoing,Hauts-de-France
+159,2025-04-15,repeat,Poitiers,Nouvelle-Aquitaine
+160,2025-05-16,repeat,Bordeaux,Nouvelle-Aquitaine
+161,2025-04-18,new,Chartres,Centre-Val de Loire
+162,2024-06-08,repeat,Béziers,Occitanie
+163,2025-03-17,repeat,La Rochelle,Nouvelle-Aquitaine
+164,2024-08-22,new,Chartres,Centre-Val de Loire
+165,2024-07-23,repeat,Nice,Provence-Alpes-Côte d'Azur
+166,2025-02-07,new,Nancy,Grand Est
+167,2024-10-04,new,Belfort,Bourgogne-Franche-Comté
+168,2024-06-23,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+169,2024-07-25,new,Quimper,Bretagne
+170,2024-06-01,repeat,Caen,Normandie
+171,2025-05-22,new,Dunkerque,Hauts-de-France
+172,2024-06-10,repeat,Strasbourg,Grand Est
+173,2024-08-22,new,Nevers,Bourgogne-Franche-Comté
+174,2024-11-12,repeat,Dijon,Bourgogne-Franche-Comté
+175,2024-10-19,repeat,Belfort,Bourgogne-Franche-Comté
+176,2025-05-26,repeat,Dijon,Bourgogne-Franche-Comté
+177,2024-06-16,new,Perpignan,Occitanie
+178,2024-12-19,repeat,Tours,Centre-Val de Loire
+179,2025-02-24,new,Brest,Bretagne
+180,2025-06-03,repeat,La Rochelle,Nouvelle-Aquitaine
+181,2025-01-31,repeat,Nevers,Bourgogne-Franche-Comté
+182,2025-04-13,repeat,Évreux,Normandie
+183,2024-07-03,repeat,Pau,Nouvelle-Aquitaine
+184,2024-10-31,repeat,Montreuil,Île-de-France
+185,2024-10-26,repeat,Paris,Île-de-France
+186,2025-05-16,repeat,Cherbourg,Normandie
+187,2024-07-30,repeat,Tours,Centre-Val de Loire
+188,2024-07-30,repeat,Caen,Normandie
+189,2024-10-08,repeat,Perpignan,Occitanie
+190,2024-06-22,new,Cherbourg,Normandie
+191,2024-08-11,repeat,Marseille,Provence-Alpes-Côte d'Azur
+192,2025-06-16,repeat,Poitiers,Nouvelle-Aquitaine
+193,2024-11-16,repeat,Reims,Grand Est
+194,2025-02-05,repeat,Saint-Nazaire,Pays de la Loire
+195,2025-03-14,new,Blois,Centre-Val de Loire
+196,2024-10-23,repeat,Rouen,Normandie
+197,2024-07-29,repeat,Dunkerque,Hauts-de-France
+198,2024-08-21,repeat,Boulogne-Billancourt,Île-de-France
+199,2024-10-02,repeat,Toulon,Provence-Alpes-Côte d'Azur
+200,2025-02-06,repeat,Lorient,Bretagne
+201,2024-11-04,new,Belfort,Bourgogne-Franche-Comté
+202,2024-06-03,repeat,Angers,Pays de la Loire
+203,2024-12-24,new,Chartres,Centre-Val de Loire
+204,2025-05-30,new,Nancy,Grand Est
+205,2025-04-16,repeat,Angers,Pays de la Loire
+206,2025-04-22,new,Rouen,Normandie
+207,2025-04-10,repeat,Béziers,Occitanie
+208,2024-10-06,repeat,Saint-Denis,Île-de-France
+209,2025-03-29,repeat,Argenteuil,Île-de-France
+210,2024-07-27,repeat,Brest,Bretagne
+211,2025-02-15,repeat,Toulouse,Occitanie
+212,2025-02-08,repeat,Nevers,Bourgogne-Franche-Comté
+213,2024-06-11,repeat,Limoges,Nouvelle-Aquitaine
+214,2025-04-07,new,Saint-Étienne,Auvergne-Rhône-Alpes
+215,2025-05-22,repeat,Toulon,Provence-Alpes-Côte d'Azur
+216,2024-09-14,repeat,Paris,Île-de-France
+217,2025-04-17,repeat,Lille,Hauts-de-France
+218,2024-07-03,new,Montreuil,Île-de-France
+219,2025-01-23,repeat,Saint-Nazaire,Pays de la Loire
+220,2024-12-09,new,Saint-Denis,Île-de-France
+221,2025-01-02,repeat,Bourges,Centre-Val de Loire
+222,2025-05-31,repeat,Saint-Denis,Île-de-France
+223,2025-05-10,new,Lyon,Auvergne-Rhône-Alpes
+224,2025-04-06,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+225,2024-09-16,new,Mâcon,Bourgogne-Franche-Comté
+226,2025-05-26,repeat,Reims,Grand Est
+227,2024-07-09,new,Limoges,Nouvelle-Aquitaine
+228,2025-05-03,repeat,Roubaix,Hauts-de-France
+229,2024-10-08,repeat,Argenteuil,Île-de-France
+230,2024-06-22,new,Paris,Île-de-France
+231,2025-02-19,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+232,2024-08-31,new,Villeurbanne,Auvergne-Rhône-Alpes
+233,2024-09-04,repeat,Lille,Hauts-de-France
+234,2024-09-29,new,Nevers,Bourgogne-Franche-Comté
+235,2024-06-26,repeat,Lorient,Bretagne
+236,2024-08-09,repeat,Reims,Grand Est
+237,2024-06-03,repeat,Bordeaux,Nouvelle-Aquitaine
+238,2024-11-23,repeat,Béziers,Occitanie
+239,2024-07-04,repeat,Poitiers,Nouvelle-Aquitaine
+240,2025-02-24,new,Orléans,Centre-Val de Loire
+241,2024-09-01,new,Cholet,Pays de la Loire
+242,2025-06-07,repeat,Chartres,Centre-Val de Loire
+243,2025-05-10,repeat,Argenteuil,Île-de-France
+244,2024-09-23,repeat,Nancy,Grand Est
+245,2025-04-05,new,Saint-Nazaire,Pays de la Loire
+246,2025-04-13,repeat,Lille,Hauts-de-France
+247,2025-06-24,new,Toulouse,Occitanie
+248,2025-01-22,repeat,Grenoble,Auvergne-Rhône-Alpes
+249,2024-07-03,repeat,Nancy,Grand Est
+250,2025-02-10,new,Mulhouse,Grand Est
+251,2025-02-02,repeat,Tours,Centre-Val de Loire
+252,2025-02-07,repeat,Saint-Denis,Île-de-France
+253,2024-09-30,repeat,Rouen,Normandie
+254,2025-05-05,new,Nevers,Bourgogne-Franche-Comté
+255,2025-06-14,repeat,Bourges,Centre-Val de Loire
+256,2024-08-25,repeat,Metz,Grand Est
+257,2024-07-05,repeat,Toulon,Provence-Alpes-Côte d'Azur
+258,2024-08-16,repeat,Montpellier,Occitanie
+259,2025-04-20,new,Belfort,Bourgogne-Franche-Comté
+260,2025-02-22,new,Chartres,Centre-Val de Loire
+261,2025-02-06,repeat,Nîmes,Occitanie
+262,2024-11-06,new,Toulon,Provence-Alpes-Côte d'Azur
+263,2025-01-14,repeat,Quimper,Bretagne
+264,2024-09-30,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+265,2024-12-06,repeat,Marseille,Provence-Alpes-Côte d'Azur
+266,2025-04-09,new,Toulouse,Occitanie
+267,2025-06-22,new,Limoges,Nouvelle-Aquitaine
+268,2025-06-03,repeat,Toulouse,Occitanie
+269,2025-06-03,new,Caen,Normandie
+270,2024-11-06,repeat,Saint-Denis,Île-de-France
+271,2024-12-02,repeat,Le Mans,Pays de la Loire
+272,2025-03-06,repeat,Limoges,Nouvelle-Aquitaine
+273,2025-05-30,repeat,Grenoble,Auvergne-Rhône-Alpes
+274,2024-07-26,new,Nantes,Pays de la Loire
+275,2024-09-28,new,Argenteuil,Île-de-France
+276,2024-07-25,repeat,Blois,Centre-Val de Loire
+277,2025-01-28,repeat,Mâcon,Bourgogne-Franche-Comté
+278,2024-09-29,repeat,Rouen,Normandie
+279,2024-10-07,repeat,Caen,Normandie
+280,2024-06-28,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+281,2024-10-16,new,Bordeaux,Nouvelle-Aquitaine
+282,2025-05-06,new,Lorient,Bretagne
+283,2024-08-31,repeat,Toulon,Provence-Alpes-Côte d'Azur
+284,2025-03-01,new,Pau,Nouvelle-Aquitaine
+285,2025-02-04,repeat,Mâcon,Bourgogne-Franche-Comté
+286,2025-05-07,repeat,Vannes,Bretagne
+287,2024-07-23,repeat,Cherbourg,Normandie
+288,2025-06-21,repeat,Toulouse,Occitanie
+289,2025-01-16,new,Dijon,Bourgogne-Franche-Comté
+290,2025-06-28,new,Paris,Île-de-France
+291,2025-05-26,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+292,2024-08-27,repeat,Paris,Île-de-France
+293,2024-06-23,repeat,Nevers,Bourgogne-Franche-Comté
+294,2024-09-09,repeat,Dunkerque,Hauts-de-France
+295,2024-12-25,new,Roubaix,Hauts-de-France
+296,2024-08-07,repeat,Orléans,Centre-Val de Loire
+297,2024-08-05,repeat,Poitiers,Nouvelle-Aquitaine
+298,2024-11-30,new,Rouen,Normandie
+299,2024-06-14,repeat,Cherbourg,Normandie
+300,2024-07-19,repeat,Toulon,Provence-Alpes-Côte d'Azur
+301,2024-11-11,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+302,2024-06-25,new,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+303,2024-11-04,repeat,Montpellier,Occitanie
+304,2024-12-04,new,Nantes,Pays de la Loire
+305,2024-11-25,new,Mulhouse,Grand Est
+306,2025-05-09,repeat,Nantes,Pays de la Loire
+307,2024-12-26,repeat,Montreuil,Île-de-France
+308,2024-12-02,repeat,Nantes,Pays de la Loire
+309,2024-11-09,new,Perpignan,Occitanie
+310,2025-04-19,new,Bourges,Centre-Val de Loire
+311,2025-05-19,repeat,Saint-Denis,Île-de-France
+312,2025-05-03,new,Angers,Pays de la Loire
+313,2025-02-21,new,Béziers,Occitanie
+314,2024-07-25,new,Mulhouse,Grand Est
+315,2024-09-18,repeat,Cholet,Pays de la Loire
+316,2024-06-19,new,Perpignan,Occitanie
+317,2025-06-02,repeat,Avignon,Provence-Alpes-Côte d'Azur
+318,2025-02-16,new,Caen,Normandie
+319,2025-03-22,new,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+320,2024-10-01,repeat,Rouen,Normandie
+321,2025-04-30,new,Annecy,Auvergne-Rhône-Alpes
+322,2024-09-11,repeat,Annecy,Auvergne-Rhône-Alpes
+323,2024-06-01,new,Lyon,Auvergne-Rhône-Alpes
+324,2024-10-27,repeat,Mulhouse,Grand Est
+325,2025-01-11,new,Marseille,Provence-Alpes-Côte d'Azur
+326,2024-12-06,new,Cherbourg,Normandie
+327,2025-05-06,repeat,Nîmes,Occitanie
+328,2024-07-12,repeat,Paris,Île-de-France
+329,2025-01-05,new,Montpellier,Occitanie
+330,2024-12-20,repeat,Paris,Île-de-France
+331,2024-09-19,repeat,Dunkerque,Hauts-de-France
+332,2025-04-20,repeat,Perpignan,Occitanie
+333,2025-03-24,repeat,Saint-Nazaire,Pays de la Loire
+334,2025-03-16,new,Nantes,Pays de la Loire
+335,2025-05-12,repeat,Poitiers,Nouvelle-Aquitaine
+336,2025-03-12,repeat,Nice,Provence-Alpes-Côte d'Azur
+337,2024-08-31,new,Argenteuil,Île-de-France
+338,2025-03-05,repeat,Montreuil,Île-de-France
+339,2024-09-30,repeat,Mâcon,Bourgogne-Franche-Comté
+340,2024-09-04,repeat,Bourges,Centre-Val de Loire
+341,2024-06-29,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+342,2025-03-21,repeat,Strasbourg,Grand Est
+343,2025-03-08,new,La Rochelle,Nouvelle-Aquitaine
+344,2024-09-01,repeat,Metz,Grand Est
+345,2025-03-23,new,Nancy,Grand Est
+346,2025-05-28,repeat,Nancy,Grand Est
+347,2024-07-13,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+348,2024-08-31,repeat,Nancy,Grand Est
+349,2025-03-23,repeat,Saint-Nazaire,Pays de la Loire
+350,2024-09-17,new,Chartres,Centre-Val de Loire
+351,2025-02-02,new,Bourges,Centre-Val de Loire
+352,2024-07-02,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+353,2024-11-26,new,Amiens,Hauts-de-France
+354,2025-03-19,repeat,Boulogne-Billancourt,Île-de-France
+355,2025-02-26,repeat,Nevers,Bourgogne-Franche-Comté
+356,2025-04-18,repeat,Paris,Île-de-France
+357,2025-05-12,repeat,Lille,Hauts-de-France
+358,2025-04-01,repeat,Dijon,Bourgogne-Franche-Comté
+359,2025-02-20,repeat,Nice,Provence-Alpes-Côte d'Azur
+360,2024-06-13,repeat,Toulouse,Occitanie
+361,2024-12-28,repeat,Avignon,Provence-Alpes-Côte d'Azur
+362,2024-06-15,repeat,Argenteuil,Île-de-France
+363,2025-04-15,new,Boulogne-Billancourt,Île-de-France
+364,2024-10-05,new,Nevers,Bourgogne-Franche-Comté
+365,2025-01-08,repeat,Nevers,Bourgogne-Franche-Comté
+366,2024-09-19,repeat,Tourcoing,Hauts-de-France
+367,2025-04-05,repeat,Reims,Grand Est
+368,2025-05-16,repeat,Marseille,Provence-Alpes-Côte d'Azur
+369,2024-11-05,repeat,Dijon,Bourgogne-Franche-Comté
+370,2025-05-06,repeat,Évreux,Normandie
+371,2024-09-14,repeat,Dunkerque,Hauts-de-France
+372,2024-12-28,repeat,Nantes,Pays de la Loire
+373,2025-05-05,new,Saint-Denis,Île-de-France
+374,2024-10-07,repeat,Roubaix,Hauts-de-France
+375,2025-06-11,repeat,Avignon,Provence-Alpes-Côte d'Azur
+376,2024-07-19,new,Belfort,Bourgogne-Franche-Comté
+377,2024-06-08,repeat,Paris,Île-de-France
+378,2025-05-23,new,Béziers,Occitanie
+379,2024-06-28,repeat,Dunkerque,Hauts-de-France
+380,2025-06-26,repeat,Bordeaux,Nouvelle-Aquitaine
+381,2025-06-10,repeat,Paris,Île-de-France
+382,2024-07-24,repeat,Toulon,Provence-Alpes-Côte d'Azur
+383,2024-12-29,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+384,2024-08-12,repeat,Cherbourg,Normandie
+385,2024-11-16,new,Rennes,Bretagne
+386,2024-06-25,repeat,Reims,Grand Est
+387,2024-08-28,new,Vannes,Bretagne
+388,2024-10-22,new,Avignon,Provence-Alpes-Côte d'Azur
+389,2024-11-20,repeat,Nantes,Pays de la Loire
+390,2025-06-21,repeat,Angers,Pays de la Loire
+391,2025-04-15,repeat,Grenoble,Auvergne-Rhône-Alpes
+392,2025-03-18,repeat,Strasbourg,Grand Est
+393,2024-12-29,repeat,Bordeaux,Nouvelle-Aquitaine
+394,2025-04-27,new,Annecy,Auvergne-Rhône-Alpes
+395,2024-10-12,repeat,Orléans,Centre-Val de Loire
+396,2025-03-07,repeat,Rennes,Bretagne
+397,2025-06-27,repeat,Lyon,Auvergne-Rhône-Alpes
+398,2024-10-02,new,Vannes,Bretagne
+399,2025-02-21,new,Saint-Denis,Île-de-France
+400,2025-04-29,repeat,Le Mans,Pays de la Loire
+401,2025-05-27,repeat,Paris,Île-de-France
+402,2025-03-10,new,Évreux,Normandie
+403,2024-09-20,new,Bourges,Centre-Val de Loire
+404,2024-10-07,repeat,Metz,Grand Est
+405,2024-06-09,repeat,Poitiers,Nouvelle-Aquitaine
+406,2025-03-27,repeat,Vannes,Bretagne
+407,2024-06-17,new,La Rochelle,Nouvelle-Aquitaine
+408,2025-05-07,repeat,Rennes,Bretagne
+409,2024-07-17,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+410,2024-08-07,new,Grenoble,Auvergne-Rhône-Alpes
+411,2024-12-05,repeat,Cherbourg,Normandie
+412,2025-03-18,repeat,Cholet,Pays de la Loire
+413,2024-07-25,new,Mâcon,Bourgogne-Franche-Comté
+414,2024-11-21,repeat,Vannes,Bretagne
+415,2024-12-08,repeat,Pau,Nouvelle-Aquitaine
+416,2024-08-23,repeat,Évreux,Normandie
+417,2024-07-16,repeat,Toulouse,Occitanie
+418,2025-04-26,repeat,Béziers,Occitanie
+419,2024-12-15,repeat,Boulogne-Billancourt,Île-de-France
+420,2024-06-06,repeat,Saint-Nazaire,Pays de la Loire
+421,2025-04-13,repeat,Besançon,Bourgogne-Franche-Comté
+422,2025-06-22,new,Avignon,Provence-Alpes-Côte d'Azur
+423,2025-01-25,repeat,Bordeaux,Nouvelle-Aquitaine
+424,2024-12-16,repeat,Nevers,Bourgogne-Franche-Comté
+425,2025-05-13,repeat,Annecy,Auvergne-Rhône-Alpes
+426,2025-06-11,repeat,Lyon,Auvergne-Rhône-Alpes
+427,2025-03-25,repeat,Pau,Nouvelle-Aquitaine
+428,2024-11-23,repeat,Reims,Grand Est
+429,2025-01-20,repeat,Nice,Provence-Alpes-Côte d'Azur
+430,2025-03-04,new,Le Havre,Normandie
+431,2024-08-16,repeat,Lorient,Bretagne
+432,2024-11-24,repeat,Strasbourg,Grand Est
+433,2025-04-23,repeat,Lorient,Bretagne
+434,2025-02-13,new,Brest,Bretagne
+435,2024-11-10,repeat,Mulhouse,Grand Est
+436,2025-02-17,new,Saint-Denis,Île-de-France
+437,2024-07-17,repeat,Perpignan,Occitanie
+438,2024-11-06,repeat,Lorient,Bretagne
+439,2025-04-09,new,Strasbourg,Grand Est
+440,2024-08-26,repeat,Strasbourg,Grand Est
+441,2024-08-13,repeat,Blois,Centre-Val de Loire
+442,2025-06-10,repeat,Besançon,Bourgogne-Franche-Comté
+443,2024-08-22,repeat,Roubaix,Hauts-de-France
+444,2024-09-11,new,Paris,Île-de-France
+445,2025-06-18,repeat,Angers,Pays de la Loire
+446,2025-03-17,new,Dunkerque,Hauts-de-France
+447,2025-03-03,repeat,Dijon,Bourgogne-Franche-Comté
+448,2025-05-03,repeat,Besançon,Bourgogne-Franche-Comté
+449,2024-07-16,new,Besançon,Bourgogne-Franche-Comté
+450,2025-03-06,repeat,Roubaix,Hauts-de-France
+451,2024-12-16,new,Poitiers,Nouvelle-Aquitaine
+452,2025-04-23,repeat,Béziers,Occitanie
+453,2024-12-18,new,Reims,Grand Est
+454,2025-01-31,repeat,Montpellier,Occitanie
+455,2024-12-06,new,Toulon,Provence-Alpes-Côte d'Azur
+456,2024-12-06,repeat,Bordeaux,Nouvelle-Aquitaine
+457,2025-03-30,repeat,Nantes,Pays de la Loire
+458,2025-02-03,new,Perpignan,Occitanie
+459,2025-02-05,repeat,Grenoble,Auvergne-Rhône-Alpes
+460,2024-11-25,repeat,Belfort,Bourgogne-Franche-Comté
+461,2024-12-27,repeat,Quimper,Bretagne
+462,2025-03-21,repeat,Avignon,Provence-Alpes-Côte d'Azur
+463,2025-04-22,repeat,Boulogne-Billancourt,Île-de-France
+464,2025-03-02,new,Cholet,Pays de la Loire
+465,2025-05-31,new,Toulon,Provence-Alpes-Côte d'Azur
+466,2025-04-20,repeat,Besançon,Bourgogne-Franche-Comté
+467,2025-01-08,repeat,Rennes,Bretagne
+468,2025-02-20,repeat,Bordeaux,Nouvelle-Aquitaine
+469,2025-05-31,new,Lorient,Bretagne
+470,2025-01-30,repeat,Roubaix,Hauts-de-France
+471,2025-04-21,repeat,Quimper,Bretagne
+472,2025-02-27,new,Lille,Hauts-de-France
+473,2025-01-04,repeat,La Rochelle,Nouvelle-Aquitaine
+474,2024-09-04,repeat,Le Havre,Normandie
+475,2024-11-15,repeat,Mâcon,Bourgogne-Franche-Comté
+476,2025-06-17,new,Dunkerque,Hauts-de-France
+477,2025-02-15,repeat,Paris,Île-de-France
+478,2025-01-09,repeat,Rennes,Bretagne
+479,2025-06-03,new,Rennes,Bretagne
+480,2025-01-18,repeat,Argenteuil,Île-de-France
+481,2024-12-25,new,Annecy,Auvergne-Rhône-Alpes
+482,2025-03-27,repeat,Metz,Grand Est
+483,2025-03-08,repeat,Le Havre,Normandie
+484,2024-08-16,repeat,Saint-Nazaire,Pays de la Loire
+485,2024-12-03,new,Roubaix,Hauts-de-France
+486,2024-12-04,repeat,Montreuil,Île-de-France
+487,2024-10-28,repeat,Bordeaux,Nouvelle-Aquitaine
+488,2024-12-21,repeat,Dunkerque,Hauts-de-France
+489,2024-11-10,repeat,Reims,Grand Est
+490,2024-08-18,repeat,Pau,Nouvelle-Aquitaine
+491,2024-11-10,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+492,2024-06-29,repeat,Besançon,Bourgogne-Franche-Comté
+493,2025-01-13,repeat,Quimper,Bretagne
+494,2025-05-03,repeat,Toulon,Provence-Alpes-Côte d'Azur
+495,2025-03-13,new,Tourcoing,Hauts-de-France
+496,2024-10-20,new,Nancy,Grand Est
+497,2024-07-05,repeat,Rouen,Normandie
+498,2024-08-19,repeat,Nevers,Bourgogne-Franche-Comté
+499,2025-01-01,repeat,Amiens,Hauts-de-France
+500,2024-08-21,repeat,Saint-Denis,Île-de-France
+501,2025-01-01,repeat,Toulouse,Occitanie
+502,2024-08-31,repeat,Tourcoing,Hauts-de-France
+503,2025-05-01,repeat,Belfort,Bourgogne-Franche-Comté
+504,2024-11-04,new,Rennes,Bretagne
+505,2024-09-05,repeat,Brest,Bretagne
+506,2025-04-17,repeat,Tourcoing,Hauts-de-France
+507,2024-10-14,repeat,La Rochelle,Nouvelle-Aquitaine
+508,2024-07-14,new,Perpignan,Occitanie
+509,2025-01-11,new,Montreuil,Île-de-France
+510,2025-01-16,new,Lille,Hauts-de-France
+511,2025-03-09,repeat,Bordeaux,Nouvelle-Aquitaine
+512,2024-09-03,new,Lorient,Bretagne
+513,2024-11-22,repeat,Quimper,Bretagne
+514,2024-09-20,repeat,Mulhouse,Grand Est
+515,2024-07-02,repeat,Amiens,Hauts-de-France
+516,2025-05-12,repeat,Perpignan,Occitanie
+517,2025-03-15,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+518,2024-09-27,repeat,Perpignan,Occitanie
+519,2025-01-23,repeat,Quimper,Bretagne
+520,2024-08-19,repeat,Quimper,Bretagne
+521,2025-05-17,repeat,Toulon,Provence-Alpes-Côte d'Azur
+522,2024-07-16,repeat,Quimper,Bretagne
+523,2024-06-02,new,Paris,Île-de-France
+524,2024-12-15,repeat,Nantes,Pays de la Loire
+525,2025-01-16,repeat,Dunkerque,Hauts-de-France
+526,2025-01-15,new,Montpellier,Occitanie
+527,2024-06-22,new,Saint-Nazaire,Pays de la Loire
+528,2024-10-02,new,Pau,Nouvelle-Aquitaine
+529,2024-12-14,repeat,Lyon,Auvergne-Rhône-Alpes
+530,2024-08-25,new,Argenteuil,Île-de-France
+531,2025-05-10,repeat,Dijon,Bourgogne-Franche-Comté
+532,2024-07-05,new,Chartres,Centre-Val de Loire
+533,2024-12-10,new,Montpellier,Occitanie
+534,2025-02-28,repeat,Cholet,Pays de la Loire
+535,2024-09-12,new,Nevers,Bourgogne-Franche-Comté
+536,2025-02-01,repeat,Grenoble,Auvergne-Rhône-Alpes
+537,2025-04-23,new,Toulon,Provence-Alpes-Côte d'Azur
+538,2024-08-14,repeat,Mâcon,Bourgogne-Franche-Comté
+539,2025-05-28,new,Argenteuil,Île-de-France
+540,2025-01-05,repeat,Boulogne-Billancourt,Île-de-France
+541,2024-09-26,repeat,Toulon,Provence-Alpes-Côte d'Azur
+542,2024-11-17,repeat,Bourges,Centre-Val de Loire
+543,2024-10-02,new,Roubaix,Hauts-de-France
+544,2025-03-13,repeat,Besançon,Bourgogne-Franche-Comté
+545,2025-04-10,repeat,Toulon,Provence-Alpes-Côte d'Azur
+546,2025-04-25,new,Boulogne-Billancourt,Île-de-France
+547,2025-06-24,new,Saint-Denis,Île-de-France
+548,2025-04-08,repeat,Cholet,Pays de la Loire
+549,2025-01-23,repeat,Vannes,Bretagne
+550,2024-10-12,repeat,Tours,Centre-Val de Loire
+551,2025-01-01,repeat,Mâcon,Bourgogne-Franche-Comté
+552,2024-06-17,repeat,Besançon,Bourgogne-Franche-Comté
+553,2025-03-21,new,Annecy,Auvergne-Rhône-Alpes
+554,2024-11-23,new,Avignon,Provence-Alpes-Côte d'Azur
+555,2024-06-08,new,Saint-Étienne,Auvergne-Rhône-Alpes
+556,2024-06-25,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+557,2024-10-31,repeat,La Rochelle,Nouvelle-Aquitaine
+558,2025-01-16,repeat,Saint-Denis,Île-de-France
+559,2024-11-30,repeat,Lorient,Bretagne
+560,2025-01-30,repeat,Angers,Pays de la Loire
+561,2024-12-07,repeat,Lorient,Bretagne
+562,2025-02-16,new,Rennes,Bretagne
+563,2024-08-26,repeat,Rennes,Bretagne
+564,2024-07-15,repeat,Annecy,Auvergne-Rhône-Alpes
+565,2025-01-21,new,Avignon,Provence-Alpes-Côte d'Azur
+566,2024-12-08,repeat,Caen,Normandie
+567,2024-06-11,repeat,Pau,Nouvelle-Aquitaine
+568,2024-10-28,new,Toulouse,Occitanie
+569,2024-07-12,new,Vannes,Bretagne
+570,2024-12-27,repeat,Tourcoing,Hauts-de-France
+571,2024-11-03,repeat,Annecy,Auvergne-Rhône-Alpes
+572,2025-01-28,repeat,Chartres,Centre-Val de Loire
+573,2025-04-14,new,Nantes,Pays de la Loire
+574,2024-09-27,new,Toulouse,Occitanie
+575,2025-06-15,new,Évreux,Normandie
+576,2024-12-29,new,Amiens,Hauts-de-France
+577,2025-01-30,new,Évreux,Normandie
+578,2025-02-24,repeat,Béziers,Occitanie
+579,2025-02-18,repeat,Quimper,Bretagne
+580,2024-12-19,repeat,Roubaix,Hauts-de-France
+581,2024-11-16,new,Caen,Normandie
+582,2024-06-22,new,Angers,Pays de la Loire
+583,2024-06-09,repeat,Nice,Provence-Alpes-Côte d'Azur
+584,2024-10-20,repeat,Montreuil,Île-de-France
+585,2024-10-10,repeat,Toulon,Provence-Alpes-Côte d'Azur
+586,2024-10-31,repeat,Montpellier,Occitanie
+587,2024-07-25,new,Lyon,Auvergne-Rhône-Alpes
+588,2025-03-18,repeat,Montreuil,Île-de-France
+589,2025-05-04,new,Pau,Nouvelle-Aquitaine
+590,2025-06-05,repeat,Cholet,Pays de la Loire
+591,2024-12-11,new,Pau,Nouvelle-Aquitaine
+592,2025-03-04,repeat,Roubaix,Hauts-de-France
+593,2025-05-04,new,Belfort,Bourgogne-Franche-Comté
+594,2024-11-12,repeat,Saint-Denis,Île-de-France
+595,2024-09-30,repeat,Bordeaux,Nouvelle-Aquitaine
+596,2025-06-05,repeat,Pau,Nouvelle-Aquitaine
+597,2024-12-21,repeat,Évreux,Normandie
+598,2024-12-13,repeat,Toulon,Provence-Alpes-Côte d'Azur
+599,2024-08-10,repeat,Évreux,Normandie
+600,2024-07-13,new,Boulogne-Billancourt,Île-de-France
+601,2025-04-28,new,Saint-Denis,Île-de-France
+602,2025-01-28,repeat,Perpignan,Occitanie
+603,2024-10-07,repeat,Caen,Normandie
+604,2024-08-15,new,Mulhouse,Grand Est
+605,2025-01-05,new,Orléans,Centre-Val de Loire
+606,2025-01-17,repeat,Toulon,Provence-Alpes-Côte d'Azur
+607,2024-08-21,new,Argenteuil,Île-de-France
+608,2025-05-02,repeat,Montpellier,Occitanie
+609,2024-07-04,new,Dijon,Bourgogne-Franche-Comté
+610,2024-10-19,repeat,Le Havre,Normandie
+611,2025-02-24,new,Toulon,Provence-Alpes-Côte d'Azur
+612,2024-09-17,repeat,Mâcon,Bourgogne-Franche-Comté
+613,2025-04-23,new,Évreux,Normandie
+614,2025-03-19,repeat,Pau,Nouvelle-Aquitaine
+615,2025-04-07,repeat,Mâcon,Bourgogne-Franche-Comté
+616,2024-07-17,repeat,Toulouse,Occitanie
+617,2024-07-26,repeat,Avignon,Provence-Alpes-Côte d'Azur
+618,2024-09-21,repeat,Lorient,Bretagne
+619,2024-12-22,new,Roubaix,Hauts-de-France
+620,2025-03-22,repeat,Roubaix,Hauts-de-France
+621,2025-04-26,new,Avignon,Provence-Alpes-Côte d'Azur
+622,2025-03-05,repeat,Besançon,Bourgogne-Franche-Comté
+623,2025-06-01,new,Caen,Normandie
+624,2025-03-19,new,Béziers,Occitanie
+625,2024-09-29,new,Blois,Centre-Val de Loire
+626,2024-09-13,repeat,Dunkerque,Hauts-de-France
+627,2025-03-02,repeat,Nîmes,Occitanie
+628,2024-08-15,repeat,Tourcoing,Hauts-de-France
+629,2024-07-07,new,La Rochelle,Nouvelle-Aquitaine
+630,2024-12-27,new,Rouen,Normandie
+631,2025-04-20,repeat,Pau,Nouvelle-Aquitaine
+632,2024-07-10,repeat,Lille,Hauts-de-France
+633,2025-04-09,new,Brest,Bretagne
+634,2025-04-16,repeat,Lorient,Bretagne
+635,2024-12-08,repeat,Bordeaux,Nouvelle-Aquitaine
+636,2024-06-23,repeat,Quimper,Bretagne
+637,2024-08-08,repeat,Roubaix,Hauts-de-France
+638,2025-03-06,repeat,Nice,Provence-Alpes-Côte d'Azur
+639,2025-03-08,repeat,Pau,Nouvelle-Aquitaine
+640,2025-05-20,new,Blois,Centre-Val de Loire
+641,2025-01-16,repeat,Blois,Centre-Val de Loire
+642,2024-07-19,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+643,2024-07-18,new,Belfort,Bourgogne-Franche-Comté
+644,2025-03-12,repeat,Caen,Normandie
+645,2024-08-12,repeat,Rennes,Bretagne
+646,2024-10-08,repeat,Quimper,Bretagne
+647,2024-12-09,new,Nevers,Bourgogne-Franche-Comté
+648,2024-06-10,repeat,Paris,Île-de-France
+649,2024-09-07,repeat,Metz,Grand Est
+650,2024-11-08,new,Limoges,Nouvelle-Aquitaine
+651,2024-09-19,repeat,Nantes,Pays de la Loire
+652,2024-07-24,repeat,Quimper,Bretagne
+653,2025-03-14,repeat,Évreux,Normandie
+654,2025-04-17,new,Grenoble,Auvergne-Rhône-Alpes
+655,2024-09-10,repeat,Tours,Centre-Val de Loire
+656,2025-04-02,repeat,Lorient,Bretagne
+657,2024-10-30,repeat,Grenoble,Auvergne-Rhône-Alpes
+658,2024-12-17,repeat,Tourcoing,Hauts-de-France
+659,2025-05-04,repeat,Dunkerque,Hauts-de-France
+660,2025-03-23,new,Metz,Grand Est
+661,2025-04-14,repeat,Marseille,Provence-Alpes-Côte d'Azur
+662,2024-07-24,new,Saint-Nazaire,Pays de la Loire
+663,2024-06-28,repeat,Montreuil,Île-de-France
+664,2025-05-19,new,Strasbourg,Grand Est
+665,2024-10-31,repeat,Toulouse,Occitanie
+666,2024-09-22,repeat,Paris,Île-de-France
+667,2025-03-13,repeat,Bordeaux,Nouvelle-Aquitaine
+668,2025-04-26,new,Caen,Normandie
+669,2025-05-06,new,Nîmes,Occitanie
+670,2024-10-03,new,Nîmes,Occitanie
+671,2025-05-02,repeat,Mulhouse,Grand Est
+672,2024-06-17,new,Mâcon,Bourgogne-Franche-Comté
+673,2024-06-20,new,Avignon,Provence-Alpes-Côte d'Azur
+674,2025-02-01,new,Besançon,Bourgogne-Franche-Comté
+675,2024-06-25,repeat,Mulhouse,Grand Est
+676,2024-10-06,new,Poitiers,Nouvelle-Aquitaine
+677,2025-02-21,new,Bourges,Centre-Val de Loire
+678,2024-10-11,new,Brest,Bretagne
+679,2024-08-10,repeat,Brest,Bretagne
+680,2024-09-19,repeat,Avignon,Provence-Alpes-Côte d'Azur
+681,2024-11-28,repeat,Pau,Nouvelle-Aquitaine
+682,2024-12-05,repeat,Nice,Provence-Alpes-Côte d'Azur
+683,2025-04-05,repeat,Lyon,Auvergne-Rhône-Alpes
+684,2025-03-23,repeat,Nevers,Bourgogne-Franche-Comté
+685,2024-11-27,repeat,Rennes,Bretagne
+686,2025-04-30,repeat,Nîmes,Occitanie
+687,2024-07-16,repeat,Nevers,Bourgogne-Franche-Comté
+688,2024-09-09,repeat,Angers,Pays de la Loire
+689,2025-04-23,repeat,Le Havre,Normandie
+690,2024-10-27,repeat,Bordeaux,Nouvelle-Aquitaine
+691,2025-06-22,repeat,Saint-Denis,Île-de-France
+692,2024-12-01,new,Marseille,Provence-Alpes-Côte d'Azur
+693,2025-04-09,new,Belfort,Bourgogne-Franche-Comté
+694,2024-11-06,repeat,Rouen,Normandie
+695,2024-11-15,new,Mâcon,Bourgogne-Franche-Comté
+696,2024-10-29,repeat,Paris,Île-de-France
+697,2025-03-11,new,Évreux,Normandie
+698,2025-01-02,new,Cholet,Pays de la Loire
+699,2025-06-07,repeat,Montreuil,Île-de-France
+700,2024-09-07,repeat,Nancy,Grand Est
+701,2024-07-10,repeat,Lille,Hauts-de-France
+702,2024-11-02,new,Strasbourg,Grand Est
+703,2025-01-29,new,Lorient,Bretagne
+704,2025-05-06,repeat,Nevers,Bourgogne-Franche-Comté
+705,2024-10-15,repeat,Amiens,Hauts-de-France
+706,2025-02-13,repeat,Strasbourg,Grand Est
+707,2024-10-16,repeat,Amiens,Hauts-de-France
+708,2025-01-30,repeat,Blois,Centre-Val de Loire
+709,2025-05-15,repeat,Nevers,Bourgogne-Franche-Comté
+710,2024-08-31,repeat,Roubaix,Hauts-de-France
+711,2024-11-07,new,Nîmes,Occitanie
+712,2025-06-27,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+713,2025-05-09,repeat,Avignon,Provence-Alpes-Côte d'Azur
+714,2025-01-09,new,Béziers,Occitanie
+715,2024-12-21,repeat,Le Havre,Normandie
+716,2024-09-21,new,Annecy,Auvergne-Rhône-Alpes
+717,2024-12-21,repeat,Évreux,Normandie
+718,2025-05-01,new,Saint-Denis,Île-de-France
+719,2025-02-25,repeat,Saint-Denis,Île-de-France
+720,2024-09-23,new,Amiens,Hauts-de-France
+721,2024-08-19,repeat,Strasbourg,Grand Est
+722,2024-09-13,repeat,Reims,Grand Est
+723,2024-08-06,repeat,Nice,Provence-Alpes-Côte d'Azur
+724,2024-07-08,repeat,Pau,Nouvelle-Aquitaine
+725,2024-11-13,repeat,Cherbourg,Normandie
+726,2024-07-15,repeat,Tours,Centre-Val de Loire
+727,2024-08-07,new,Besançon,Bourgogne-Franche-Comté
+728,2025-01-02,new,Brest,Bretagne
+729,2024-08-04,new,Cholet,Pays de la Loire
+730,2024-06-26,new,Nancy,Grand Est
+731,2024-10-04,repeat,Besançon,Bourgogne-Franche-Comté
+732,2024-08-26,new,Le Mans,Pays de la Loire
+733,2024-12-21,repeat,Nevers,Bourgogne-Franche-Comté
+734,2024-07-11,repeat,Dunkerque,Hauts-de-France
+735,2025-03-24,repeat,Cholet,Pays de la Loire
+736,2025-05-24,repeat,Rennes,Bretagne
+737,2025-03-20,repeat,Dijon,Bourgogne-Franche-Comté
+738,2024-12-27,new,Toulouse,Occitanie
+739,2025-05-06,new,Vannes,Bretagne
+740,2025-03-01,repeat,Cholet,Pays de la Loire
+741,2024-06-05,repeat,Vannes,Bretagne
+742,2024-11-03,repeat,Nevers,Bourgogne-Franche-Comté
+743,2025-05-02,repeat,Annecy,Auvergne-Rhône-Alpes
+744,2024-10-15,repeat,Nevers,Bourgogne-Franche-Comté
+745,2024-06-14,repeat,Dijon,Bourgogne-Franche-Comté
+746,2025-03-21,new,Lille,Hauts-de-France
+747,2025-04-13,repeat,Rouen,Normandie
+748,2024-08-03,repeat,Montpellier,Occitanie
+749,2024-12-29,new,Tours,Centre-Val de Loire
+750,2024-08-15,new,Nancy,Grand Est
+751,2025-03-11,repeat,Argenteuil,Île-de-France
+752,2024-09-15,repeat,Cherbourg,Normandie
+753,2024-10-03,new,Boulogne-Billancourt,Île-de-France
+754,2025-04-29,repeat,Amiens,Hauts-de-France
+755,2024-12-05,new,Perpignan,Occitanie
+756,2025-02-19,repeat,Belfort,Bourgogne-Franche-Comté
+757,2024-11-06,new,Avignon,Provence-Alpes-Côte d'Azur
+758,2024-09-26,repeat,Nancy,Grand Est
+759,2025-02-02,repeat,Annecy,Auvergne-Rhône-Alpes
+760,2024-08-01,repeat,Toulon,Provence-Alpes-Côte d'Azur
+761,2024-10-25,new,Amiens,Hauts-de-France
+762,2024-08-22,repeat,Cherbourg,Normandie
+763,2025-03-02,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+764,2025-06-08,repeat,Brest,Bretagne
+765,2025-06-28,repeat,Angers,Pays de la Loire
+766,2024-11-25,repeat,Grenoble,Auvergne-Rhône-Alpes
+767,2024-09-08,repeat,Orléans,Centre-Val de Loire
+768,2024-11-22,new,Tourcoing,Hauts-de-France
+769,2025-04-30,new,Bordeaux,Nouvelle-Aquitaine
+770,2024-08-21,repeat,Nantes,Pays de la Loire
+771,2025-06-11,new,Paris,Île-de-France
+772,2024-10-13,repeat,Reims,Grand Est
+773,2025-06-24,repeat,Montreuil,Île-de-France
+774,2025-04-27,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+775,2025-04-15,new,Boulogne-Billancourt,Île-de-France
+776,2024-10-04,new,Orléans,Centre-Val de Loire
+777,2024-06-04,repeat,Amiens,Hauts-de-France
+778,2024-10-29,repeat,Rennes,Bretagne
+779,2024-09-27,repeat,Évreux,Normandie
+780,2024-06-15,new,Nancy,Grand Est
+781,2024-12-17,new,Orléans,Centre-Val de Loire
+782,2024-11-06,new,Chartres,Centre-Val de Loire
+783,2025-02-06,repeat,Argenteuil,Île-de-France
+784,2025-01-31,new,Saint-Denis,Île-de-France
+785,2024-07-18,new,Lyon,Auvergne-Rhône-Alpes
+786,2025-06-20,new,Rouen,Normandie
+787,2024-08-13,new,Toulon,Provence-Alpes-Côte d'Azur
+788,2024-11-23,repeat,Saint-Denis,Île-de-France
+789,2024-12-10,repeat,Lille,Hauts-de-France
+790,2025-04-17,new,Poitiers,Nouvelle-Aquitaine
+791,2024-07-10,new,Reims,Grand Est
+792,2024-11-16,new,Belfort,Bourgogne-Franche-Comté
+793,2025-02-03,new,Argenteuil,Île-de-France
+794,2024-08-24,new,Tourcoing,Hauts-de-France
+795,2025-02-03,repeat,Amiens,Hauts-de-France
+796,2025-05-30,new,Metz,Grand Est
+797,2025-06-29,new,Avignon,Provence-Alpes-Côte d'Azur
+798,2024-06-13,repeat,Roubaix,Hauts-de-France
+799,2024-09-01,repeat,Bordeaux,Nouvelle-Aquitaine
+800,2024-10-01,repeat,Tourcoing,Hauts-de-France
+801,2024-11-05,repeat,Roubaix,Hauts-de-France
+802,2024-09-04,repeat,Dunkerque,Hauts-de-France
+803,2024-08-20,repeat,Rennes,Bretagne
+804,2025-06-12,new,Brest,Bretagne
+805,2025-05-28,repeat,Nice,Provence-Alpes-Côte d'Azur
+806,2024-06-19,new,Montreuil,Île-de-France
+807,2024-10-12,repeat,Lille,Hauts-de-France
+808,2024-11-07,repeat,Cherbourg,Normandie
+809,2024-09-03,repeat,Saint-Denis,Île-de-France
+810,2025-02-03,repeat,Marseille,Provence-Alpes-Côte d'Azur
+811,2025-02-08,repeat,Montpellier,Occitanie
+812,2025-05-02,repeat,Montreuil,Île-de-France
+813,2025-03-19,repeat,Montreuil,Île-de-France
+814,2024-12-31,repeat,Le Mans,Pays de la Loire
+815,2025-02-13,repeat,Annecy,Auvergne-Rhône-Alpes
+816,2024-09-16,repeat,Mâcon,Bourgogne-Franche-Comté
+817,2025-01-20,repeat,Nantes,Pays de la Loire
+818,2024-12-10,repeat,Pau,Nouvelle-Aquitaine
+819,2024-07-23,new,Quimper,Bretagne
+820,2024-09-04,repeat,Rennes,Bretagne
+821,2024-09-23,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+822,2025-05-31,repeat,Strasbourg,Grand Est
+823,2024-08-30,repeat,Strasbourg,Grand Est
+824,2024-09-22,repeat,Avignon,Provence-Alpes-Côte d'Azur
+825,2024-10-24,new,Blois,Centre-Val de Loire
+826,2025-02-17,new,Grenoble,Auvergne-Rhône-Alpes
+827,2024-07-17,new,Nevers,Bourgogne-Franche-Comté
+828,2025-06-11,new,Argenteuil,Île-de-France
+829,2025-05-08,repeat,Mulhouse,Grand Est
+830,2025-01-14,repeat,Besançon,Bourgogne-Franche-Comté
+831,2025-02-21,repeat,Lille,Hauts-de-France
+832,2024-06-07,repeat,Chartres,Centre-Val de Loire
+833,2024-10-12,new,Cherbourg,Normandie
+834,2025-04-10,new,Paris,Île-de-France
+835,2024-07-01,repeat,Poitiers,Nouvelle-Aquitaine
+836,2024-09-20,new,Amiens,Hauts-de-France
+837,2025-01-17,new,Roubaix,Hauts-de-France
+838,2024-09-10,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+839,2025-06-03,new,Orléans,Centre-Val de Loire
+840,2024-07-22,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+841,2025-04-11,new,Bordeaux,Nouvelle-Aquitaine
+842,2024-12-18,new,Mulhouse,Grand Est
+843,2025-03-23,new,Besançon,Bourgogne-Franche-Comté
+844,2024-10-01,new,Annecy,Auvergne-Rhône-Alpes
+845,2024-12-20,repeat,Mulhouse,Grand Est
+846,2025-05-04,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+847,2024-12-01,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+848,2024-10-20,repeat,Lyon,Auvergne-Rhône-Alpes
+849,2024-12-29,repeat,Orléans,Centre-Val de Loire
+850,2025-03-10,repeat,Toulon,Provence-Alpes-Côte d'Azur
+851,2024-11-22,new,Lyon,Auvergne-Rhône-Alpes
+852,2025-06-05,repeat,Perpignan,Occitanie
+853,2024-09-25,repeat,Évreux,Normandie
+854,2024-12-05,repeat,Mulhouse,Grand Est
+855,2025-03-26,repeat,Montreuil,Île-de-France
+856,2025-02-27,new,Angers,Pays de la Loire
+857,2025-05-07,new,Dijon,Bourgogne-Franche-Comté
+858,2025-06-28,repeat,Pau,Nouvelle-Aquitaine
+859,2024-11-16,new,Brest,Bretagne
+860,2024-07-14,new,Toulon,Provence-Alpes-Côte d'Azur
+861,2024-06-12,new,Argenteuil,Île-de-France
+862,2025-03-14,new,Tourcoing,Hauts-de-France
+863,2025-05-11,new,Perpignan,Occitanie
+864,2024-08-26,repeat,Vannes,Bretagne
+865,2024-08-02,repeat,Saint-Nazaire,Pays de la Loire
+866,2024-06-25,repeat,Paris,Île-de-France
+867,2025-04-21,new,Lorient,Bretagne
+868,2024-10-01,new,Montreuil,Île-de-France
+869,2024-11-06,repeat,Belfort,Bourgogne-Franche-Comté
+870,2024-12-16,repeat,Nîmes,Occitanie
+871,2025-04-27,repeat,Le Mans,Pays de la Loire
+872,2025-02-12,repeat,Dunkerque,Hauts-de-France
+873,2025-01-29,new,Lyon,Auvergne-Rhône-Alpes
+874,2024-08-09,repeat,Strasbourg,Grand Est
+875,2024-12-20,repeat,Amiens,Hauts-de-France
+876,2025-03-09,new,Annecy,Auvergne-Rhône-Alpes
+877,2025-06-19,repeat,Blois,Centre-Val de Loire
+878,2024-08-19,repeat,Chartres,Centre-Val de Loire
+879,2024-06-04,new,Tours,Centre-Val de Loire
+880,2024-06-30,new,Avignon,Provence-Alpes-Côte d'Azur
+881,2024-10-27,new,Évreux,Normandie
+882,2025-04-20,repeat,Limoges,Nouvelle-Aquitaine
+883,2024-06-03,new,Bordeaux,Nouvelle-Aquitaine
+884,2024-11-27,new,Blois,Centre-Val de Loire
+885,2024-10-08,new,Reims,Grand Est
+886,2024-06-21,repeat,Le Mans,Pays de la Loire
+887,2024-11-25,repeat,Toulouse,Occitanie
+888,2024-09-09,repeat,Le Mans,Pays de la Loire
+889,2024-10-17,new,Toulouse,Occitanie
+890,2025-03-06,repeat,Saint-Nazaire,Pays de la Loire
+891,2024-12-23,repeat,Cherbourg,Normandie
+892,2024-07-20,repeat,Avignon,Provence-Alpes-Côte d'Azur
+893,2025-06-14,repeat,Toulon,Provence-Alpes-Côte d'Azur
+894,2025-02-06,repeat,Orléans,Centre-Val de Loire
+895,2025-03-29,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+896,2024-07-02,new,Brest,Bretagne
+897,2024-06-19,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+898,2024-06-08,repeat,Nice,Provence-Alpes-Côte d'Azur
+899,2024-08-14,repeat,Lille,Hauts-de-France
+900,2024-11-11,repeat,Tourcoing,Hauts-de-France
+901,2025-06-04,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+902,2024-11-28,new,Dijon,Bourgogne-Franche-Comté
+903,2024-09-23,new,Lorient,Bretagne
+904,2025-01-08,repeat,Reims,Grand Est
+905,2024-07-15,repeat,Tourcoing,Hauts-de-France
+906,2025-01-27,new,Metz,Grand Est
+907,2025-01-10,new,Montreuil,Île-de-France
+908,2025-04-09,repeat,Amiens,Hauts-de-France
+909,2025-06-24,repeat,Caen,Normandie
+910,2024-09-07,repeat,Dijon,Bourgogne-Franche-Comté
+911,2024-12-18,repeat,Brest,Bretagne
+912,2025-05-25,repeat,Annecy,Auvergne-Rhône-Alpes
+913,2025-04-06,repeat,Montreuil,Île-de-France
+914,2024-12-10,repeat,Rennes,Bretagne
+915,2025-06-08,repeat,Orléans,Centre-Val de Loire
+916,2024-06-23,repeat,Le Havre,Normandie
+917,2025-06-02,repeat,Lorient,Bretagne
+918,2024-06-20,repeat,Rouen,Normandie
+919,2025-01-02,repeat,Cherbourg,Normandie
+920,2025-05-17,new,Metz,Grand Est
+921,2024-09-12,new,Cholet,Pays de la Loire
+922,2024-12-04,new,Blois,Centre-Val de Loire
+923,2024-10-06,new,Montreuil,Île-de-France
+924,2025-06-11,new,Lorient,Bretagne
+925,2025-04-21,new,Nîmes,Occitanie
+926,2025-03-07,repeat,Paris,Île-de-France
+927,2025-01-18,repeat,Le Mans,Pays de la Loire
+928,2025-04-20,new,Paris,Île-de-France
+929,2024-11-02,repeat,Marseille,Provence-Alpes-Côte d'Azur
+930,2024-11-24,repeat,Béziers,Occitanie
+931,2025-03-15,repeat,Le Mans,Pays de la Loire
+932,2024-10-19,repeat,Nancy,Grand Est
+933,2024-06-26,new,Quimper,Bretagne
+934,2024-06-30,new,Mâcon,Bourgogne-Franche-Comté
+935,2024-07-16,repeat,Bordeaux,Nouvelle-Aquitaine
+936,2025-05-09,new,Cholet,Pays de la Loire
+937,2024-12-04,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+938,2025-03-08,repeat,Brest,Bretagne
+939,2024-11-02,new,Blois,Centre-Val de Loire
+940,2024-09-10,new,Cholet,Pays de la Loire
+941,2024-10-15,new,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+942,2025-04-09,repeat,Pau,Nouvelle-Aquitaine
+943,2025-02-02,repeat,Nice,Provence-Alpes-Côte d'Azur
+944,2025-06-05,new,Pau,Nouvelle-Aquitaine
+945,2025-02-23,new,Tours,Centre-Val de Loire
+946,2025-01-11,new,Dijon,Bourgogne-Franche-Comté
+947,2025-01-27,new,Annecy,Auvergne-Rhône-Alpes
+948,2025-06-07,repeat,Lorient,Bretagne
+949,2025-04-07,new,Reims,Grand Est
+950,2024-06-10,repeat,Toulon,Provence-Alpes-Côte d'Azur
+951,2024-12-28,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+952,2025-02-27,new,Rouen,Normandie
+953,2025-03-22,repeat,Bordeaux,Nouvelle-Aquitaine
+954,2024-08-23,repeat,Roubaix,Hauts-de-France
+955,2025-05-08,repeat,Besançon,Bourgogne-Franche-Comté
+956,2025-06-12,repeat,Lorient,Bretagne
+957,2024-09-02,repeat,Limoges,Nouvelle-Aquitaine
+958,2025-05-14,repeat,Rouen,Normandie
+959,2024-07-09,new,Boulogne-Billancourt,Île-de-France
+960,2024-06-22,repeat,Bordeaux,Nouvelle-Aquitaine
+961,2024-07-21,repeat,Reims,Grand Est
+962,2024-06-23,repeat,Quimper,Bretagne
+963,2025-04-29,repeat,Mâcon,Bourgogne-Franche-Comté
+964,2024-06-24,repeat,Caen,Normandie
+965,2024-09-16,repeat,Saint-Denis,Île-de-France
+966,2024-07-11,new,Béziers,Occitanie
+967,2024-09-25,repeat,Évreux,Normandie
+968,2024-07-06,repeat,Perpignan,Occitanie
+969,2025-02-19,repeat,Lorient,Bretagne
+970,2024-07-23,repeat,Toulon,Provence-Alpes-Côte d'Azur
+971,2025-05-02,repeat,Caen,Normandie
+972,2025-04-18,repeat,Lyon,Auvergne-Rhône-Alpes
+973,2024-06-06,new,Toulouse,Occitanie
+974,2025-05-19,repeat,Nancy,Grand Est
+975,2024-06-12,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+976,2024-09-03,repeat,Nantes,Pays de la Loire
+977,2024-06-13,repeat,Nantes,Pays de la Loire
+978,2024-10-11,repeat,Boulogne-Billancourt,Île-de-France
+979,2024-12-20,new,Besançon,Bourgogne-Franche-Comté
+980,2025-04-10,new,Marseille,Provence-Alpes-Côte d'Azur
+981,2024-10-12,repeat,Brest,Bretagne
+982,2025-03-05,new,Évreux,Normandie
+983,2024-08-13,new,Tourcoing,Hauts-de-France
+984,2025-03-23,new,Nancy,Grand Est
+985,2024-09-01,repeat,Toulouse,Occitanie
+986,2024-07-27,new,Quimper,Bretagne
+987,2024-08-13,repeat,Lyon,Auvergne-Rhône-Alpes
+988,2024-08-11,repeat,Tours,Centre-Val de Loire
+989,2024-12-20,repeat,Le Mans,Pays de la Loire
+990,2025-04-29,repeat,Tours,Centre-Val de Loire
+991,2024-07-02,new,Mulhouse,Grand Est
+992,2025-03-06,repeat,Amiens,Hauts-de-France
+993,2025-02-13,repeat,Évreux,Normandie
+994,2025-05-10,repeat,Montreuil,Île-de-France
+995,2024-09-05,repeat,Amiens,Hauts-de-France
+996,2024-11-25,repeat,Reims,Grand Est
+997,2025-05-31,new,Dunkerque,Hauts-de-France
+998,2025-02-16,new,Metz,Grand Est
+999,2024-11-01,repeat,Mulhouse,Grand Est
+1000,2024-07-22,repeat,Pau,Nouvelle-Aquitaine
+1001,2024-09-12,new,Béziers,Occitanie
+1002,2025-01-15,repeat,Bourges,Centre-Val de Loire
+1003,2025-03-10,repeat,Saint-Nazaire,Pays de la Loire
+1004,2024-07-20,new,Bordeaux,Nouvelle-Aquitaine
+1005,2025-01-23,repeat,Rouen,Normandie
+1006,2025-01-03,repeat,Poitiers,Nouvelle-Aquitaine
+1007,2024-12-20,repeat,Avignon,Provence-Alpes-Côte d'Azur
+1008,2025-02-27,repeat,Nice,Provence-Alpes-Côte d'Azur
+1009,2025-04-26,repeat,Le Mans,Pays de la Loire
+1010,2024-10-06,repeat,Tourcoing,Hauts-de-France
+1011,2025-05-17,new,Perpignan,Occitanie
+1012,2024-08-03,new,Nantes,Pays de la Loire
+1013,2024-08-08,repeat,Nancy,Grand Est
+1014,2024-09-14,new,Grenoble,Auvergne-Rhône-Alpes
+1015,2024-07-18,repeat,Perpignan,Occitanie
+1016,2024-08-30,repeat,Nevers,Bourgogne-Franche-Comté
+1017,2024-07-12,repeat,Tours,Centre-Val de Loire
+1018,2025-04-20,repeat,Toulouse,Occitanie
+1019,2024-07-25,repeat,Nancy,Grand Est
+1020,2025-03-22,new,Metz,Grand Est
+1021,2024-06-19,new,Montreuil,Île-de-France
+1022,2025-06-09,repeat,Nantes,Pays de la Loire
+1023,2025-03-08,repeat,Reims,Grand Est
+1024,2024-06-03,repeat,Toulon,Provence-Alpes-Côte d'Azur
+1025,2025-03-28,repeat,Le Havre,Normandie
+1026,2024-12-20,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+1027,2025-04-04,repeat,Blois,Centre-Val de Loire
+1028,2024-12-23,repeat,Saint-Nazaire,Pays de la Loire
+1029,2025-02-08,new,Quimper,Bretagne
+1030,2025-04-06,repeat,Avignon,Provence-Alpes-Côte d'Azur
+1031,2024-11-07,new,Nevers,Bourgogne-Franche-Comté
+1032,2024-06-02,repeat,Dunkerque,Hauts-de-France
+1033,2025-05-01,new,Reims,Grand Est
+1034,2024-10-29,repeat,Rennes,Bretagne
+1035,2024-12-13,new,Metz,Grand Est
+1036,2024-06-04,new,Nîmes,Occitanie
+1037,2024-12-11,repeat,Avignon,Provence-Alpes-Côte d'Azur
+1038,2025-06-24,repeat,Montpellier,Occitanie
+1039,2024-09-18,new,Boulogne-Billancourt,Île-de-France
+1040,2024-11-03,new,Béziers,Occitanie
+1041,2025-02-26,repeat,Boulogne-Billancourt,Île-de-France
+1042,2025-04-18,repeat,Belfort,Bourgogne-Franche-Comté
+1043,2024-11-12,new,Paris,Île-de-France
+1044,2024-10-01,repeat,Quimper,Bretagne
+1045,2025-06-05,new,Strasbourg,Grand Est
+1046,2025-02-22,repeat,Roubaix,Hauts-de-France
+1047,2024-07-17,new,Blois,Centre-Val de Loire
+1048,2024-06-28,repeat,Montpellier,Occitanie
+1049,2024-12-08,new,Chartres,Centre-Val de Loire
+1050,2024-08-26,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+1051,2024-09-09,new,Paris,Île-de-France
+1052,2025-05-12,new,Mulhouse,Grand Est
+1053,2024-07-06,new,Saint-Étienne,Auvergne-Rhône-Alpes
+1054,2025-03-09,repeat,Saint-Nazaire,Pays de la Loire
+1055,2024-09-15,repeat,Vannes,Bretagne
+1056,2025-03-27,repeat,Tourcoing,Hauts-de-France
+1057,2025-03-12,repeat,Pau,Nouvelle-Aquitaine
+1058,2024-06-03,repeat,Brest,Bretagne
+1059,2024-12-18,repeat,Nevers,Bourgogne-Franche-Comté
+1060,2024-07-25,new,Annecy,Auvergne-Rhône-Alpes
+1061,2025-05-08,repeat,Angers,Pays de la Loire
+1062,2025-05-10,new,Villeurbanne,Auvergne-Rhône-Alpes
+1063,2024-11-12,repeat,Montpellier,Occitanie
+1064,2024-11-23,repeat,Saint-Denis,Île-de-France
+1065,2024-09-28,repeat,Dunkerque,Hauts-de-France
+1066,2025-03-10,repeat,Caen,Normandie
+1067,2024-10-20,repeat,Paris,Île-de-France
+1068,2024-09-14,repeat,Évreux,Normandie
+1069,2024-11-18,new,Bourges,Centre-Val de Loire
+1070,2024-07-07,new,Saint-Nazaire,Pays de la Loire
+1071,2025-03-22,repeat,Mulhouse,Grand Est
+1072,2024-06-05,repeat,La Rochelle,Nouvelle-Aquitaine
+1073,2025-02-09,new,Nice,Provence-Alpes-Côte d'Azur
+1074,2024-08-12,new,Argenteuil,Île-de-France
+1075,2024-08-31,new,Lille,Hauts-de-France
+1076,2025-02-06,new,Nevers,Bourgogne-Franche-Comté
+1077,2025-06-27,repeat,Besançon,Bourgogne-Franche-Comté
+1078,2025-04-03,repeat,Grenoble,Auvergne-Rhône-Alpes
+1079,2024-08-28,repeat,Lille,Hauts-de-France
+1080,2024-08-09,repeat,Nantes,Pays de la Loire
+1081,2025-05-08,repeat,Chartres,Centre-Val de Loire
+1082,2024-11-23,new,Rouen,Normandie
+1083,2024-07-24,repeat,Grenoble,Auvergne-Rhône-Alpes
+1084,2025-05-06,repeat,Belfort,Bourgogne-Franche-Comté
+1085,2025-04-18,new,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+1086,2025-06-23,repeat,Avignon,Provence-Alpes-Côte d'Azur
+1087,2025-05-25,new,Saint-Denis,Île-de-France
+1088,2025-05-02,new,Le Mans,Pays de la Loire
+1089,2024-06-21,new,Strasbourg,Grand Est
+1090,2024-07-12,repeat,Nevers,Bourgogne-Franche-Comté
+1091,2025-01-11,new,Angers,Pays de la Loire
+1092,2024-12-27,repeat,Orléans,Centre-Val de Loire
+1093,2024-11-28,new,Le Havre,Normandie
+1094,2024-11-04,repeat,Dunkerque,Hauts-de-France
+1095,2024-11-17,repeat,Belfort,Bourgogne-Franche-Comté
+1096,2025-01-11,repeat,Avignon,Provence-Alpes-Côte d'Azur
+1097,2024-06-01,repeat,Tourcoing,Hauts-de-France
+1098,2024-09-11,new,Dunkerque,Hauts-de-France
+1099,2024-12-22,new,Roubaix,Hauts-de-France
+1100,2025-03-12,repeat,Nice,Provence-Alpes-Côte d'Azur
+1101,2024-08-08,new,Blois,Centre-Val de Loire
+1102,2025-01-02,new,Rennes,Bretagne
+1103,2025-03-09,repeat,Montpellier,Occitanie
+1104,2024-11-23,repeat,Rouen,Normandie
+1105,2024-06-11,repeat,Brest,Bretagne
+1106,2024-11-25,repeat,Le Havre,Normandie
+1107,2024-09-25,repeat,Annecy,Auvergne-Rhône-Alpes
+1108,2025-06-02,repeat,Saint-Nazaire,Pays de la Loire
+1109,2024-07-20,repeat,Saint-Nazaire,Pays de la Loire
+1110,2025-02-13,new,Limoges,Nouvelle-Aquitaine
+1111,2024-06-21,repeat,Le Mans,Pays de la Loire
+1112,2024-11-23,repeat,Toulon,Provence-Alpes-Côte d'Azur
+1113,2025-01-05,repeat,Strasbourg,Grand Est
+1114,2024-09-26,repeat,Paris,Île-de-France
+1115,2024-11-27,repeat,La Rochelle,Nouvelle-Aquitaine
+1116,2024-08-04,repeat,Boulogne-Billancourt,Île-de-France
+1117,2024-09-28,new,Rouen,Normandie
+1118,2025-01-31,new,Paris,Île-de-France
+1119,2024-09-27,repeat,Boulogne-Billancourt,Île-de-France
+1120,2025-05-21,repeat,La Rochelle,Nouvelle-Aquitaine
+1121,2025-02-03,new,Lyon,Auvergne-Rhône-Alpes
+1122,2024-11-20,repeat,Dunkerque,Hauts-de-France
+1123,2024-06-16,new,Saint-Nazaire,Pays de la Loire
+1124,2024-12-14,repeat,Cholet,Pays de la Loire
+1125,2025-03-29,repeat,Toulon,Provence-Alpes-Côte d'Azur
+1126,2024-09-13,repeat,Poitiers,Nouvelle-Aquitaine
+1127,2025-04-14,new,Avignon,Provence-Alpes-Côte d'Azur
+1128,2024-09-08,repeat,Metz,Grand Est
+1129,2025-04-21,repeat,Nancy,Grand Est
+1130,2024-07-04,repeat,Nice,Provence-Alpes-Côte d'Azur
+1131,2025-05-08,repeat,Poitiers,Nouvelle-Aquitaine
+1132,2024-12-14,repeat,Toulon,Provence-Alpes-Côte d'Azur
+1133,2024-09-25,repeat,Cholet,Pays de la Loire
+1134,2024-09-13,new,Lorient,Bretagne
+1135,2024-11-18,repeat,Montpellier,Occitanie
+1136,2025-06-29,repeat,Montreuil,Île-de-France
+1137,2024-08-26,repeat,Béziers,Occitanie
+1138,2024-07-11,new,Pau,Nouvelle-Aquitaine
+1139,2025-01-17,new,Tours,Centre-Val de Loire
+1140,2024-12-10,new,Perpignan,Occitanie
+1141,2024-12-24,repeat,Reims,Grand Est
+1142,2025-02-18,repeat,Cherbourg,Normandie
+1143,2024-09-14,repeat,Montreuil,Île-de-France
+1144,2025-05-25,repeat,Dunkerque,Hauts-de-France
+1145,2024-11-19,new,Orléans,Centre-Val de Loire
+1146,2024-07-21,repeat,Poitiers,Nouvelle-Aquitaine
+1147,2025-03-20,repeat,Argenteuil,Île-de-France
+1148,2025-02-09,new,Toulouse,Occitanie
+1149,2024-10-03,repeat,Metz,Grand Est
+1150,2025-01-31,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+1151,2024-08-26,repeat,Brest,Bretagne
+1152,2024-11-23,new,Roubaix,Hauts-de-France
+1153,2025-05-21,repeat,Chartres,Centre-Val de Loire
+1154,2024-07-23,repeat,Rennes,Bretagne
+1155,2024-10-31,repeat,Saint-Denis,Île-de-France
+1156,2025-04-20,new,Metz,Grand Est
+1157,2025-06-17,new,Mulhouse,Grand Est
+1158,2024-11-26,repeat,Perpignan,Occitanie
+1159,2024-12-17,repeat,Angers,Pays de la Loire
+1160,2025-01-12,repeat,Béziers,Occitanie
+1161,2025-06-03,new,Angers,Pays de la Loire
+1162,2025-05-05,new,Saint-Nazaire,Pays de la Loire
+1163,2024-08-07,repeat,Roubaix,Hauts-de-France
+1164,2024-11-20,repeat,Montpellier,Occitanie
+1165,2024-11-30,repeat,Dijon,Bourgogne-Franche-Comté
+1166,2025-04-07,repeat,Lyon,Auvergne-Rhône-Alpes
+1167,2025-01-24,repeat,Chartres,Centre-Val de Loire
+1168,2025-02-13,new,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+1169,2025-06-29,new,Avignon,Provence-Alpes-Côte d'Azur
+1170,2024-06-30,repeat,Béziers,Occitanie
+1171,2024-08-27,new,Béziers,Occitanie
+1172,2024-11-08,new,Rennes,Bretagne
+1173,2024-10-16,repeat,Orléans,Centre-Val de Loire
+1174,2024-06-09,repeat,Chartres,Centre-Val de Loire
+1175,2024-07-07,new,Lille,Hauts-de-France
+1176,2025-02-24,new,Perpignan,Occitanie
+1177,2025-05-13,new,Chartres,Centre-Val de Loire
+1178,2024-12-20,repeat,Rennes,Bretagne
+1179,2024-12-30,new,Angers,Pays de la Loire
+1180,2024-09-09,new,Mulhouse,Grand Est
+1181,2025-03-30,repeat,Mulhouse,Grand Est
+1182,2025-03-24,new,Saint-Nazaire,Pays de la Loire
+1183,2025-01-18,new,Poitiers,Nouvelle-Aquitaine
+1184,2024-08-23,new,Quimper,Bretagne
+1185,2024-07-09,new,Blois,Centre-Val de Loire
+1186,2024-06-26,new,Belfort,Bourgogne-Franche-Comté
+1187,2025-01-20,new,Lorient,Bretagne
+1188,2025-04-22,repeat,Le Mans,Pays de la Loire
+1189,2025-05-05,new,Villeurbanne,Auvergne-Rhône-Alpes
+1190,2024-11-30,repeat,Rouen,Normandie
+1191,2025-04-06,repeat,Montreuil,Île-de-France
+1192,2025-06-09,repeat,Cholet,Pays de la Loire
+1193,2024-09-17,new,Besançon,Bourgogne-Franche-Comté
+1194,2024-11-04,new,Tours,Centre-Val de Loire
+1195,2025-06-03,repeat,Mâcon,Bourgogne-Franche-Comté
+1196,2024-10-12,repeat,Dijon,Bourgogne-Franche-Comté
+1197,2025-05-27,repeat,Nîmes,Occitanie
+1198,2025-06-22,new,Nîmes,Occitanie
+1199,2025-02-16,repeat,Lille,Hauts-de-France
+1200,2025-04-18,new,Le Mans,Pays de la Loire
+1201,2025-03-23,repeat,Tourcoing,Hauts-de-France
+1202,2025-03-03,repeat,Cholet,Pays de la Loire
+1203,2024-09-29,new,Vannes,Bretagne
+1204,2024-06-23,repeat,Paris,Île-de-France
+1205,2024-10-14,repeat,Nevers,Bourgogne-Franche-Comté
+1206,2025-02-18,repeat,Brest,Bretagne
+1207,2024-07-11,repeat,Le Havre,Normandie
+1208,2024-06-05,repeat,Metz,Grand Est
+1209,2024-07-26,repeat,Nice,Provence-Alpes-Côte d'Azur
+1210,2025-03-09,new,Nantes,Pays de la Loire
+1211,2025-06-19,repeat,Rouen,Normandie
+1212,2025-06-23,new,Metz,Grand Est
+1213,2024-12-12,repeat,Tours,Centre-Val de Loire
+1214,2025-05-09,new,Bordeaux,Nouvelle-Aquitaine
+1215,2025-03-18,repeat,Paris,Île-de-France
+1216,2024-12-15,repeat,Tourcoing,Hauts-de-France
+1217,2025-01-12,repeat,Tourcoing,Hauts-de-France
+1218,2024-07-25,repeat,Rennes,Bretagne
+1219,2025-06-05,repeat,Nîmes,Occitanie
+1220,2024-10-17,repeat,Mulhouse,Grand Est
+1221,2024-11-23,repeat,La Rochelle,Nouvelle-Aquitaine
+1222,2025-02-20,repeat,Rouen,Normandie
+1223,2024-10-10,new,Paris,Île-de-France
+1224,2024-09-09,repeat,Strasbourg,Grand Est
+1225,2025-02-04,repeat,Poitiers,Nouvelle-Aquitaine
+1226,2024-06-10,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+1227,2025-03-11,repeat,Nantes,Pays de la Loire
+1228,2024-12-20,repeat,Lille,Hauts-de-France
+1229,2025-01-25,repeat,Le Havre,Normandie
+1230,2025-02-04,new,Roubaix,Hauts-de-France
+1231,2024-12-25,new,Rouen,Normandie
+1232,2025-01-16,repeat,Brest,Bretagne
+1233,2025-02-25,repeat,Béziers,Occitanie
+1234,2025-03-24,new,Rouen,Normandie
+1235,2025-03-14,repeat,Lille,Hauts-de-France
+1236,2025-05-09,repeat,Brest,Bretagne
+1237,2024-08-14,repeat,Caen,Normandie
+1238,2024-11-06,repeat,Marseille,Provence-Alpes-Côte d'Azur
+1239,2025-06-09,repeat,Béziers,Occitanie
+1240,2024-11-04,repeat,Rouen,Normandie
+1241,2024-07-20,repeat,Vannes,Bretagne
+1242,2024-12-25,repeat,Blois,Centre-Val de Loire
+1243,2024-07-14,repeat,Nancy,Grand Est
+1244,2024-08-19,repeat,Annecy,Auvergne-Rhône-Alpes
+1245,2025-06-29,repeat,Poitiers,Nouvelle-Aquitaine
+1246,2024-12-31,repeat,Lyon,Auvergne-Rhône-Alpes
+1247,2024-09-20,repeat,Orléans,Centre-Val de Loire
+1248,2025-06-27,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+1249,2025-06-16,new,Chartres,Centre-Val de Loire
+1250,2024-11-21,repeat,Paris,Île-de-France
+1251,2024-09-11,repeat,Orléans,Centre-Val de Loire
+1252,2025-04-27,repeat,Bourges,Centre-Val de Loire
+1253,2025-03-09,repeat,Besançon,Bourgogne-Franche-Comté
+1254,2025-02-26,repeat,Blois,Centre-Val de Loire
+1255,2025-05-18,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+1256,2025-02-27,repeat,Reims,Grand Est
+1257,2024-09-20,new,Nantes,Pays de la Loire
+1258,2025-03-01,repeat,Caen,Normandie
+1259,2024-09-29,repeat,Poitiers,Nouvelle-Aquitaine
+1260,2025-03-27,repeat,Perpignan,Occitanie
+1261,2025-01-31,repeat,Metz,Grand Est
+1262,2024-07-01,repeat,Amiens,Hauts-de-France
+1263,2024-12-20,repeat,Nantes,Pays de la Loire
+1264,2024-10-14,repeat,Boulogne-Billancourt,Île-de-France
+1265,2024-10-08,new,Montreuil,Île-de-France
+1266,2025-01-24,repeat,Blois,Centre-Val de Loire
+1267,2024-10-05,repeat,Metz,Grand Est
+1268,2025-04-03,repeat,Vannes,Bretagne
+1269,2024-06-28,new,Nevers,Bourgogne-Franche-Comté
+1270,2025-02-16,new,Lyon,Auvergne-Rhône-Alpes
+1271,2025-04-15,repeat,Lille,Hauts-de-France
+1272,2025-02-21,new,Paris,Île-de-France
+1273,2024-12-13,new,Poitiers,Nouvelle-Aquitaine
+1274,2025-06-10,new,Montreuil,Île-de-France
+1275,2024-09-27,repeat,Toulouse,Occitanie
+1276,2024-06-08,repeat,Évreux,Normandie
+1277,2024-11-18,new,Saint-Denis,Île-de-France
+1278,2024-06-14,new,Béziers,Occitanie
+1279,2025-06-11,repeat,Metz,Grand Est
+1280,2024-08-22,repeat,Metz,Grand Est
+1281,2025-04-07,new,Belfort,Bourgogne-Franche-Comté
+1282,2025-04-02,repeat,Le Mans,Pays de la Loire
+1283,2024-08-25,repeat,Saint-Denis,Île-de-France
+1284,2025-01-31,repeat,Limoges,Nouvelle-Aquitaine
+1285,2024-06-19,repeat,Paris,Île-de-France
+1286,2024-12-08,repeat,Pau,Nouvelle-Aquitaine
+1287,2024-06-06,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+1288,2025-05-29,repeat,Blois,Centre-Val de Loire
+1289,2025-06-20,repeat,Angers,Pays de la Loire
+1290,2024-08-27,repeat,Toulon,Provence-Alpes-Côte d'Azur
+1291,2024-08-21,new,Paris,Île-de-France
+1292,2025-03-24,repeat,Cholet,Pays de la Loire
+1293,2024-09-08,repeat,Toulon,Provence-Alpes-Côte d'Azur
+1294,2025-05-19,new,Saint-Étienne,Auvergne-Rhône-Alpes
+1295,2025-01-13,repeat,Saint-Denis,Île-de-France
+1296,2024-10-17,new,Toulon,Provence-Alpes-Côte d'Azur
+1297,2025-04-25,new,Saint-Étienne,Auvergne-Rhône-Alpes
+1298,2024-12-12,new,Villeurbanne,Auvergne-Rhône-Alpes
+1299,2025-05-26,repeat,Nancy,Grand Est
+1300,2025-06-01,new,Dijon,Bourgogne-Franche-Comté
+1301,2024-08-05,repeat,Paris,Île-de-France
+1302,2024-06-01,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+1303,2025-06-23,repeat,Mulhouse,Grand Est
+1304,2025-05-24,new,Toulon,Provence-Alpes-Côte d'Azur
+1305,2024-06-22,repeat,Béziers,Occitanie
+1306,2025-04-25,repeat,Saint-Denis,Île-de-France
+1307,2024-11-28,repeat,Saint-Nazaire,Pays de la Loire
+1308,2024-09-11,repeat,Bordeaux,Nouvelle-Aquitaine
+1309,2025-05-13,repeat,Bordeaux,Nouvelle-Aquitaine
+1310,2024-08-17,repeat,Avignon,Provence-Alpes-Côte d'Azur
+1311,2025-06-09,repeat,Rennes,Bretagne
+1312,2024-08-21,new,Lorient,Bretagne
+1313,2025-01-28,repeat,Avignon,Provence-Alpes-Côte d'Azur
+1314,2024-08-27,repeat,Grenoble,Auvergne-Rhône-Alpes
+1315,2025-01-01,repeat,Dijon,Bourgogne-Franche-Comté
+1316,2025-02-25,repeat,Boulogne-Billancourt,Île-de-France
+1317,2024-08-14,repeat,Bordeaux,Nouvelle-Aquitaine
+1318,2024-12-23,repeat,Poitiers,Nouvelle-Aquitaine
+1319,2024-12-02,new,Mâcon,Bourgogne-Franche-Comté
+1320,2024-06-28,new,Grenoble,Auvergne-Rhône-Alpes
+1321,2025-04-19,new,Limoges,Nouvelle-Aquitaine
+1322,2024-10-11,repeat,Saint-Nazaire,Pays de la Loire
+1323,2025-01-13,repeat,Paris,Île-de-France
+1324,2024-12-20,repeat,Évreux,Normandie
+1325,2024-12-20,repeat,Pau,Nouvelle-Aquitaine
+1326,2024-07-13,repeat,Toulon,Provence-Alpes-Côte d'Azur
+1327,2024-11-14,repeat,Cholet,Pays de la Loire
+1328,2024-11-26,repeat,Pau,Nouvelle-Aquitaine
+1329,2025-03-17,repeat,Chartres,Centre-Val de Loire
+1330,2025-04-27,repeat,Angers,Pays de la Loire
+1331,2025-01-01,new,Reims,Grand Est
+1332,2024-07-05,repeat,Rouen,Normandie
+1333,2024-09-02,repeat,Lille,Hauts-de-France
+1334,2024-08-04,new,Nice,Provence-Alpes-Côte d'Azur
+1335,2024-07-20,repeat,Avignon,Provence-Alpes-Côte d'Azur
+1336,2024-10-23,repeat,Boulogne-Billancourt,Île-de-France
+1337,2024-08-30,repeat,Dijon,Bourgogne-Franche-Comté
+1338,2024-08-26,new,Angers,Pays de la Loire
+1339,2024-06-22,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+1340,2024-06-07,repeat,Avignon,Provence-Alpes-Côte d'Azur
+1341,2024-07-11,new,Saint-Nazaire,Pays de la Loire
+1342,2024-08-07,repeat,Nantes,Pays de la Loire
+1343,2024-11-17,new,Chartres,Centre-Val de Loire
+1344,2024-12-19,new,Montpellier,Occitanie
+1345,2024-07-26,new,Montpellier,Occitanie
+1346,2024-11-15,new,Tourcoing,Hauts-de-France
+1347,2024-10-13,repeat,Strasbourg,Grand Est
+1348,2024-08-12,new,Lille,Hauts-de-France
+1349,2024-06-03,repeat,Poitiers,Nouvelle-Aquitaine
+1350,2024-12-02,repeat,Lyon,Auvergne-Rhône-Alpes
+1351,2025-02-26,repeat,Pau,Nouvelle-Aquitaine
+1352,2024-08-29,repeat,Quimper,Bretagne
+1353,2024-07-22,repeat,Poitiers,Nouvelle-Aquitaine
+1354,2025-05-16,repeat,Boulogne-Billancourt,Île-de-France
+1355,2024-09-17,new,Limoges,Nouvelle-Aquitaine
+1356,2024-08-28,repeat,Lille,Hauts-de-France
+1357,2025-05-04,repeat,Toulon,Provence-Alpes-Côte d'Azur
+1358,2025-04-18,repeat,Nice,Provence-Alpes-Côte d'Azur
+1359,2024-11-24,new,Perpignan,Occitanie
+1360,2024-12-10,repeat,Besançon,Bourgogne-Franche-Comté
+1361,2024-08-25,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+1362,2024-07-01,repeat,Grenoble,Auvergne-Rhône-Alpes
+1363,2025-01-12,repeat,Saint-Denis,Île-de-France
+1364,2024-07-09,new,Dunkerque,Hauts-de-France
+1365,2024-11-25,repeat,Perpignan,Occitanie
+1366,2025-06-06,new,Bourges,Centre-Val de Loire
+1367,2025-06-11,new,Rennes,Bretagne
+1368,2024-09-03,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+1369,2025-02-01,new,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+1370,2024-12-04,new,Poitiers,Nouvelle-Aquitaine
+1371,2025-05-12,new,Pau,Nouvelle-Aquitaine
+1372,2024-09-15,repeat,Nevers,Bourgogne-Franche-Comté
+1373,2024-06-02,repeat,Montpellier,Occitanie
+1374,2024-08-04,repeat,Dunkerque,Hauts-de-France
+1375,2024-10-16,repeat,Amiens,Hauts-de-France
+1376,2024-10-03,new,Metz,Grand Est
+1377,2025-04-08,repeat,Caen,Normandie
+1378,2025-02-24,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+1379,2024-09-27,new,Lille,Hauts-de-France
+1380,2024-11-28,new,Dijon,Bourgogne-Franche-Comté
+1381,2024-07-08,new,Marseille,Provence-Alpes-Côte d'Azur
+1382,2025-05-20,repeat,Nîmes,Occitanie
+1383,2025-06-04,repeat,Lorient,Bretagne
+1384,2025-06-22,repeat,Metz,Grand Est
+1385,2025-05-09,new,Belfort,Bourgogne-Franche-Comté
+1386,2024-08-08,new,Angers,Pays de la Loire
+1387,2024-06-19,repeat,Montreuil,Île-de-France
+1388,2025-01-15,repeat,Lorient,Bretagne
+1389,2025-05-26,new,Nantes,Pays de la Loire
+1390,2024-08-09,new,Bourges,Centre-Val de Loire
+1391,2024-06-03,new,Limoges,Nouvelle-Aquitaine
+1392,2025-04-14,new,Paris,Île-de-France
+1393,2024-07-01,new,Saint-Étienne,Auvergne-Rhône-Alpes
+1394,2024-11-11,repeat,Avignon,Provence-Alpes-Côte d'Azur
+1395,2025-02-23,repeat,Saint-Denis,Île-de-France
+1396,2024-09-02,repeat,Caen,Normandie
+1397,2024-07-04,repeat,Cholet,Pays de la Loire
+1398,2025-03-31,new,Grenoble,Auvergne-Rhône-Alpes
+1399,2025-02-04,new,Cherbourg,Normandie
+1400,2025-06-25,repeat,Limoges,Nouvelle-Aquitaine
+1401,2024-10-14,repeat,Rouen,Normandie
+1402,2024-06-25,new,Mulhouse,Grand Est
+1403,2025-03-17,repeat,Nancy,Grand Est
+1404,2024-12-23,repeat,Orléans,Centre-Val de Loire
+1405,2024-08-24,new,Toulouse,Occitanie
+1406,2025-04-05,new,Vannes,Bretagne
+1407,2024-08-20,repeat,Lorient,Bretagne
+1408,2024-09-11,repeat,Lyon,Auvergne-Rhône-Alpes
+1409,2024-07-07,new,Bordeaux,Nouvelle-Aquitaine
+1410,2024-11-05,new,Tourcoing,Hauts-de-France
+1411,2024-11-13,repeat,Bourges,Centre-Val de Loire
+1412,2024-12-20,new,Strasbourg,Grand Est
+1413,2025-03-07,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+1414,2025-05-24,repeat,Tourcoing,Hauts-de-France
+1415,2024-07-25,new,Rennes,Bretagne
+1416,2024-06-22,new,Béziers,Occitanie
+1417,2024-06-08,repeat,Le Havre,Normandie
+1418,2024-07-27,new,Strasbourg,Grand Est
+1419,2025-02-15,new,Saint-Étienne,Auvergne-Rhône-Alpes
+1420,2025-03-14,repeat,Boulogne-Billancourt,Île-de-France
+1421,2025-04-06,new,Roubaix,Hauts-de-France
+1422,2024-09-05,repeat,Le Havre,Normandie
+1423,2024-09-29,new,Metz,Grand Est
+1424,2024-12-08,repeat,Lorient,Bretagne
+1425,2024-06-25,new,Nevers,Bourgogne-Franche-Comté
+1426,2025-01-27,repeat,La Rochelle,Nouvelle-Aquitaine
+1427,2025-06-23,repeat,Lille,Hauts-de-France
+1428,2024-10-21,new,Lorient,Bretagne
+1429,2025-03-24,repeat,Nancy,Grand Est
+1430,2024-12-15,repeat,Dunkerque,Hauts-de-France
+1431,2024-07-21,repeat,Bourges,Centre-Val de Loire
+1432,2025-01-16,repeat,Rouen,Normandie
+1433,2024-09-27,repeat,Metz,Grand Est
+1434,2024-06-14,new,Tours,Centre-Val de Loire
+1435,2025-02-06,repeat,Le Mans,Pays de la Loire
+1436,2025-05-05,new,Villeurbanne,Auvergne-Rhône-Alpes
+1437,2024-10-14,repeat,Dijon,Bourgogne-Franche-Comté
+1438,2024-11-01,repeat,Caen,Normandie
+1439,2025-05-18,new,Lille,Hauts-de-France
+1440,2025-04-17,new,Bordeaux,Nouvelle-Aquitaine
+1441,2025-03-09,repeat,Brest,Bretagne
+1442,2024-09-07,repeat,Boulogne-Billancourt,Île-de-France
+1443,2025-05-25,repeat,Lorient,Bretagne
+1444,2024-07-31,new,Dunkerque,Hauts-de-France
+1445,2025-02-02,repeat,Dijon,Bourgogne-Franche-Comté
+1446,2024-06-12,new,Vannes,Bretagne
+1447,2025-02-09,new,Villeurbanne,Auvergne-Rhône-Alpes
+1448,2024-09-18,new,Dijon,Bourgogne-Franche-Comté
+1449,2024-11-25,new,Strasbourg,Grand Est
+1450,2024-10-15,repeat,Chartres,Centre-Val de Loire
+1451,2024-08-08,repeat,Saint-Denis,Île-de-France
+1452,2025-02-01,repeat,Nice,Provence-Alpes-Côte d'Azur
+1453,2025-05-14,new,Roubaix,Hauts-de-France
+1454,2025-06-13,repeat,Béziers,Occitanie
+1455,2024-08-15,repeat,Nice,Provence-Alpes-Côte d'Azur
+1456,2025-03-10,new,Quimper,Bretagne
+1457,2025-02-17,repeat,Amiens,Hauts-de-France
+1458,2024-10-14,repeat,Orléans,Centre-Val de Loire
+1459,2024-06-08,repeat,Le Mans,Pays de la Loire
+1460,2025-02-27,repeat,Tours,Centre-Val de Loire
+1461,2025-06-08,repeat,Montpellier,Occitanie
+1462,2025-02-05,new,Boulogne-Billancourt,Île-de-France
+1463,2024-11-19,repeat,Bourges,Centre-Val de Loire
+1464,2024-12-24,new,Pau,Nouvelle-Aquitaine
+1465,2024-08-18,repeat,Le Mans,Pays de la Loire
+1466,2025-03-23,repeat,Avignon,Provence-Alpes-Côte d'Azur
+1467,2025-03-22,repeat,Metz,Grand Est
+1468,2024-07-28,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+1469,2025-05-12,repeat,Bordeaux,Nouvelle-Aquitaine
+1470,2024-09-15,new,Le Mans,Pays de la Loire
+1471,2025-06-23,repeat,Metz,Grand Est
+1472,2024-10-29,repeat,Reims,Grand Est
+1473,2024-08-10,repeat,Lille,Hauts-de-France
+1474,2024-10-17,repeat,Nantes,Pays de la Loire
+1475,2024-11-21,new,Montreuil,Île-de-France
+1476,2024-06-28,new,Quimper,Bretagne
+1477,2025-01-14,repeat,Toulouse,Occitanie
+1478,2025-01-22,repeat,Toulouse,Occitanie
+1479,2025-03-19,new,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+1480,2024-06-12,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+1481,2024-12-31,repeat,Toulouse,Occitanie
+1482,2024-06-21,new,Chartres,Centre-Val de Loire
+1483,2025-03-04,repeat,Paris,Île-de-France
+1484,2024-06-22,repeat,Tours,Centre-Val de Loire
+1485,2025-05-26,repeat,Bourges,Centre-Val de Loire
+1486,2025-03-04,repeat,Annecy,Auvergne-Rhône-Alpes
+1487,2024-12-17,repeat,Le Havre,Normandie
+1488,2024-11-21,repeat,Vannes,Bretagne
+1489,2024-07-22,new,Saint-Étienne,Auvergne-Rhône-Alpes
+1490,2024-09-23,new,Roubaix,Hauts-de-France
+1491,2025-05-09,repeat,Caen,Normandie
+1492,2025-05-23,repeat,Cherbourg,Normandie
+1493,2024-06-01,new,Angers,Pays de la Loire
+1494,2025-01-21,repeat,Argenteuil,Île-de-France
+1495,2025-03-11,new,Boulogne-Billancourt,Île-de-France
+1496,2025-01-30,repeat,Cherbourg,Normandie
+1497,2024-07-03,new,Bourges,Centre-Val de Loire
+1498,2024-08-25,repeat,Cholet,Pays de la Loire
+1499,2024-09-07,repeat,Lorient,Bretagne
+1500,2025-04-24,new,Le Havre,Normandie
+1501,2024-11-30,repeat,Limoges,Nouvelle-Aquitaine
+1502,2024-12-09,repeat,Toulon,Provence-Alpes-Côte d'Azur
+1503,2025-06-04,new,Nice,Provence-Alpes-Côte d'Azur
+1504,2025-02-07,new,Lyon,Auvergne-Rhône-Alpes
+1505,2025-05-21,new,Dunkerque,Hauts-de-France
+1506,2024-11-27,new,Belfort,Bourgogne-Franche-Comté
+1507,2024-07-29,repeat,Mâcon,Bourgogne-Franche-Comté
+1508,2025-06-02,repeat,Toulon,Provence-Alpes-Côte d'Azur
+1509,2024-11-28,repeat,Nancy,Grand Est
+1510,2024-08-11,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+1511,2024-09-28,new,Dijon,Bourgogne-Franche-Comté
+1512,2024-06-21,new,Toulon,Provence-Alpes-Côte d'Azur
+1513,2024-12-02,repeat,Amiens,Hauts-de-France
+1514,2025-05-03,new,Dijon,Bourgogne-Franche-Comté
+1515,2025-06-03,new,Orléans,Centre-Val de Loire
+1516,2025-06-03,repeat,Chartres,Centre-Val de Loire
+1517,2024-07-20,new,Montreuil,Île-de-France
+1518,2024-10-29,repeat,Montreuil,Île-de-France
+1519,2024-06-12,new,Rennes,Bretagne
+1520,2025-05-03,repeat,Le Havre,Normandie
+1521,2024-10-20,repeat,Pau,Nouvelle-Aquitaine
+1522,2025-02-04,repeat,Montreuil,Île-de-France
+1523,2025-03-09,new,Besançon,Bourgogne-Franche-Comté
+1524,2024-11-17,repeat,Le Mans,Pays de la Loire
+1525,2024-09-29,repeat,Avignon,Provence-Alpes-Côte d'Azur
+1526,2025-06-15,repeat,Saint-Nazaire,Pays de la Loire
+1527,2025-06-16,repeat,Roubaix,Hauts-de-France
+1528,2024-09-23,repeat,Saint-Denis,Île-de-France
+1529,2024-12-06,new,Pau,Nouvelle-Aquitaine
+1530,2025-06-19,repeat,Dunkerque,Hauts-de-France
+1531,2024-06-02,repeat,Strasbourg,Grand Est
+1532,2024-11-10,repeat,Nancy,Grand Est
+1533,2024-07-10,new,Saint-Nazaire,Pays de la Loire
+1534,2024-12-18,repeat,Cherbourg,Normandie
+1535,2024-06-10,repeat,Grenoble,Auvergne-Rhône-Alpes
+1536,2024-11-08,new,Le Havre,Normandie
+1537,2024-08-26,new,Dijon,Bourgogne-Franche-Comté
+1538,2024-12-28,new,Chartres,Centre-Val de Loire
+1539,2025-06-28,repeat,Vannes,Bretagne
+1540,2025-04-12,new,Le Havre,Normandie
+1541,2025-04-30,repeat,Lorient,Bretagne
+1542,2025-02-06,repeat,Rennes,Bretagne
+1543,2024-06-17,repeat,La Rochelle,Nouvelle-Aquitaine
+1544,2024-08-21,repeat,Montreuil,Île-de-France
+1545,2025-05-31,new,Pau,Nouvelle-Aquitaine
+1546,2024-10-23,new,Brest,Bretagne
+1547,2024-07-11,repeat,Lille,Hauts-de-France
+1548,2025-03-04,new,Reims,Grand Est
+1549,2024-09-26,new,Brest,Bretagne
+1550,2024-09-14,repeat,Bordeaux,Nouvelle-Aquitaine
+1551,2025-06-29,repeat,Lille,Hauts-de-France
+1552,2025-05-05,repeat,La Rochelle,Nouvelle-Aquitaine
+1553,2024-11-08,new,Évreux,Normandie
+1554,2025-06-22,repeat,Marseille,Provence-Alpes-Côte d'Azur
+1555,2025-02-12,new,Le Mans,Pays de la Loire
+1556,2025-03-20,repeat,Annecy,Auvergne-Rhône-Alpes
+1557,2024-06-13,repeat,Bourges,Centre-Val de Loire
+1558,2024-07-18,repeat,Bordeaux,Nouvelle-Aquitaine
+1559,2025-02-05,new,Annecy,Auvergne-Rhône-Alpes
+1560,2025-05-21,repeat,Montpellier,Occitanie
+1561,2025-02-01,new,Bordeaux,Nouvelle-Aquitaine
+1562,2024-07-23,new,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+1563,2024-07-16,repeat,Grenoble,Auvergne-Rhône-Alpes
+1564,2025-04-29,new,Orléans,Centre-Val de Loire
+1565,2024-07-25,repeat,Rennes,Bretagne
+1566,2024-12-22,repeat,La Rochelle,Nouvelle-Aquitaine
+1567,2024-06-15,repeat,Montreuil,Île-de-France
+1568,2024-07-02,repeat,Cholet,Pays de la Loire
+1569,2025-02-20,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+1570,2025-02-27,repeat,Mâcon,Bourgogne-Franche-Comté
+1571,2024-10-13,new,Dijon,Bourgogne-Franche-Comté
+1572,2024-08-24,repeat,Annecy,Auvergne-Rhône-Alpes
+1573,2025-04-17,repeat,Nice,Provence-Alpes-Côte d'Azur
+1574,2024-08-25,repeat,Dunkerque,Hauts-de-France
+1575,2024-12-31,repeat,Blois,Centre-Val de Loire
+1576,2025-06-17,repeat,Angers,Pays de la Loire
+1577,2024-07-29,new,Rennes,Bretagne
+1578,2025-06-06,new,Bordeaux,Nouvelle-Aquitaine
+1579,2024-08-12,repeat,Poitiers,Nouvelle-Aquitaine
+1580,2025-01-10,repeat,Besançon,Bourgogne-Franche-Comté
+1581,2024-10-27,repeat,Poitiers,Nouvelle-Aquitaine
+1582,2025-06-16,repeat,Angers,Pays de la Loire
+1583,2024-09-16,new,Boulogne-Billancourt,Île-de-France
+1584,2024-11-05,repeat,Perpignan,Occitanie
+1585,2025-06-23,repeat,Metz,Grand Est
+1586,2024-12-29,repeat,Cherbourg,Normandie
+1587,2024-12-16,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+1588,2024-09-10,repeat,Paris,Île-de-France
+1589,2025-03-04,repeat,Brest,Bretagne
+1590,2024-06-06,repeat,Belfort,Bourgogne-Franche-Comté
+1591,2024-06-20,repeat,Grenoble,Auvergne-Rhône-Alpes
+1592,2025-01-23,repeat,Poitiers,Nouvelle-Aquitaine
+1593,2024-10-13,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+1594,2025-06-11,repeat,Quimper,Bretagne
+1595,2025-05-22,repeat,Annecy,Auvergne-Rhône-Alpes
+1596,2025-03-09,repeat,Orléans,Centre-Val de Loire
+1597,2025-04-19,repeat,Bordeaux,Nouvelle-Aquitaine
+1598,2025-02-18,new,Lyon,Auvergne-Rhône-Alpes
+1599,2024-07-20,repeat,Toulon,Provence-Alpes-Côte d'Azur
+1600,2025-03-29,repeat,Bourges,Centre-Val de Loire
+1601,2024-08-22,repeat,Limoges,Nouvelle-Aquitaine
+1602,2024-10-06,repeat,Montpellier,Occitanie
+1603,2025-04-19,new,Paris,Île-de-France
+1604,2024-12-29,new,Dunkerque,Hauts-de-France
+1605,2025-05-05,new,Besançon,Bourgogne-Franche-Comté
+1606,2024-08-23,repeat,Le Havre,Normandie
+1607,2025-01-26,repeat,Le Mans,Pays de la Loire
+1608,2024-07-04,repeat,Mâcon,Bourgogne-Franche-Comté
+1609,2025-02-09,repeat,Rouen,Normandie
+1610,2025-03-28,repeat,Brest,Bretagne
+1611,2025-01-17,new,Évreux,Normandie
+1612,2024-09-13,new,La Rochelle,Nouvelle-Aquitaine
+1613,2024-06-13,repeat,Toulouse,Occitanie
+1614,2024-07-18,repeat,Dunkerque,Hauts-de-France
+1615,2025-02-01,repeat,Montreuil,Île-de-France
+1616,2025-06-04,repeat,Montreuil,Île-de-France
+1617,2024-08-21,repeat,Nice,Provence-Alpes-Côte d'Azur
+1618,2025-03-17,new,Nantes,Pays de la Loire
+1619,2025-05-08,repeat,Annecy,Auvergne-Rhône-Alpes
+1620,2024-12-23,repeat,Béziers,Occitanie
+1621,2025-02-19,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+1622,2025-04-18,new,Lille,Hauts-de-France
+1623,2024-09-11,repeat,Caen,Normandie
+1624,2024-09-25,repeat,Boulogne-Billancourt,Île-de-France
+1625,2024-06-01,new,Lille,Hauts-de-France
+1626,2025-06-15,repeat,Évreux,Normandie
+1627,2025-05-28,new,Paris,Île-de-France
+1628,2025-03-29,repeat,Rouen,Normandie
+1629,2024-07-02,repeat,Nantes,Pays de la Loire
+1630,2024-11-24,repeat,Nîmes,Occitanie
+1631,2024-07-11,repeat,Dijon,Bourgogne-Franche-Comté
+1632,2024-06-07,new,Bourges,Centre-Val de Loire
+1633,2025-01-29,new,Vannes,Bretagne
+1634,2025-06-14,new,Roubaix,Hauts-de-France
+1635,2025-05-22,new,Dunkerque,Hauts-de-France
+1636,2025-03-02,repeat,Chartres,Centre-Val de Loire
+1637,2024-07-09,new,Nevers,Bourgogne-Franche-Comté
+1638,2024-09-17,repeat,Reims,Grand Est
+1639,2024-10-05,repeat,Pau,Nouvelle-Aquitaine
+1640,2025-03-28,repeat,Nantes,Pays de la Loire
+1641,2025-04-13,repeat,Saint-Nazaire,Pays de la Loire
+1642,2024-10-30,repeat,Orléans,Centre-Val de Loire
+1643,2024-11-12,repeat,Lyon,Auvergne-Rhône-Alpes
+1644,2024-06-18,new,Évreux,Normandie
+1645,2024-09-22,repeat,Bordeaux,Nouvelle-Aquitaine
+1646,2024-11-25,repeat,Toulouse,Occitanie
+1647,2024-07-17,repeat,Nîmes,Occitanie
+1648,2024-11-26,repeat,Blois,Centre-Val de Loire
+1649,2025-05-03,repeat,Le Mans,Pays de la Loire
+1650,2025-01-16,repeat,Toulouse,Occitanie
+1651,2024-07-02,repeat,Mulhouse,Grand Est
+1652,2024-08-15,repeat,Roubaix,Hauts-de-France
+1653,2024-12-04,repeat,Toulon,Provence-Alpes-Côte d'Azur
+1654,2024-10-21,new,Brest,Bretagne
+1655,2024-10-20,new,Orléans,Centre-Val de Loire
+1656,2024-12-26,repeat,Annecy,Auvergne-Rhône-Alpes
+1657,2025-01-17,repeat,Caen,Normandie
+1658,2025-04-10,new,Quimper,Bretagne
+1659,2024-10-13,repeat,Évreux,Normandie
+1660,2025-04-14,repeat,Paris,Île-de-France
+1661,2024-10-12,repeat,Brest,Bretagne
+1662,2024-06-22,new,Toulon,Provence-Alpes-Côte d'Azur
+1663,2025-01-05,repeat,Angers,Pays de la Loire
+1664,2025-01-18,repeat,Nancy,Grand Est
+1665,2025-06-04,repeat,Lille,Hauts-de-France
+1666,2025-03-14,repeat,Tourcoing,Hauts-de-France
+1667,2025-05-28,repeat,Nancy,Grand Est
+1668,2025-05-24,new,Pau,Nouvelle-Aquitaine
+1669,2025-01-25,repeat,Paris,Île-de-France
+1670,2024-12-25,new,Rouen,Normandie
+1671,2025-01-06,repeat,Avignon,Provence-Alpes-Côte d'Azur
+1672,2025-06-21,repeat,Montpellier,Occitanie
+1673,2025-04-01,repeat,Brest,Bretagne
+1674,2024-07-12,new,Montreuil,Île-de-France
+1675,2025-04-03,repeat,Chartres,Centre-Val de Loire
+1676,2024-08-07,new,Lorient,Bretagne
+1677,2024-11-24,repeat,Avignon,Provence-Alpes-Côte d'Azur
+1678,2024-08-22,repeat,Grenoble,Auvergne-Rhône-Alpes
+1679,2025-02-27,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+1680,2025-05-12,repeat,Montreuil,Île-de-France
+1681,2024-09-23,new,Le Mans,Pays de la Loire
+1682,2024-07-03,repeat,Toulon,Provence-Alpes-Côte d'Azur
+1683,2024-09-26,repeat,Toulon,Provence-Alpes-Côte d'Azur
+1684,2025-02-20,repeat,Metz,Grand Est
+1685,2024-10-08,repeat,Saint-Nazaire,Pays de la Loire
+1686,2024-09-18,repeat,Caen,Normandie
+1687,2024-08-12,repeat,Cherbourg,Normandie
+1688,2024-12-14,repeat,Perpignan,Occitanie
+1689,2024-09-17,repeat,Roubaix,Hauts-de-France
+1690,2025-03-16,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+1691,2024-07-01,repeat,Bourges,Centre-Val de Loire
+1692,2025-02-17,new,Caen,Normandie
+1693,2024-09-02,repeat,Le Mans,Pays de la Loire
+1694,2024-12-10,new,Nice,Provence-Alpes-Côte d'Azur
+1695,2024-09-21,new,Orléans,Centre-Val de Loire
+1696,2025-03-12,repeat,Dijon,Bourgogne-Franche-Comté
+1697,2025-06-08,repeat,Cherbourg,Normandie
+1698,2025-05-28,new,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+1699,2025-01-16,repeat,Le Havre,Normandie
+1700,2024-11-30,repeat,Annecy,Auvergne-Rhône-Alpes
+1701,2025-04-19,repeat,Dijon,Bourgogne-Franche-Comté
+1702,2025-02-25,repeat,Lorient,Bretagne
+1703,2024-08-12,repeat,Rouen,Normandie
+1704,2025-04-20,repeat,Angers,Pays de la Loire
+1705,2024-11-16,new,Le Havre,Normandie
+1706,2024-08-14,new,Dunkerque,Hauts-de-France
+1707,2024-09-20,new,Chartres,Centre-Val de Loire
+1708,2024-09-14,repeat,Tours,Centre-Val de Loire
+1709,2024-12-22,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+1710,2024-09-01,repeat,Nantes,Pays de la Loire
+1711,2024-07-19,repeat,Nevers,Bourgogne-Franche-Comté
+1712,2024-07-19,repeat,Mulhouse,Grand Est
+1713,2025-01-16,new,Le Mans,Pays de la Loire
+1714,2025-03-17,repeat,Blois,Centre-Val de Loire
+1715,2024-10-05,repeat,Dunkerque,Hauts-de-France
+1716,2024-06-14,new,Quimper,Bretagne
+1717,2024-07-21,new,Villeurbanne,Auvergne-Rhône-Alpes
+1718,2025-05-27,repeat,Strasbourg,Grand Est
+1719,2024-12-12,repeat,Tourcoing,Hauts-de-France
+1720,2024-11-26,repeat,Mâcon,Bourgogne-Franche-Comté
+1721,2024-06-15,repeat,Besançon,Bourgogne-Franche-Comté
+1722,2025-03-15,repeat,Lille,Hauts-de-France
+1723,2024-12-26,new,Saint-Denis,Île-de-France
+1724,2024-08-19,repeat,Annecy,Auvergne-Rhône-Alpes
+1725,2024-07-14,repeat,Angers,Pays de la Loire
+1726,2024-10-30,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+1727,2025-04-26,repeat,Brest,Bretagne
+1728,2025-05-07,repeat,Avignon,Provence-Alpes-Côte d'Azur
+1729,2025-01-24,repeat,Cholet,Pays de la Loire
+1730,2025-03-14,repeat,Angers,Pays de la Loire
+1731,2024-07-16,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+1732,2025-01-18,repeat,Angers,Pays de la Loire
+1733,2025-02-18,new,Chartres,Centre-Val de Loire
+1734,2024-08-19,repeat,Montreuil,Île-de-France
+1735,2025-05-13,repeat,Metz,Grand Est
+1736,2024-08-16,repeat,Le Mans,Pays de la Loire
+1737,2024-10-02,new,Marseille,Provence-Alpes-Côte d'Azur
+1738,2025-01-31,repeat,Cholet,Pays de la Loire
+1739,2025-02-07,repeat,Nevers,Bourgogne-Franche-Comté
+1740,2025-03-03,repeat,Boulogne-Billancourt,Île-de-France
+1741,2024-07-15,repeat,Blois,Centre-Val de Loire
+1742,2025-05-01,repeat,Tours,Centre-Val de Loire
+1743,2024-12-27,repeat,Cherbourg,Normandie
+1744,2024-12-03,repeat,Bourges,Centre-Val de Loire
+1745,2025-06-22,repeat,Rouen,Normandie
+1746,2025-03-19,new,Amiens,Hauts-de-France
+1747,2024-07-17,new,Brest,Bretagne
+1748,2025-03-26,repeat,Montpellier,Occitanie
+1749,2024-07-08,repeat,Blois,Centre-Val de Loire
+1750,2024-06-11,repeat,Metz,Grand Est
+1751,2024-11-07,new,Besançon,Bourgogne-Franche-Comté
+1752,2025-06-27,repeat,Limoges,Nouvelle-Aquitaine
+1753,2024-08-08,repeat,Lille,Hauts-de-France
+1754,2025-02-21,new,Orléans,Centre-Val de Loire
+1755,2024-08-08,repeat,Quimper,Bretagne
+1756,2025-03-13,repeat,Caen,Normandie
+1757,2024-12-17,repeat,Avignon,Provence-Alpes-Côte d'Azur
+1758,2025-02-23,new,Bordeaux,Nouvelle-Aquitaine
+1759,2024-08-19,repeat,Vannes,Bretagne
+1760,2025-03-21,new,Lorient,Bretagne
+1761,2025-06-28,new,Chartres,Centre-Val de Loire
+1762,2025-02-18,new,Amiens,Hauts-de-France
+1763,2024-12-12,repeat,La Rochelle,Nouvelle-Aquitaine
+1764,2025-05-30,new,Grenoble,Auvergne-Rhône-Alpes
+1765,2024-06-07,repeat,Perpignan,Occitanie
+1766,2025-03-15,new,Saint-Étienne,Auvergne-Rhône-Alpes
+1767,2025-05-17,new,Mâcon,Bourgogne-Franche-Comté
+1768,2024-06-25,repeat,Pau,Nouvelle-Aquitaine
+1769,2024-11-25,new,Villeurbanne,Auvergne-Rhône-Alpes
+1770,2024-08-20,repeat,Tours,Centre-Val de Loire
+1771,2025-01-10,new,Montreuil,Île-de-France
+1772,2025-02-11,new,Cherbourg,Normandie
+1773,2024-09-28,new,Argenteuil,Île-de-France
+1774,2024-11-29,repeat,Nantes,Pays de la Loire
+1775,2024-09-19,new,Villeurbanne,Auvergne-Rhône-Alpes
+1776,2024-10-24,repeat,Dijon,Bourgogne-Franche-Comté
+1777,2024-08-02,repeat,Cholet,Pays de la Loire
+1778,2025-05-15,repeat,Avignon,Provence-Alpes-Côte d'Azur
+1779,2024-06-04,repeat,Mulhouse,Grand Est
+1780,2025-05-14,repeat,Toulon,Provence-Alpes-Côte d'Azur
+1781,2025-01-12,repeat,La Rochelle,Nouvelle-Aquitaine
+1782,2024-10-09,new,Lorient,Bretagne
+1783,2025-03-12,new,Le Havre,Normandie
+1784,2024-12-18,new,Lyon,Auvergne-Rhône-Alpes
+1785,2024-12-14,new,Nevers,Bourgogne-Franche-Comté
+1786,2024-07-14,new,Mâcon,Bourgogne-Franche-Comté
+1787,2024-11-01,repeat,Dunkerque,Hauts-de-France
+1788,2024-09-03,repeat,Reims,Grand Est
+1789,2024-06-07,repeat,Montpellier,Occitanie
+1790,2024-10-20,new,Nîmes,Occitanie
+1791,2024-07-06,new,Toulouse,Occitanie
+1792,2024-09-10,repeat,Annecy,Auvergne-Rhône-Alpes
+1793,2024-07-07,repeat,Nîmes,Occitanie
+1794,2024-07-10,repeat,Blois,Centre-Val de Loire
+1795,2024-08-18,repeat,Argenteuil,Île-de-France
+1796,2025-06-29,repeat,Nevers,Bourgogne-Franche-Comté
+1797,2024-06-01,repeat,Mulhouse,Grand Est
+1798,2025-02-07,new,Saint-Denis,Île-de-France
+1799,2024-07-26,repeat,Vannes,Bretagne
+1800,2025-05-29,repeat,Reims,Grand Est
+1801,2024-07-07,new,Saint-Denis,Île-de-France
+1802,2025-06-12,repeat,Mulhouse,Grand Est
+1803,2025-01-27,repeat,Quimper,Bretagne
+1804,2024-06-01,repeat,Le Mans,Pays de la Loire
+1805,2025-05-19,new,Chartres,Centre-Val de Loire
+1806,2024-12-23,repeat,Annecy,Auvergne-Rhône-Alpes
+1807,2024-09-12,repeat,Lyon,Auvergne-Rhône-Alpes
+1808,2025-03-30,repeat,Nevers,Bourgogne-Franche-Comté
+1809,2025-06-01,new,Perpignan,Occitanie
+1810,2024-12-08,repeat,Bourges,Centre-Val de Loire
+1811,2024-10-03,repeat,Toulon,Provence-Alpes-Côte d'Azur
+1812,2025-04-07,repeat,Béziers,Occitanie
+1813,2025-02-24,new,Nevers,Bourgogne-Franche-Comté
+1814,2025-05-17,repeat,Poitiers,Nouvelle-Aquitaine
+1815,2025-02-28,repeat,Blois,Centre-Val de Loire
+1816,2024-09-04,new,Montreuil,Île-de-France
+1817,2025-06-03,repeat,Metz,Grand Est
+1818,2024-07-12,repeat,Nice,Provence-Alpes-Côte d'Azur
+1819,2024-09-14,new,Orléans,Centre-Val de Loire
+1820,2024-12-22,repeat,Lorient,Bretagne
+1821,2025-01-09,new,Poitiers,Nouvelle-Aquitaine
+1822,2024-06-07,repeat,Brest,Bretagne
+1823,2025-04-04,repeat,Grenoble,Auvergne-Rhône-Alpes
+1824,2024-10-21,repeat,Grenoble,Auvergne-Rhône-Alpes
+1825,2024-11-08,repeat,Béziers,Occitanie
+1826,2025-04-15,new,Montreuil,Île-de-France
+1827,2024-10-28,repeat,Avignon,Provence-Alpes-Côte d'Azur
+1828,2024-06-19,repeat,Le Havre,Normandie
+1829,2024-08-09,repeat,Poitiers,Nouvelle-Aquitaine
+1830,2025-06-12,repeat,Bordeaux,Nouvelle-Aquitaine
+1831,2024-06-28,repeat,Blois,Centre-Val de Loire
+1832,2024-10-18,new,Béziers,Occitanie
+1833,2024-12-16,new,Annecy,Auvergne-Rhône-Alpes
+1834,2024-12-12,new,Nîmes,Occitanie
+1835,2024-06-02,repeat,Metz,Grand Est
+1836,2024-12-15,new,Tours,Centre-Val de Loire
+1837,2024-10-30,new,Tours,Centre-Val de Loire
+1838,2025-06-18,repeat,Avignon,Provence-Alpes-Côte d'Azur
+1839,2024-08-02,new,Saint-Denis,Île-de-France
+1840,2024-10-18,repeat,Dijon,Bourgogne-Franche-Comté
+1841,2024-11-13,new,Saint-Nazaire,Pays de la Loire
+1842,2024-11-01,new,Nevers,Bourgogne-Franche-Comté
+1843,2025-02-18,repeat,Roubaix,Hauts-de-France
+1844,2024-08-24,new,Amiens,Hauts-de-France
+1845,2024-08-27,repeat,Blois,Centre-Val de Loire
+1846,2025-03-15,repeat,Béziers,Occitanie
+1847,2024-12-15,new,Metz,Grand Est
+1848,2024-11-11,new,Avignon,Provence-Alpes-Côte d'Azur
+1849,2024-08-06,repeat,Caen,Normandie
+1850,2024-08-13,new,Dunkerque,Hauts-de-France
+1851,2024-06-05,new,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+1852,2024-07-07,repeat,Tours,Centre-Val de Loire
+1853,2025-01-06,repeat,Argenteuil,Île-de-France
+1854,2025-05-18,repeat,Rennes,Bretagne
+1855,2024-09-22,repeat,Besançon,Bourgogne-Franche-Comté
+1856,2024-10-08,repeat,Nancy,Grand Est
+1857,2024-07-16,new,Lyon,Auvergne-Rhône-Alpes
+1858,2024-11-01,repeat,Toulon,Provence-Alpes-Côte d'Azur
+1859,2024-06-15,repeat,Saint-Denis,Île-de-France
+1860,2025-05-28,repeat,Évreux,Normandie
+1861,2025-02-21,repeat,Angers,Pays de la Loire
+1862,2025-06-26,new,Nevers,Bourgogne-Franche-Comté
+1863,2025-05-14,new,Saint-Étienne,Auvergne-Rhône-Alpes
+1864,2024-12-04,repeat,Nevers,Bourgogne-Franche-Comté
+1865,2024-12-22,repeat,Chartres,Centre-Val de Loire
+1866,2024-08-15,new,Saint-Nazaire,Pays de la Loire
+1867,2024-11-30,new,Mâcon,Bourgogne-Franche-Comté
+1868,2025-05-22,repeat,Rouen,Normandie
+1869,2024-06-21,repeat,Saint-Denis,Île-de-France
+1870,2025-05-07,repeat,Lille,Hauts-de-France
+1871,2024-10-13,repeat,Nantes,Pays de la Loire
+1872,2025-05-21,new,Tours,Centre-Val de Loire
+1873,2025-06-06,new,Grenoble,Auvergne-Rhône-Alpes
+1874,2025-02-20,repeat,Toulouse,Occitanie
+1875,2025-02-17,repeat,Pau,Nouvelle-Aquitaine
+1876,2024-11-26,new,Marseille,Provence-Alpes-Côte d'Azur
+1877,2025-04-26,new,Belfort,Bourgogne-Franche-Comté
+1878,2025-06-14,repeat,Amiens,Hauts-de-France
+1879,2025-04-02,repeat,Nantes,Pays de la Loire
+1880,2025-02-01,repeat,Mâcon,Bourgogne-Franche-Comté
+1881,2025-01-26,new,Brest,Bretagne
+1882,2025-05-01,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+1883,2024-12-31,repeat,Montpellier,Occitanie
+1884,2025-04-13,repeat,Rouen,Normandie
+1885,2024-12-18,repeat,Poitiers,Nouvelle-Aquitaine
+1886,2024-06-25,repeat,Saint-Denis,Île-de-France
+1887,2024-10-30,repeat,Belfort,Bourgogne-Franche-Comté
+1888,2024-11-23,repeat,Perpignan,Occitanie
+1889,2024-07-26,repeat,Nîmes,Occitanie
+1890,2024-07-11,repeat,Cherbourg,Normandie
+1891,2024-12-28,repeat,Reims,Grand Est
+1892,2024-07-04,repeat,Évreux,Normandie
+1893,2024-09-28,repeat,Mâcon,Bourgogne-Franche-Comté
+1894,2025-03-21,repeat,Reims,Grand Est
+1895,2025-06-15,repeat,Mulhouse,Grand Est
+1896,2025-03-10,repeat,Lille,Hauts-de-France
+1897,2025-06-27,repeat,Amiens,Hauts-de-France
+1898,2025-03-03,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+1899,2024-09-24,repeat,Angers,Pays de la Loire
+1900,2025-02-20,new,Le Mans,Pays de la Loire
+1901,2025-03-04,repeat,Blois,Centre-Val de Loire
+1902,2024-10-25,new,Saint-Denis,Île-de-France
+1903,2024-06-07,new,Saint-Nazaire,Pays de la Loire
+1904,2025-03-05,repeat,Dunkerque,Hauts-de-France
+1905,2024-06-09,new,Saint-Étienne,Auvergne-Rhône-Alpes
+1906,2025-02-04,new,Lyon,Auvergne-Rhône-Alpes
+1907,2024-08-04,new,Nancy,Grand Est
+1908,2025-01-09,new,Blois,Centre-Val de Loire
+1909,2024-12-16,repeat,Caen,Normandie
+1910,2024-06-06,repeat,Montreuil,Île-de-France
+1911,2024-10-21,repeat,Nevers,Bourgogne-Franche-Comté
+1912,2025-01-23,repeat,Metz,Grand Est
+1913,2025-05-01,new,Évreux,Normandie
+1914,2025-05-17,new,Nantes,Pays de la Loire
+1915,2024-12-08,repeat,Bourges,Centre-Val de Loire
+1916,2025-03-14,repeat,Metz,Grand Est
+1917,2024-10-03,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+1918,2024-10-13,repeat,Cholet,Pays de la Loire
+1919,2024-08-16,repeat,Le Havre,Normandie
+1920,2025-01-08,repeat,Paris,Île-de-France
+1921,2024-10-02,repeat,Dijon,Bourgogne-Franche-Comté
+1922,2024-07-04,repeat,Évreux,Normandie
+1923,2025-02-25,new,Nancy,Grand Est
+1924,2025-03-06,repeat,Nancy,Grand Est
+1925,2024-10-20,repeat,Mâcon,Bourgogne-Franche-Comté
+1926,2024-07-01,repeat,Perpignan,Occitanie
+1927,2024-11-15,repeat,Paris,Île-de-France
+1928,2024-11-22,new,Rennes,Bretagne
+1929,2025-02-19,repeat,Angers,Pays de la Loire
+1930,2024-10-03,repeat,Annecy,Auvergne-Rhône-Alpes
+1931,2025-02-24,new,Nevers,Bourgogne-Franche-Comté
+1932,2025-05-10,repeat,Saint-Denis,Île-de-France
+1933,2024-09-02,new,Saint-Étienne,Auvergne-Rhône-Alpes
+1934,2025-06-21,repeat,Boulogne-Billancourt,Île-de-France
+1935,2024-10-31,repeat,Argenteuil,Île-de-France
+1936,2024-09-14,repeat,Le Havre,Normandie
+1937,2024-11-14,new,Boulogne-Billancourt,Île-de-France
+1938,2024-07-08,repeat,Nîmes,Occitanie
+1939,2024-07-20,repeat,Lorient,Bretagne
+1940,2024-11-11,new,Reims,Grand Est
+1941,2025-03-28,repeat,Limoges,Nouvelle-Aquitaine
+1942,2025-05-21,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+1943,2025-02-17,new,Mulhouse,Grand Est
+1944,2024-07-12,repeat,Pau,Nouvelle-Aquitaine
+1945,2025-02-20,repeat,Quimper,Bretagne
+1946,2025-02-06,repeat,Vannes,Bretagne
+1947,2025-04-14,repeat,Lyon,Auvergne-Rhône-Alpes
+1948,2025-04-22,new,Villeurbanne,Auvergne-Rhône-Alpes
+1949,2025-05-09,repeat,Quimper,Bretagne
+1950,2024-11-11,repeat,La Rochelle,Nouvelle-Aquitaine
+1951,2025-03-02,new,Belfort,Bourgogne-Franche-Comté
+1952,2024-09-14,repeat,Boulogne-Billancourt,Île-de-France
+1953,2025-06-29,repeat,Saint-Nazaire,Pays de la Loire
+1954,2024-08-09,repeat,Orléans,Centre-Val de Loire
+1955,2024-06-04,new,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+1956,2024-07-29,repeat,Chartres,Centre-Val de Loire
+1957,2025-04-02,new,Mulhouse,Grand Est
+1958,2024-11-24,repeat,Cherbourg,Normandie
+1959,2024-11-24,repeat,Mulhouse,Grand Est
+1960,2025-06-12,repeat,Le Havre,Normandie
+1961,2025-05-29,new,Pau,Nouvelle-Aquitaine
+1962,2024-10-01,repeat,Le Havre,Normandie
+1963,2024-08-22,new,Saint-Étienne,Auvergne-Rhône-Alpes
+1964,2025-05-01,new,Nevers,Bourgogne-Franche-Comté
+1965,2025-05-23,repeat,Saint-Nazaire,Pays de la Loire
+1966,2024-12-31,repeat,Cholet,Pays de la Loire
+1967,2025-02-03,new,Saint-Étienne,Auvergne-Rhône-Alpes
+1968,2024-09-10,new,Nevers,Bourgogne-Franche-Comté
+1969,2025-04-12,repeat,Perpignan,Occitanie
+1970,2025-02-05,repeat,Blois,Centre-Val de Loire
+1971,2024-12-16,new,Bordeaux,Nouvelle-Aquitaine
+1972,2024-06-24,repeat,Orléans,Centre-Val de Loire
+1973,2025-05-27,repeat,Montpellier,Occitanie
+1974,2025-01-29,repeat,Toulouse,Occitanie
+1975,2024-08-15,repeat,Reims,Grand Est
+1976,2025-01-25,new,Vannes,Bretagne
+1977,2025-02-22,repeat,Reims,Grand Est
+1978,2024-12-25,repeat,Rennes,Bretagne
+1979,2025-03-10,repeat,Avignon,Provence-Alpes-Côte d'Azur
+1980,2025-01-16,repeat,Rouen,Normandie
+1981,2025-06-09,repeat,Besançon,Bourgogne-Franche-Comté
+1982,2024-06-22,new,Quimper,Bretagne
+1983,2024-07-12,new,Blois,Centre-Val de Loire
+1984,2024-08-08,new,Lyon,Auvergne-Rhône-Alpes
+1985,2025-02-27,repeat,Reims,Grand Est
+1986,2025-02-10,repeat,Mâcon,Bourgogne-Franche-Comté
+1987,2025-05-18,repeat,Bordeaux,Nouvelle-Aquitaine
+1988,2025-03-16,new,Dijon,Bourgogne-Franche-Comté
+1989,2024-12-18,repeat,Cherbourg,Normandie
+1990,2025-06-26,repeat,Nice,Provence-Alpes-Côte d'Azur
+1991,2024-09-13,repeat,Quimper,Bretagne
+1992,2025-04-25,new,Avignon,Provence-Alpes-Côte d'Azur
+1993,2024-11-16,new,Limoges,Nouvelle-Aquitaine
+1994,2025-02-11,repeat,Béziers,Occitanie
+1995,2025-03-14,repeat,Nantes,Pays de la Loire
+1996,2025-02-05,new,Pau,Nouvelle-Aquitaine
+1997,2024-07-26,repeat,Tourcoing,Hauts-de-France
+1998,2024-11-22,new,Poitiers,Nouvelle-Aquitaine
+1999,2025-01-08,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+2000,2025-05-01,repeat,Dijon,Bourgogne-Franche-Comté
+2001,2024-11-22,new,Grenoble,Auvergne-Rhône-Alpes
+2002,2025-05-28,repeat,Reims,Grand Est
+2003,2024-11-21,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+2004,2025-01-03,new,Toulon,Provence-Alpes-Côte d'Azur
+2005,2025-04-10,repeat,Strasbourg,Grand Est
+2006,2025-01-16,new,Dunkerque,Hauts-de-France
+2007,2025-06-14,new,Cholet,Pays de la Loire
+2008,2025-02-16,new,Rouen,Normandie
+2009,2024-12-23,new,Orléans,Centre-Val de Loire
+2010,2024-06-10,new,Avignon,Provence-Alpes-Côte d'Azur
+2011,2024-11-11,new,Nevers,Bourgogne-Franche-Comté
+2012,2024-09-26,repeat,Vannes,Bretagne
+2013,2025-03-22,new,Marseille,Provence-Alpes-Côte d'Azur
+2014,2024-08-22,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+2015,2024-08-20,new,Reims,Grand Est
+2016,2024-08-14,new,Argenteuil,Île-de-France
+2017,2024-07-20,new,Pau,Nouvelle-Aquitaine
+2018,2024-10-01,repeat,Dijon,Bourgogne-Franche-Comté
+2019,2025-05-16,repeat,Montreuil,Île-de-France
+2020,2025-04-02,repeat,Roubaix,Hauts-de-France
+2021,2025-03-17,new,Lorient,Bretagne
+2022,2025-04-11,repeat,Cholet,Pays de la Loire
+2023,2024-09-15,new,Nîmes,Occitanie
+2024,2025-05-16,new,Tourcoing,Hauts-de-France
+2025,2024-07-25,repeat,Nîmes,Occitanie
+2026,2024-10-11,repeat,Mâcon,Bourgogne-Franche-Comté
+2027,2025-01-18,repeat,Besançon,Bourgogne-Franche-Comté
+2028,2024-07-11,new,Béziers,Occitanie
+2029,2025-03-15,repeat,Dijon,Bourgogne-Franche-Comté
+2030,2024-10-31,repeat,Le Mans,Pays de la Loire
+2031,2025-04-06,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+2032,2024-12-12,new,Saint-Denis,Île-de-France
+2033,2024-08-11,new,Toulon,Provence-Alpes-Côte d'Azur
+2034,2025-03-17,repeat,Cherbourg,Normandie
+2035,2024-09-08,repeat,Toulouse,Occitanie
+2036,2024-12-11,repeat,Quimper,Bretagne
+2037,2024-06-30,repeat,Dunkerque,Hauts-de-France
+2038,2025-01-30,new,Annecy,Auvergne-Rhône-Alpes
+2039,2025-02-18,repeat,Perpignan,Occitanie
+2040,2024-10-28,repeat,Lyon,Auvergne-Rhône-Alpes
+2041,2025-06-12,new,Lyon,Auvergne-Rhône-Alpes
+2042,2025-05-11,new,Béziers,Occitanie
+2043,2025-03-06,repeat,Reims,Grand Est
+2044,2025-03-09,repeat,Pau,Nouvelle-Aquitaine
+2045,2024-09-08,repeat,Lorient,Bretagne
+2046,2025-02-14,new,Avignon,Provence-Alpes-Côte d'Azur
+2047,2024-08-18,repeat,Avignon,Provence-Alpes-Côte d'Azur
+2048,2024-07-27,new,Brest,Bretagne
+2049,2025-06-29,repeat,Reims,Grand Est
+2050,2025-02-01,repeat,Dijon,Bourgogne-Franche-Comté
+2051,2024-11-17,new,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+2052,2024-09-22,new,Villeurbanne,Auvergne-Rhône-Alpes
+2053,2025-01-24,repeat,Cholet,Pays de la Loire
+2054,2024-06-20,repeat,Lille,Hauts-de-France
+2055,2024-07-08,new,Argenteuil,Île-de-France
+2056,2024-06-13,repeat,Marseille,Provence-Alpes-Côte d'Azur
+2057,2024-12-14,repeat,Rennes,Bretagne
+2058,2025-01-23,new,Cholet,Pays de la Loire
+2059,2024-06-25,repeat,Toulouse,Occitanie
+2060,2025-03-12,repeat,Limoges,Nouvelle-Aquitaine
+2061,2024-08-30,new,Brest,Bretagne
+2062,2025-02-25,repeat,Nevers,Bourgogne-Franche-Comté
+2063,2025-06-22,new,Annecy,Auvergne-Rhône-Alpes
+2064,2025-02-28,repeat,Poitiers,Nouvelle-Aquitaine
+2065,2025-05-14,repeat,Amiens,Hauts-de-France
+2066,2025-06-09,repeat,Roubaix,Hauts-de-France
+2067,2024-12-09,repeat,Mulhouse,Grand Est
+2068,2025-03-04,new,Évreux,Normandie
+2069,2025-05-02,repeat,Strasbourg,Grand Est
+2070,2024-10-19,repeat,Belfort,Bourgogne-Franche-Comté
+2071,2024-09-11,new,Nantes,Pays de la Loire
+2072,2025-06-08,repeat,La Rochelle,Nouvelle-Aquitaine
+2073,2025-03-14,new,Le Havre,Normandie
+2074,2024-08-26,repeat,Montpellier,Occitanie
+2075,2024-11-24,new,Lyon,Auvergne-Rhône-Alpes
+2076,2025-04-10,new,La Rochelle,Nouvelle-Aquitaine
+2077,2025-01-02,new,Reims,Grand Est
+2078,2025-02-12,repeat,Montreuil,Île-de-France
+2079,2025-03-24,repeat,Tours,Centre-Val de Loire
+2080,2025-02-01,repeat,Évreux,Normandie
+2081,2024-12-30,new,Caen,Normandie
+2082,2025-03-23,repeat,Mâcon,Bourgogne-Franche-Comté
+2083,2025-03-14,repeat,Annecy,Auvergne-Rhône-Alpes
+2084,2025-02-04,repeat,Marseille,Provence-Alpes-Côte d'Azur
+2085,2024-10-20,new,Roubaix,Hauts-de-France
+2086,2024-11-07,new,Tourcoing,Hauts-de-France
+2087,2025-06-18,repeat,Paris,Île-de-France
+2088,2024-07-15,new,Saint-Nazaire,Pays de la Loire
+2089,2024-09-14,new,Besançon,Bourgogne-Franche-Comté
+2090,2024-12-12,new,Saint-Nazaire,Pays de la Loire
+2091,2025-04-26,repeat,Béziers,Occitanie
+2092,2024-08-04,repeat,Pau,Nouvelle-Aquitaine
+2093,2024-09-18,repeat,Orléans,Centre-Val de Loire
+2094,2024-06-26,new,Rennes,Bretagne
+2095,2025-03-06,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+2096,2024-09-02,new,Strasbourg,Grand Est
+2097,2024-11-01,repeat,Rennes,Bretagne
+2098,2024-11-22,repeat,Lorient,Bretagne
+2099,2025-05-18,repeat,Nevers,Bourgogne-Franche-Comté
+2100,2024-11-10,new,Caen,Normandie
+2101,2024-07-28,new,Boulogne-Billancourt,Île-de-France
+2102,2024-12-24,repeat,Lille,Hauts-de-France
+2103,2025-06-15,repeat,Perpignan,Occitanie
+2104,2025-01-26,new,Nantes,Pays de la Loire
+2105,2025-06-23,repeat,Chartres,Centre-Val de Loire
+2106,2025-04-28,repeat,Dijon,Bourgogne-Franche-Comté
+2107,2024-06-15,repeat,Paris,Île-de-France
+2108,2025-02-15,repeat,Caen,Normandie
+2109,2024-09-21,new,Nancy,Grand Est
+2110,2025-01-07,new,Toulouse,Occitanie
+2111,2024-09-19,new,Nevers,Bourgogne-Franche-Comté
+2112,2024-10-16,repeat,Le Havre,Normandie
+2113,2025-05-30,new,Bourges,Centre-Val de Loire
+2114,2024-08-21,repeat,Roubaix,Hauts-de-France
+2115,2025-05-11,new,Roubaix,Hauts-de-France
+2116,2024-06-13,new,Dijon,Bourgogne-Franche-Comté
+2117,2024-07-06,repeat,Lille,Hauts-de-France
+2118,2025-05-03,new,Boulogne-Billancourt,Île-de-France
+2119,2025-02-04,new,Montreuil,Île-de-France
+2120,2025-03-22,repeat,Cholet,Pays de la Loire
+2121,2024-08-22,new,Mâcon,Bourgogne-Franche-Comté
+2122,2024-12-29,new,Angers,Pays de la Loire
+2123,2025-03-18,new,Mâcon,Bourgogne-Franche-Comté
+2124,2025-02-03,repeat,Mulhouse,Grand Est
+2125,2024-12-03,repeat,Nevers,Bourgogne-Franche-Comté
+2126,2025-06-14,repeat,Orléans,Centre-Val de Loire
+2127,2025-02-22,new,Toulouse,Occitanie
+2128,2025-05-24,repeat,Grenoble,Auvergne-Rhône-Alpes
+2129,2025-03-15,repeat,Grenoble,Auvergne-Rhône-Alpes
+2130,2025-03-17,repeat,Caen,Normandie
+2131,2024-07-02,new,Lille,Hauts-de-France
+2132,2024-10-20,repeat,Béziers,Occitanie
+2133,2025-05-05,repeat,Quimper,Bretagne
+2134,2024-08-31,repeat,Boulogne-Billancourt,Île-de-France
+2135,2024-07-16,new,Poitiers,Nouvelle-Aquitaine
+2136,2024-10-07,new,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+2137,2024-08-26,new,Metz,Grand Est
+2138,2025-05-31,new,Lille,Hauts-de-France
+2139,2025-05-08,repeat,Roubaix,Hauts-de-France
+2140,2024-12-14,repeat,Blois,Centre-Val de Loire
+2141,2024-06-25,repeat,Amiens,Hauts-de-France
+2142,2025-03-09,new,Montreuil,Île-de-France
+2143,2025-02-01,new,Saint-Denis,Île-de-France
+2144,2025-06-18,new,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+2145,2025-01-07,new,Belfort,Bourgogne-Franche-Comté
+2146,2024-10-11,repeat,Brest,Bretagne
+2147,2024-12-22,new,Toulouse,Occitanie
+2148,2025-06-21,new,Roubaix,Hauts-de-France
+2149,2025-03-02,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+2150,2025-02-20,repeat,Angers,Pays de la Loire
+2151,2024-09-03,repeat,Chartres,Centre-Val de Loire
+2152,2025-03-20,repeat,Blois,Centre-Val de Loire
+2153,2025-03-23,new,Saint-Étienne,Auvergne-Rhône-Alpes
+2154,2024-10-04,repeat,Rouen,Normandie
+2155,2024-12-08,new,Lyon,Auvergne-Rhône-Alpes
+2156,2024-09-25,new,Cherbourg,Normandie
+2157,2024-09-10,repeat,Pau,Nouvelle-Aquitaine
+2158,2024-06-11,new,Le Mans,Pays de la Loire
+2159,2024-09-21,repeat,Tours,Centre-Val de Loire
+2160,2025-01-05,new,Villeurbanne,Auvergne-Rhône-Alpes
+2161,2024-06-01,repeat,Poitiers,Nouvelle-Aquitaine
+2162,2024-09-20,repeat,Nevers,Bourgogne-Franche-Comté
+2163,2025-05-14,repeat,Nancy,Grand Est
+2164,2025-01-20,repeat,Toulouse,Occitanie
+2165,2025-01-26,repeat,Limoges,Nouvelle-Aquitaine
+2166,2024-11-06,new,Montpellier,Occitanie
+2167,2025-02-22,repeat,Lyon,Auvergne-Rhône-Alpes
+2168,2024-08-14,repeat,Lorient,Bretagne
+2169,2025-04-19,new,Besançon,Bourgogne-Franche-Comté
+2170,2024-07-16,repeat,Pau,Nouvelle-Aquitaine
+2171,2025-02-14,repeat,Saint-Nazaire,Pays de la Loire
+2172,2024-10-13,repeat,Grenoble,Auvergne-Rhône-Alpes
+2173,2025-03-22,new,Lille,Hauts-de-France
+2174,2025-01-03,repeat,Argenteuil,Île-de-France
+2175,2024-11-26,new,La Rochelle,Nouvelle-Aquitaine
+2176,2024-08-06,new,Nantes,Pays de la Loire
+2177,2025-02-06,repeat,Reims,Grand Est
+2178,2025-06-20,repeat,Roubaix,Hauts-de-France
+2179,2025-04-22,repeat,Reims,Grand Est
+2180,2024-06-24,new,Saint-Étienne,Auvergne-Rhône-Alpes
+2181,2024-10-27,new,Paris,Île-de-France
+2182,2025-05-31,new,Limoges,Nouvelle-Aquitaine
+2183,2024-12-16,repeat,Pau,Nouvelle-Aquitaine
+2184,2025-02-16,repeat,Brest,Bretagne
+2185,2025-05-26,new,Bourges,Centre-Val de Loire
+2186,2025-05-11,new,Quimper,Bretagne
+2187,2024-12-15,new,Annecy,Auvergne-Rhône-Alpes
+2188,2024-11-20,repeat,Grenoble,Auvergne-Rhône-Alpes
+2189,2024-10-12,new,Boulogne-Billancourt,Île-de-France
+2190,2025-03-11,repeat,Quimper,Bretagne
+2191,2024-09-22,repeat,Nantes,Pays de la Loire
+2192,2024-09-07,repeat,Le Mans,Pays de la Loire
+2193,2024-10-19,repeat,Argenteuil,Île-de-France
+2194,2024-08-09,repeat,Dijon,Bourgogne-Franche-Comté
+2195,2025-03-01,new,Chartres,Centre-Val de Loire
+2196,2025-01-29,repeat,Saint-Nazaire,Pays de la Loire
+2197,2024-12-08,repeat,Le Havre,Normandie
+2198,2024-11-01,new,Montpellier,Occitanie
+2199,2025-05-25,repeat,Boulogne-Billancourt,Île-de-France
+2200,2024-06-12,new,Argenteuil,Île-de-France
+2201,2025-03-31,new,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+2202,2025-05-22,new,Tourcoing,Hauts-de-France
+2203,2024-11-23,repeat,Lille,Hauts-de-France
+2204,2025-01-03,repeat,Rouen,Normandie
+2205,2025-06-08,repeat,Brest,Bretagne
+2206,2024-08-23,new,Nevers,Bourgogne-Franche-Comté
+2207,2024-12-22,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+2208,2024-12-05,repeat,Annecy,Auvergne-Rhône-Alpes
+2209,2024-09-10,repeat,Strasbourg,Grand Est
+2210,2025-04-19,new,Cherbourg,Normandie
+2211,2025-05-21,new,Paris,Île-de-France
+2212,2025-04-05,new,Cherbourg,Normandie
+2213,2024-08-16,repeat,Évreux,Normandie
+2214,2024-07-05,repeat,Évreux,Normandie
+2215,2025-01-25,repeat,Lille,Hauts-de-France
+2216,2024-06-23,repeat,Cherbourg,Normandie
+2217,2025-02-21,repeat,Chartres,Centre-Val de Loire
+2218,2024-12-26,repeat,Montpellier,Occitanie
+2219,2025-02-17,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+2220,2025-01-19,new,Nancy,Grand Est
+2221,2024-11-14,new,Toulouse,Occitanie
+2222,2024-08-19,repeat,Mulhouse,Grand Est
+2223,2024-09-29,repeat,Marseille,Provence-Alpes-Côte d'Azur
+2224,2024-12-24,new,Reims,Grand Est
+2225,2025-02-12,repeat,Annecy,Auvergne-Rhône-Alpes
+2226,2025-04-04,repeat,Lyon,Auvergne-Rhône-Alpes
+2227,2025-03-30,repeat,Caen,Normandie
+2228,2025-06-19,repeat,Pau,Nouvelle-Aquitaine
+2229,2024-09-21,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+2230,2024-06-29,repeat,Bourges,Centre-Val de Loire
+2231,2024-10-15,new,Boulogne-Billancourt,Île-de-France
+2232,2025-03-20,repeat,Cholet,Pays de la Loire
+2233,2024-11-20,repeat,Nancy,Grand Est
+2234,2025-04-19,repeat,Poitiers,Nouvelle-Aquitaine
+2235,2025-01-03,repeat,Caen,Normandie
+2236,2025-06-02,new,Amiens,Hauts-de-France
+2237,2025-06-09,repeat,Boulogne-Billancourt,Île-de-France
+2238,2024-06-28,new,Dijon,Bourgogne-Franche-Comté
+2239,2024-11-27,repeat,Lorient,Bretagne
+2240,2025-01-27,repeat,Bordeaux,Nouvelle-Aquitaine
+2241,2024-09-09,repeat,Roubaix,Hauts-de-France
+2242,2024-11-08,repeat,Avignon,Provence-Alpes-Côte d'Azur
+2243,2025-02-23,repeat,Mâcon,Bourgogne-Franche-Comté
+2244,2024-08-29,new,Le Havre,Normandie
+2245,2025-01-24,repeat,Montreuil,Île-de-France
+2246,2025-03-02,new,Montreuil,Île-de-France
+2247,2024-07-06,repeat,Montreuil,Île-de-France
+2248,2024-12-14,new,Toulon,Provence-Alpes-Côte d'Azur
+2249,2024-09-12,repeat,Mâcon,Bourgogne-Franche-Comté
+2250,2025-03-13,repeat,Mulhouse,Grand Est
+2251,2024-08-14,repeat,Vannes,Bretagne
+2252,2025-05-18,new,Orléans,Centre-Val de Loire
+2253,2024-11-17,repeat,Toulon,Provence-Alpes-Côte d'Azur
+2254,2024-08-18,repeat,Angers,Pays de la Loire
+2255,2024-11-20,repeat,Rennes,Bretagne
+2256,2024-11-09,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+2257,2024-11-16,repeat,Caen,Normandie
+2258,2025-01-17,repeat,Toulon,Provence-Alpes-Côte d'Azur
+2259,2024-12-23,repeat,Tourcoing,Hauts-de-France
+2260,2024-07-30,repeat,Lorient,Bretagne
+2261,2024-06-26,repeat,Saint-Nazaire,Pays de la Loire
+2262,2025-03-15,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+2263,2025-01-07,new,Mulhouse,Grand Est
+2264,2024-10-20,repeat,Nevers,Bourgogne-Franche-Comté
+2265,2025-04-15,repeat,Dunkerque,Hauts-de-France
+2266,2024-10-31,repeat,Vannes,Bretagne
+2267,2025-04-10,repeat,Cherbourg,Normandie
+2268,2024-09-29,new,Besançon,Bourgogne-Franche-Comté
+2269,2024-06-29,new,Lille,Hauts-de-France
+2270,2025-06-03,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+2271,2024-11-03,repeat,Dunkerque,Hauts-de-France
+2272,2025-04-09,repeat,Besançon,Bourgogne-Franche-Comté
+2273,2024-09-18,repeat,Perpignan,Occitanie
+2274,2025-02-10,repeat,Orléans,Centre-Val de Loire
+2275,2025-05-11,repeat,Pau,Nouvelle-Aquitaine
+2276,2024-06-17,repeat,Strasbourg,Grand Est
+2277,2025-04-24,repeat,Annecy,Auvergne-Rhône-Alpes
+2278,2025-01-12,repeat,Dijon,Bourgogne-Franche-Comté
+2279,2025-01-26,new,Orléans,Centre-Val de Loire
+2280,2024-12-24,repeat,Orléans,Centre-Val de Loire
+2281,2025-05-11,repeat,Amiens,Hauts-de-France
+2282,2024-06-18,repeat,Limoges,Nouvelle-Aquitaine
+2283,2024-09-11,new,Chartres,Centre-Val de Loire
+2284,2025-05-12,repeat,Bordeaux,Nouvelle-Aquitaine
+2285,2025-03-24,new,Roubaix,Hauts-de-France
+2286,2024-06-07,repeat,Mâcon,Bourgogne-Franche-Comté
+2287,2024-12-21,new,Rouen,Normandie
+2288,2024-12-26,repeat,Toulouse,Occitanie
+2289,2024-11-05,repeat,Tours,Centre-Val de Loire
+2290,2024-09-26,repeat,Avignon,Provence-Alpes-Côte d'Azur
+2291,2025-02-24,new,Toulouse,Occitanie
+2292,2024-08-21,new,Lille,Hauts-de-France
+2293,2025-04-11,new,Mulhouse,Grand Est
+2294,2025-04-13,new,Toulon,Provence-Alpes-Côte d'Azur
+2295,2024-11-11,repeat,Annecy,Auvergne-Rhône-Alpes
+2296,2024-09-20,new,Béziers,Occitanie
+2297,2024-09-20,repeat,Roubaix,Hauts-de-France
+2298,2024-12-08,new,Béziers,Occitanie
+2299,2025-03-11,repeat,Orléans,Centre-Val de Loire
+2300,2024-10-20,repeat,Mâcon,Bourgogne-Franche-Comté
+2301,2025-01-27,new,Toulon,Provence-Alpes-Côte d'Azur
+2302,2024-10-29,repeat,Saint-Nazaire,Pays de la Loire
+2303,2024-09-28,new,Vannes,Bretagne
+2304,2024-06-10,new,Montpellier,Occitanie
+2305,2024-06-02,repeat,Lyon,Auvergne-Rhône-Alpes
+2306,2024-08-29,repeat,Lyon,Auvergne-Rhône-Alpes
+2307,2024-11-08,repeat,Boulogne-Billancourt,Île-de-France
+2308,2025-05-02,repeat,Montpellier,Occitanie
+2309,2025-04-11,repeat,Vannes,Bretagne
+2310,2024-09-14,repeat,Le Havre,Normandie
+2311,2024-09-05,repeat,Blois,Centre-Val de Loire
+2312,2024-08-29,repeat,Poitiers,Nouvelle-Aquitaine
+2313,2024-10-12,new,Besançon,Bourgogne-Franche-Comté
+2314,2024-12-14,new,Brest,Bretagne
+2315,2024-11-20,repeat,Pau,Nouvelle-Aquitaine
+2316,2024-08-25,repeat,Bordeaux,Nouvelle-Aquitaine
+2317,2024-07-22,new,Nantes,Pays de la Loire
+2318,2024-06-05,repeat,Montreuil,Île-de-France
+2319,2024-07-31,new,Lorient,Bretagne
+2320,2025-03-05,repeat,Quimper,Bretagne
+2321,2024-09-04,new,Le Mans,Pays de la Loire
+2322,2024-12-02,repeat,Perpignan,Occitanie
+2323,2025-01-19,repeat,Nîmes,Occitanie
+2324,2025-05-16,new,Toulouse,Occitanie
+2325,2025-05-17,repeat,Metz,Grand Est
+2326,2025-03-21,repeat,Poitiers,Nouvelle-Aquitaine
+2327,2024-06-14,new,Nancy,Grand Est
+2328,2025-01-13,new,Argenteuil,Île-de-France
+2329,2025-04-06,new,Nevers,Bourgogne-Franche-Comté
+2330,2024-06-07,repeat,Angers,Pays de la Loire
+2331,2025-01-03,repeat,Lorient,Bretagne
+2332,2025-05-04,new,Chartres,Centre-Val de Loire
+2333,2024-12-04,repeat,La Rochelle,Nouvelle-Aquitaine
+2334,2024-06-02,new,Strasbourg,Grand Est
+2335,2024-06-05,repeat,Metz,Grand Est
+2336,2024-11-12,new,Amiens,Hauts-de-France
+2337,2024-08-01,repeat,Strasbourg,Grand Est
+2338,2025-02-17,repeat,Nevers,Bourgogne-Franche-Comté
+2339,2025-03-07,repeat,Cherbourg,Normandie
+2340,2024-08-10,repeat,Vannes,Bretagne
+2341,2025-05-17,repeat,Le Havre,Normandie
+2342,2024-11-22,repeat,Vannes,Bretagne
+2343,2024-07-27,repeat,Saint-Nazaire,Pays de la Loire
+2344,2025-03-29,repeat,Quimper,Bretagne
+2345,2025-04-08,repeat,Cherbourg,Normandie
+2346,2025-02-07,repeat,Lorient,Bretagne
+2347,2025-05-03,repeat,Cholet,Pays de la Loire
+2348,2025-03-18,repeat,Angers,Pays de la Loire
+2349,2025-05-14,new,Argenteuil,Île-de-France
+2350,2024-11-18,repeat,Vannes,Bretagne
+2351,2025-03-22,repeat,Tours,Centre-Val de Loire
+2352,2025-06-29,repeat,Roubaix,Hauts-de-France
+2353,2025-03-13,repeat,Nîmes,Occitanie
+2354,2024-07-15,repeat,Lyon,Auvergne-Rhône-Alpes
+2355,2024-12-22,new,Cholet,Pays de la Loire
+2356,2025-01-18,repeat,Nice,Provence-Alpes-Côte d'Azur
+2357,2024-08-08,repeat,Perpignan,Occitanie
+2358,2025-06-15,repeat,Nevers,Bourgogne-Franche-Comté
+2359,2024-08-09,new,Limoges,Nouvelle-Aquitaine
+2360,2024-08-09,new,Vannes,Bretagne
+2361,2025-05-27,new,Rouen,Normandie
+2362,2024-12-01,repeat,Grenoble,Auvergne-Rhône-Alpes
+2363,2024-06-25,repeat,Nice,Provence-Alpes-Côte d'Azur
+2364,2025-01-22,new,Montpellier,Occitanie
+2365,2025-01-24,repeat,Brest,Bretagne
+2366,2024-06-26,repeat,Montreuil,Île-de-France
+2367,2025-06-19,repeat,La Rochelle,Nouvelle-Aquitaine
+2368,2025-01-01,repeat,Annecy,Auvergne-Rhône-Alpes
+2369,2025-01-07,repeat,Tourcoing,Hauts-de-France
+2370,2024-12-22,new,Boulogne-Billancourt,Île-de-France
+2371,2025-01-27,repeat,Toulon,Provence-Alpes-Côte d'Azur
+2372,2024-09-13,new,Mâcon,Bourgogne-Franche-Comté
+2373,2024-09-22,repeat,Annecy,Auvergne-Rhône-Alpes
+2374,2024-12-19,repeat,Boulogne-Billancourt,Île-de-France
+2375,2025-04-14,new,La Rochelle,Nouvelle-Aquitaine
+2376,2024-06-20,new,Tourcoing,Hauts-de-France
+2377,2025-01-24,repeat,Argenteuil,Île-de-France
+2378,2025-04-14,repeat,Mulhouse,Grand Est
+2379,2024-08-01,repeat,Amiens,Hauts-de-France
+2380,2024-06-06,new,Nice,Provence-Alpes-Côte d'Azur
+2381,2024-10-02,new,Besançon,Bourgogne-Franche-Comté
+2382,2025-01-18,repeat,Bordeaux,Nouvelle-Aquitaine
+2383,2024-07-25,new,Chartres,Centre-Val de Loire
+2384,2024-11-15,repeat,Brest,Bretagne
+2385,2025-01-04,new,Cherbourg,Normandie
+2386,2025-01-22,repeat,Caen,Normandie
+2387,2024-09-17,new,Caen,Normandie
+2388,2024-11-05,new,Saint-Étienne,Auvergne-Rhône-Alpes
+2389,2025-04-03,repeat,Toulon,Provence-Alpes-Côte d'Azur
+2390,2025-06-06,repeat,Poitiers,Nouvelle-Aquitaine
+2391,2025-05-06,new,Lille,Hauts-de-France
+2392,2025-01-09,new,Villeurbanne,Auvergne-Rhône-Alpes
+2393,2024-11-09,new,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+2394,2024-10-10,repeat,Rennes,Bretagne
+2395,2024-07-20,repeat,Strasbourg,Grand Est
+2396,2024-07-12,new,Poitiers,Nouvelle-Aquitaine
+2397,2025-02-27,repeat,Évreux,Normandie
+2398,2024-09-11,repeat,Saint-Denis,Île-de-France
+2399,2024-09-09,repeat,Orléans,Centre-Val de Loire
+2400,2025-06-29,repeat,Pau,Nouvelle-Aquitaine
+2401,2024-08-14,new,Le Mans,Pays de la Loire
+2402,2024-07-29,new,Mâcon,Bourgogne-Franche-Comté
+2403,2024-07-09,new,Toulon,Provence-Alpes-Côte d'Azur
+2404,2025-01-15,repeat,Montpellier,Occitanie
+2405,2025-02-03,repeat,Quimper,Bretagne
+2406,2024-10-22,repeat,Strasbourg,Grand Est
+2407,2024-12-28,new,Lorient,Bretagne
+2408,2025-04-07,repeat,Pau,Nouvelle-Aquitaine
+2409,2025-04-19,new,Toulouse,Occitanie
+2410,2025-06-13,new,Angers,Pays de la Loire
+2411,2025-04-21,repeat,Lille,Hauts-de-France
+2412,2025-01-09,new,Saint-Denis,Île-de-France
+2413,2024-08-10,new,Toulouse,Occitanie
+2414,2024-07-10,repeat,Marseille,Provence-Alpes-Côte d'Azur
+2415,2024-06-22,new,Le Havre,Normandie
+2416,2025-02-18,new,Le Mans,Pays de la Loire
+2417,2025-04-15,new,Montreuil,Île-de-France
+2418,2024-12-18,repeat,Chartres,Centre-Val de Loire
+2419,2024-06-22,repeat,Nancy,Grand Est
+2420,2024-12-28,new,Rouen,Normandie
+2421,2025-06-04,repeat,Pau,Nouvelle-Aquitaine
+2422,2025-01-22,new,Montpellier,Occitanie
+2423,2025-04-15,repeat,Montreuil,Île-de-France
+2424,2025-04-12,repeat,Dijon,Bourgogne-Franche-Comté
+2425,2025-06-03,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+2426,2025-03-31,repeat,Besançon,Bourgogne-Franche-Comté
+2427,2025-03-22,repeat,Lille,Hauts-de-France
+2428,2024-09-01,repeat,Besançon,Bourgogne-Franche-Comté
+2429,2024-06-24,repeat,Orléans,Centre-Val de Loire
+2430,2024-12-21,repeat,Lille,Hauts-de-France
+2431,2024-07-20,repeat,Le Mans,Pays de la Loire
+2432,2025-06-15,repeat,Nancy,Grand Est
+2433,2024-09-23,new,Angers,Pays de la Loire
+2434,2025-05-03,new,Saint-Étienne,Auvergne-Rhône-Alpes
+2435,2024-10-31,repeat,Toulon,Provence-Alpes-Côte d'Azur
+2436,2024-10-06,repeat,Metz,Grand Est
+2437,2025-06-04,repeat,Nevers,Bourgogne-Franche-Comté
+2438,2024-10-22,new,Vannes,Bretagne
+2439,2024-11-01,new,Avignon,Provence-Alpes-Côte d'Azur
+2440,2024-07-12,repeat,Mulhouse,Grand Est
+2441,2025-02-20,repeat,Strasbourg,Grand Est
+2442,2024-09-22,new,Saint-Étienne,Auvergne-Rhône-Alpes
+2443,2025-01-17,repeat,Pau,Nouvelle-Aquitaine
+2444,2025-01-19,repeat,Dijon,Bourgogne-Franche-Comté
+2445,2025-03-11,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+2446,2025-03-21,repeat,Reims,Grand Est
+2447,2024-12-20,repeat,Saint-Denis,Île-de-France
+2448,2024-10-09,repeat,Toulon,Provence-Alpes-Côte d'Azur
+2449,2025-04-26,repeat,Lyon,Auvergne-Rhône-Alpes
+2450,2024-10-01,new,Poitiers,Nouvelle-Aquitaine
+2451,2024-12-17,repeat,Montpellier,Occitanie
+2452,2024-11-06,new,Le Mans,Pays de la Loire
+2453,2025-05-03,new,Mulhouse,Grand Est
+2454,2024-11-18,repeat,Nevers,Bourgogne-Franche-Comté
+2455,2024-10-31,repeat,Brest,Bretagne
+2456,2025-02-27,repeat,Toulouse,Occitanie
+2457,2025-01-24,repeat,Tourcoing,Hauts-de-France
+2458,2024-07-13,repeat,Caen,Normandie
+2459,2024-12-18,repeat,Limoges,Nouvelle-Aquitaine
+2460,2025-03-17,repeat,Lorient,Bretagne
+2461,2025-06-26,new,Cherbourg,Normandie
+2462,2025-02-03,new,La Rochelle,Nouvelle-Aquitaine
+2463,2024-10-24,repeat,Belfort,Bourgogne-Franche-Comté
+2464,2024-08-29,repeat,Boulogne-Billancourt,Île-de-France
+2465,2025-05-10,repeat,Besançon,Bourgogne-Franche-Comté
+2466,2025-04-17,repeat,Le Mans,Pays de la Loire
+2467,2024-09-01,repeat,Nîmes,Occitanie
+2468,2024-08-19,repeat,Toulon,Provence-Alpes-Côte d'Azur
+2469,2025-03-09,repeat,Pau,Nouvelle-Aquitaine
+2470,2024-10-03,new,Belfort,Bourgogne-Franche-Comté
+2471,2024-09-29,new,Avignon,Provence-Alpes-Côte d'Azur
+2472,2024-07-31,new,Le Mans,Pays de la Loire
+2473,2024-09-13,repeat,Strasbourg,Grand Est
+2474,2024-11-16,new,Dunkerque,Hauts-de-France
+2475,2025-03-16,repeat,Toulouse,Occitanie
+2476,2024-10-11,repeat,Saint-Nazaire,Pays de la Loire
+2477,2024-10-08,new,Cholet,Pays de la Loire
+2478,2024-09-21,new,Mâcon,Bourgogne-Franche-Comté
+2479,2024-12-06,repeat,Boulogne-Billancourt,Île-de-France
+2480,2024-08-11,repeat,Cherbourg,Normandie
+2481,2024-12-09,repeat,Tourcoing,Hauts-de-France
+2482,2025-03-05,repeat,Béziers,Occitanie
+2483,2024-06-12,repeat,Nancy,Grand Est
+2484,2024-06-04,repeat,Mulhouse,Grand Est
+2485,2024-06-30,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+2486,2024-12-29,repeat,Cholet,Pays de la Loire
+2487,2025-05-03,new,Pau,Nouvelle-Aquitaine
+2488,2024-06-02,repeat,Argenteuil,Île-de-France
+2489,2025-06-05,repeat,Dunkerque,Hauts-de-France
+2490,2024-07-12,new,Mâcon,Bourgogne-Franche-Comté
+2491,2025-04-28,new,Mulhouse,Grand Est
+2492,2024-12-08,repeat,Nîmes,Occitanie
+2493,2025-02-15,new,Villeurbanne,Auvergne-Rhône-Alpes
+2494,2024-12-19,new,Perpignan,Occitanie
+2495,2024-12-05,repeat,Saint-Denis,Île-de-France
+2496,2025-04-25,repeat,La Rochelle,Nouvelle-Aquitaine
+2497,2025-03-25,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+2498,2024-12-08,repeat,Annecy,Auvergne-Rhône-Alpes
+2499,2024-07-14,repeat,Évreux,Normandie
+2500,2024-07-16,repeat,Roubaix,Hauts-de-France
+2501,2025-04-12,new,Villeurbanne,Auvergne-Rhône-Alpes
+2502,2024-12-26,repeat,Chartres,Centre-Val de Loire
+2503,2024-12-07,repeat,Cherbourg,Normandie
+2504,2025-02-24,repeat,Rouen,Normandie
+2505,2025-05-05,repeat,Argenteuil,Île-de-France
+2506,2025-02-03,repeat,Tours,Centre-Val de Loire
+2507,2025-03-28,repeat,Nice,Provence-Alpes-Côte d'Azur
+2508,2025-03-29,new,Béziers,Occitanie
+2509,2024-10-19,repeat,Pau,Nouvelle-Aquitaine
+2510,2024-09-16,repeat,Vannes,Bretagne
+2511,2025-04-12,repeat,Nîmes,Occitanie
+2512,2024-10-27,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+2513,2025-05-22,repeat,La Rochelle,Nouvelle-Aquitaine
+2514,2024-06-28,new,Metz,Grand Est
+2515,2024-06-23,new,Avignon,Provence-Alpes-Côte d'Azur
+2516,2025-06-01,repeat,Nancy,Grand Est
+2517,2025-02-11,repeat,Blois,Centre-Val de Loire
+2518,2024-10-28,new,Nancy,Grand Est
+2519,2025-03-25,new,Belfort,Bourgogne-Franche-Comté
+2520,2025-02-20,repeat,Lille,Hauts-de-France
+2521,2024-12-27,repeat,Nîmes,Occitanie
+2522,2024-07-09,repeat,Quimper,Bretagne
+2523,2025-04-16,new,Belfort,Bourgogne-Franche-Comté
+2524,2025-05-08,repeat,Paris,Île-de-France
+2525,2024-08-07,new,Lorient,Bretagne
+2526,2025-05-02,repeat,Strasbourg,Grand Est
+2527,2025-05-12,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+2528,2025-01-03,new,Nice,Provence-Alpes-Côte d'Azur
+2529,2025-02-14,repeat,Angers,Pays de la Loire
+2530,2024-10-29,repeat,Vannes,Bretagne
+2531,2024-09-20,repeat,Nancy,Grand Est
+2532,2025-03-12,repeat,Toulon,Provence-Alpes-Côte d'Azur
+2533,2025-05-06,new,La Rochelle,Nouvelle-Aquitaine
+2534,2025-02-13,repeat,Montpellier,Occitanie
+2535,2024-12-19,repeat,Cherbourg,Normandie
+2536,2024-08-02,repeat,Dunkerque,Hauts-de-France
+2537,2024-06-22,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+2538,2024-11-23,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+2539,2024-06-20,repeat,Chartres,Centre-Val de Loire
+2540,2025-01-11,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+2541,2024-10-29,new,Marseille,Provence-Alpes-Côte d'Azur
+2542,2025-03-26,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+2543,2024-09-29,repeat,Perpignan,Occitanie
+2544,2025-01-20,new,Grenoble,Auvergne-Rhône-Alpes
+2545,2024-12-29,new,Brest,Bretagne
+2546,2024-06-02,repeat,Caen,Normandie
+2547,2024-06-29,new,Lyon,Auvergne-Rhône-Alpes
+2548,2024-09-23,new,Évreux,Normandie
+2549,2025-05-14,repeat,Mulhouse,Grand Est
+2550,2024-07-28,new,Saint-Denis,Île-de-France
+2551,2025-03-08,repeat,Béziers,Occitanie
+2552,2025-06-19,repeat,Boulogne-Billancourt,Île-de-France
+2553,2025-04-08,repeat,Metz,Grand Est
+2554,2024-09-04,repeat,Perpignan,Occitanie
+2555,2025-05-24,repeat,Nice,Provence-Alpes-Côte d'Azur
+2556,2024-07-07,repeat,Nice,Provence-Alpes-Côte d'Azur
+2557,2024-12-02,repeat,Le Havre,Normandie
+2558,2025-05-16,repeat,Nancy,Grand Est
+2559,2025-02-08,new,Rouen,Normandie
+2560,2024-11-10,repeat,Dunkerque,Hauts-de-France
+2561,2024-09-24,repeat,Grenoble,Auvergne-Rhône-Alpes
+2562,2024-10-26,repeat,Nantes,Pays de la Loire
+2563,2024-12-18,repeat,Roubaix,Hauts-de-France
+2564,2024-10-04,repeat,Annecy,Auvergne-Rhône-Alpes
+2565,2025-06-17,repeat,Perpignan,Occitanie
+2566,2025-06-03,repeat,Le Havre,Normandie
+2567,2025-05-10,new,Montpellier,Occitanie
+2568,2024-11-14,repeat,Belfort,Bourgogne-Franche-Comté
+2569,2025-02-28,repeat,Dijon,Bourgogne-Franche-Comté
+2570,2025-05-22,repeat,Dijon,Bourgogne-Franche-Comté
+2571,2025-05-02,new,Nîmes,Occitanie
+2572,2024-11-11,new,Villeurbanne,Auvergne-Rhône-Alpes
+2573,2024-07-15,new,Dijon,Bourgogne-Franche-Comté
+2574,2024-06-30,repeat,Nancy,Grand Est
+2575,2025-01-14,repeat,Chartres,Centre-Val de Loire
+2576,2025-02-09,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+2577,2025-05-01,repeat,Besançon,Bourgogne-Franche-Comté
+2578,2024-09-24,repeat,Limoges,Nouvelle-Aquitaine
+2579,2024-08-05,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+2580,2024-10-28,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+2581,2024-10-18,repeat,Roubaix,Hauts-de-France
+2582,2024-07-23,repeat,Nice,Provence-Alpes-Côte d'Azur
+2583,2025-02-20,new,Grenoble,Auvergne-Rhône-Alpes
+2584,2024-12-18,repeat,Brest,Bretagne
+2585,2025-03-12,repeat,Caen,Normandie
+2586,2024-10-17,repeat,Grenoble,Auvergne-Rhône-Alpes
+2587,2024-10-07,repeat,Chartres,Centre-Val de Loire
+2588,2024-12-04,repeat,Grenoble,Auvergne-Rhône-Alpes
+2589,2025-05-12,new,Saint-Nazaire,Pays de la Loire
+2590,2024-06-16,repeat,Caen,Normandie
+2591,2025-04-14,repeat,Limoges,Nouvelle-Aquitaine
+2592,2024-10-24,new,Toulon,Provence-Alpes-Côte d'Azur
+2593,2025-05-03,new,Rouen,Normandie
+2594,2025-04-13,repeat,Nice,Provence-Alpes-Côte d'Azur
+2595,2024-10-16,repeat,Lille,Hauts-de-France
+2596,2025-03-01,repeat,Le Havre,Normandie
+2597,2024-08-02,repeat,Belfort,Bourgogne-Franche-Comté
+2598,2025-05-20,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+2599,2024-11-07,new,Pau,Nouvelle-Aquitaine
+2600,2024-11-27,repeat,Dijon,Bourgogne-Franche-Comté
+2601,2025-03-06,repeat,Montreuil,Île-de-France
+2602,2025-04-20,new,Montpellier,Occitanie
+2603,2024-09-02,repeat,Perpignan,Occitanie
+2604,2025-02-16,repeat,Limoges,Nouvelle-Aquitaine
+2605,2024-11-02,new,Nantes,Pays de la Loire
+2606,2024-10-24,repeat,Montreuil,Île-de-France
+2607,2025-02-27,repeat,Lille,Hauts-de-France
+2608,2024-10-31,repeat,Limoges,Nouvelle-Aquitaine
+2609,2024-10-15,new,Mâcon,Bourgogne-Franche-Comté
+2610,2025-04-26,repeat,Béziers,Occitanie
+2611,2024-07-10,repeat,Toulouse,Occitanie
+2612,2025-02-22,new,Perpignan,Occitanie
+2613,2024-09-06,repeat,Besançon,Bourgogne-Franche-Comté
+2614,2024-06-07,repeat,Metz,Grand Est
+2615,2024-08-05,repeat,Poitiers,Nouvelle-Aquitaine
+2616,2025-01-26,repeat,Lyon,Auvergne-Rhône-Alpes
+2617,2025-03-07,new,Amiens,Hauts-de-France
+2618,2024-06-09,repeat,Montpellier,Occitanie
+2619,2024-06-15,repeat,Marseille,Provence-Alpes-Côte d'Azur
+2620,2025-05-22,repeat,Limoges,Nouvelle-Aquitaine
+2621,2024-06-29,repeat,Blois,Centre-Val de Loire
+2622,2025-05-19,repeat,Dijon,Bourgogne-Franche-Comté
+2623,2024-08-29,repeat,Nancy,Grand Est
+2624,2025-03-19,repeat,Limoges,Nouvelle-Aquitaine
+2625,2024-10-01,repeat,Lille,Hauts-de-France
+2626,2025-05-05,repeat,Reims,Grand Est
+2627,2025-03-03,new,Lille,Hauts-de-France
+2628,2024-11-06,new,Limoges,Nouvelle-Aquitaine
+2629,2024-07-01,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+2630,2025-03-16,new,Blois,Centre-Val de Loire
+2631,2025-01-30,repeat,Amiens,Hauts-de-France
+2632,2024-06-02,new,Strasbourg,Grand Est
+2633,2024-06-04,new,Metz,Grand Est
+2634,2025-04-15,repeat,Tourcoing,Hauts-de-France
+2635,2024-09-11,repeat,Lorient,Bretagne
+2636,2025-02-06,repeat,Poitiers,Nouvelle-Aquitaine
+2637,2024-11-26,repeat,Brest,Bretagne
+2638,2025-05-07,repeat,Nantes,Pays de la Loire
+2639,2025-05-28,new,Limoges,Nouvelle-Aquitaine
+2640,2025-06-28,new,Dunkerque,Hauts-de-France
+2641,2024-07-31,repeat,Argenteuil,Île-de-France
+2642,2025-05-07,repeat,Dunkerque,Hauts-de-France
+2643,2024-09-13,repeat,Lorient,Bretagne
+2644,2025-01-19,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+2645,2024-12-17,new,Dunkerque,Hauts-de-France
+2646,2024-06-08,new,Dunkerque,Hauts-de-France
+2647,2025-06-03,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+2648,2024-07-01,repeat,Dunkerque,Hauts-de-France
+2649,2025-02-27,new,Montpellier,Occitanie
+2650,2025-04-06,repeat,Boulogne-Billancourt,Île-de-France
+2651,2025-04-10,new,Nice,Provence-Alpes-Côte d'Azur
+2652,2024-07-24,repeat,Argenteuil,Île-de-France
+2653,2024-11-24,repeat,Belfort,Bourgogne-Franche-Comté
+2654,2025-04-23,repeat,Chartres,Centre-Val de Loire
+2655,2024-09-28,repeat,Tourcoing,Hauts-de-France
+2656,2024-12-02,repeat,Béziers,Occitanie
+2657,2024-09-16,repeat,Pau,Nouvelle-Aquitaine
+2658,2024-11-30,new,Lille,Hauts-de-France
+2659,2025-05-16,new,Rennes,Bretagne
+2660,2024-11-27,new,Béziers,Occitanie
+2661,2025-01-06,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+2662,2024-11-07,repeat,Perpignan,Occitanie
+2663,2024-11-29,repeat,Besançon,Bourgogne-Franche-Comté
+2664,2024-06-06,repeat,Grenoble,Auvergne-Rhône-Alpes
+2665,2024-09-20,new,Cholet,Pays de la Loire
+2666,2024-11-20,repeat,Toulon,Provence-Alpes-Côte d'Azur
+2667,2025-02-05,repeat,Caen,Normandie
+2668,2024-11-25,repeat,Béziers,Occitanie
+2669,2024-10-12,new,Nancy,Grand Est
+2670,2024-10-31,repeat,Vannes,Bretagne
+2671,2024-09-04,repeat,Roubaix,Hauts-de-France
+2672,2025-05-31,repeat,Lorient,Bretagne
+2673,2024-12-23,repeat,Paris,Île-de-France
+2674,2024-06-06,repeat,Évreux,Normandie
+2675,2024-06-08,new,Montreuil,Île-de-France
+2676,2025-06-19,new,Saint-Nazaire,Pays de la Loire
+2677,2024-08-27,new,Rouen,Normandie
+2678,2025-04-14,new,Rouen,Normandie
+2679,2024-06-23,repeat,Argenteuil,Île-de-France
+2680,2025-05-29,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+2681,2025-05-11,repeat,Mâcon,Bourgogne-Franche-Comté
+2682,2025-01-12,new,Montreuil,Île-de-France
+2683,2024-06-04,repeat,Quimper,Bretagne
+2684,2024-09-10,new,Villeurbanne,Auvergne-Rhône-Alpes
+2685,2024-11-08,new,Quimper,Bretagne
+2686,2024-11-29,repeat,Nevers,Bourgogne-Franche-Comté
+2687,2024-09-26,repeat,Nantes,Pays de la Loire
+2688,2024-06-13,repeat,Dunkerque,Hauts-de-France
+2689,2025-01-19,new,Nevers,Bourgogne-Franche-Comté
+2690,2024-12-24,repeat,Orléans,Centre-Val de Loire
+2691,2024-09-20,new,Pau,Nouvelle-Aquitaine
+2692,2024-06-15,new,Grenoble,Auvergne-Rhône-Alpes
+2693,2025-06-27,repeat,Cholet,Pays de la Loire
+2694,2024-12-07,new,Bourges,Centre-Val de Loire
+2695,2025-03-25,new,Nancy,Grand Est
+2696,2024-11-26,repeat,Le Mans,Pays de la Loire
+2697,2024-06-18,repeat,Montreuil,Île-de-France
+2698,2024-09-30,repeat,Paris,Île-de-France
+2699,2024-10-05,repeat,Mâcon,Bourgogne-Franche-Comté
+2700,2025-04-27,new,Bordeaux,Nouvelle-Aquitaine
+2701,2025-02-13,new,Angers,Pays de la Loire
+2702,2024-09-17,new,Avignon,Provence-Alpes-Côte d'Azur
+2703,2025-06-17,repeat,Dunkerque,Hauts-de-France
+2704,2024-10-05,repeat,Belfort,Bourgogne-Franche-Comté
+2705,2025-06-29,repeat,Saint-Denis,Île-de-France
+2706,2025-06-28,repeat,Bordeaux,Nouvelle-Aquitaine
+2707,2024-08-15,new,Lille,Hauts-de-France
+2708,2024-10-02,repeat,Saint-Nazaire,Pays de la Loire
+2709,2024-12-09,new,Saint-Nazaire,Pays de la Loire
+2710,2025-02-17,repeat,Caen,Normandie
+2711,2024-12-26,repeat,Poitiers,Nouvelle-Aquitaine
+2712,2025-06-17,repeat,Chartres,Centre-Val de Loire
+2713,2025-03-13,repeat,Boulogne-Billancourt,Île-de-France
+2714,2024-08-23,repeat,Toulon,Provence-Alpes-Côte d'Azur
+2715,2024-07-12,new,Saint-Nazaire,Pays de la Loire
+2716,2025-02-27,new,Toulon,Provence-Alpes-Côte d'Azur
+2717,2024-08-02,repeat,Nantes,Pays de la Loire
+2718,2025-04-07,new,Boulogne-Billancourt,Île-de-France
+2719,2024-10-01,repeat,Dunkerque,Hauts-de-France
+2720,2024-10-07,repeat,Toulouse,Occitanie
+2721,2024-06-05,repeat,Lille,Hauts-de-France
+2722,2025-03-04,repeat,Angers,Pays de la Loire
+2723,2024-07-15,new,Vannes,Bretagne
+2724,2025-04-01,repeat,Perpignan,Occitanie
+2725,2024-12-11,repeat,Chartres,Centre-Val de Loire
+2726,2025-04-06,repeat,Nîmes,Occitanie
+2727,2025-01-17,new,Marseille,Provence-Alpes-Côte d'Azur
+2728,2024-07-03,repeat,Poitiers,Nouvelle-Aquitaine
+2729,2025-03-29,new,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+2730,2024-06-28,repeat,Nevers,Bourgogne-Franche-Comté
+2731,2024-12-06,new,Avignon,Provence-Alpes-Côte d'Azur
+2732,2024-08-07,repeat,Bourges,Centre-Val de Loire
+2733,2025-03-24,repeat,Lorient,Bretagne
+2734,2025-05-26,new,Tourcoing,Hauts-de-France
+2735,2025-01-05,new,Tourcoing,Hauts-de-France
+2736,2024-12-25,repeat,Mulhouse,Grand Est
+2737,2025-03-29,new,Saint-Nazaire,Pays de la Loire
+2738,2024-06-03,repeat,Rennes,Bretagne
+2739,2025-05-28,repeat,Nancy,Grand Est
+2740,2024-08-17,repeat,Nevers,Bourgogne-Franche-Comté
+2741,2025-06-23,repeat,Saint-Denis,Île-de-France
+2742,2025-03-18,new,Le Mans,Pays de la Loire
+2743,2025-04-02,new,Cholet,Pays de la Loire
+2744,2025-02-14,new,Caen,Normandie
+2745,2024-12-03,repeat,Évreux,Normandie
+2746,2025-01-12,repeat,Annecy,Auvergne-Rhône-Alpes
+2747,2024-06-19,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+2748,2025-02-01,new,Marseille,Provence-Alpes-Côte d'Azur
+2749,2025-02-02,repeat,Argenteuil,Île-de-France
+2750,2025-05-18,repeat,Perpignan,Occitanie
+2751,2024-12-17,repeat,Béziers,Occitanie
+2752,2024-07-01,repeat,Évreux,Normandie
+2753,2024-09-29,repeat,Caen,Normandie
+2754,2025-02-14,new,Caen,Normandie
+2755,2024-09-03,repeat,Lorient,Bretagne
+2756,2024-09-19,repeat,Limoges,Nouvelle-Aquitaine
+2757,2025-04-20,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+2758,2025-01-17,repeat,Quimper,Bretagne
+2759,2024-12-18,new,Amiens,Hauts-de-France
+2760,2024-10-04,repeat,Nîmes,Occitanie
+2761,2025-03-15,repeat,Mâcon,Bourgogne-Franche-Comté
+2762,2024-09-22,new,Blois,Centre-Val de Loire
+2763,2025-03-18,repeat,Nantes,Pays de la Loire
+2764,2024-06-28,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+2765,2025-05-07,repeat,Metz,Grand Est
+2766,2024-12-14,repeat,Roubaix,Hauts-de-France
+2767,2024-11-20,repeat,Belfort,Bourgogne-Franche-Comté
+2768,2025-01-27,new,Grenoble,Auvergne-Rhône-Alpes
+2769,2025-02-01,repeat,Tours,Centre-Val de Loire
+2770,2024-07-23,repeat,Brest,Bretagne
+2771,2025-03-25,repeat,Saint-Denis,Île-de-France
+2772,2024-09-17,repeat,Le Mans,Pays de la Loire
+2773,2025-05-23,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+2774,2025-04-19,new,Poitiers,Nouvelle-Aquitaine
+2775,2024-10-15,new,Caen,Normandie
+2776,2025-04-15,repeat,Cherbourg,Normandie
+2777,2024-10-19,repeat,Nantes,Pays de la Loire
+2778,2024-07-10,repeat,Tours,Centre-Val de Loire
+2779,2025-06-14,repeat,Belfort,Bourgogne-Franche-Comté
+2780,2025-02-13,repeat,Rennes,Bretagne
+2781,2024-11-27,repeat,Caen,Normandie
+2782,2024-11-04,repeat,Grenoble,Auvergne-Rhône-Alpes
+2783,2024-10-06,repeat,Nancy,Grand Est
+2784,2025-06-22,repeat,Nîmes,Occitanie
+2785,2024-07-24,repeat,Béziers,Occitanie
+2786,2024-10-03,new,Tourcoing,Hauts-de-France
+2787,2024-12-09,repeat,Dijon,Bourgogne-Franche-Comté
+2788,2024-12-06,new,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+2789,2024-12-03,new,Boulogne-Billancourt,Île-de-France
+2790,2024-08-09,new,Saint-Nazaire,Pays de la Loire
+2791,2024-07-28,new,Roubaix,Hauts-de-France
+2792,2024-09-09,repeat,Toulon,Provence-Alpes-Côte d'Azur
+2793,2025-05-27,new,Vannes,Bretagne
+2794,2024-07-15,new,La Rochelle,Nouvelle-Aquitaine
+2795,2025-03-26,repeat,La Rochelle,Nouvelle-Aquitaine
+2796,2025-03-26,repeat,Paris,Île-de-France
+2797,2025-04-16,new,Mâcon,Bourgogne-Franche-Comté
+2798,2025-05-16,repeat,Rouen,Normandie
+2799,2024-09-12,repeat,Annecy,Auvergne-Rhône-Alpes
+2800,2024-08-28,repeat,Lille,Hauts-de-France
+2801,2024-12-01,repeat,Tourcoing,Hauts-de-France
+2802,2024-09-13,new,Saint-Nazaire,Pays de la Loire
+2803,2025-03-17,repeat,Le Mans,Pays de la Loire
+2804,2025-02-06,repeat,Bordeaux,Nouvelle-Aquitaine
+2805,2025-05-11,new,Limoges,Nouvelle-Aquitaine
+2806,2024-07-03,repeat,Nevers,Bourgogne-Franche-Comté
+2807,2025-05-27,repeat,Blois,Centre-Val de Loire
+2808,2024-09-24,repeat,Strasbourg,Grand Est
+2809,2024-12-11,repeat,Mulhouse,Grand Est
+2810,2024-11-20,repeat,Tours,Centre-Val de Loire
+2811,2025-03-27,repeat,Cherbourg,Normandie
+2812,2024-11-13,repeat,Metz,Grand Est
+2813,2025-06-07,repeat,Dijon,Bourgogne-Franche-Comté
+2814,2025-05-22,repeat,Saint-Étienne,Auvergne-Rhône-Alpes
+2815,2025-05-10,repeat,Lyon,Auvergne-Rhône-Alpes
+2816,2024-06-29,repeat,Dunkerque,Hauts-de-France
+2817,2025-05-03,repeat,Nîmes,Occitanie
+2818,2025-04-04,repeat,Orléans,Centre-Val de Loire
+2819,2024-07-11,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+2820,2024-07-13,repeat,Toulon,Provence-Alpes-Côte d'Azur
+2821,2024-07-10,new,Pau,Nouvelle-Aquitaine
+2822,2024-06-05,repeat,Nantes,Pays de la Loire
+2823,2025-01-03,new,Nevers,Bourgogne-Franche-Comté
+2824,2025-06-19,new,Nancy,Grand Est
+2825,2024-11-20,new,Chartres,Centre-Val de Loire
+2826,2024-12-31,repeat,Dunkerque,Hauts-de-France
+2827,2025-06-17,repeat,Paris,Île-de-France
+2828,2024-09-09,repeat,Le Mans,Pays de la Loire
+2829,2025-05-05,repeat,Nice,Provence-Alpes-Côte d'Azur
+2830,2025-01-02,repeat,Metz,Grand Est
+2831,2025-01-11,repeat,Avignon,Provence-Alpes-Côte d'Azur
+2832,2024-10-14,repeat,Pau,Nouvelle-Aquitaine
+2833,2025-01-08,repeat,Limoges,Nouvelle-Aquitaine
+2834,2024-06-29,repeat,Dijon,Bourgogne-Franche-Comté
+2835,2025-03-29,repeat,Le Havre,Normandie
+2836,2024-09-21,repeat,Lille,Hauts-de-France
+2837,2025-05-16,repeat,Angers,Pays de la Loire
+2838,2024-10-23,repeat,Rennes,Bretagne
+2839,2024-07-27,new,Rennes,Bretagne
+2840,2025-03-02,new,Angers,Pays de la Loire
+2841,2024-08-04,repeat,Boulogne-Billancourt,Île-de-France
+2842,2025-03-24,new,Dijon,Bourgogne-Franche-Comté
+2843,2025-06-17,repeat,Dunkerque,Hauts-de-France
+2844,2025-04-04,new,Nice,Provence-Alpes-Côte d'Azur
+2845,2024-06-09,repeat,Saint-Denis,Île-de-France
+2846,2025-01-23,new,Perpignan,Occitanie
+2847,2025-03-01,repeat,Nantes,Pays de la Loire
+2848,2025-04-22,repeat,Marseille,Provence-Alpes-Côte d'Azur
+2849,2024-06-23,new,Lorient,Bretagne
+2850,2024-12-07,repeat,Annecy,Auvergne-Rhône-Alpes
+2851,2024-12-28,new,Blois,Centre-Val de Loire
+2852,2024-08-06,repeat,Le Havre,Normandie
+2853,2024-10-06,repeat,Lorient,Bretagne
+2854,2024-11-21,new,Lille,Hauts-de-France
+2855,2025-04-25,repeat,Pau,Nouvelle-Aquitaine
+2856,2025-06-02,repeat,Bourges,Centre-Val de Loire
+2857,2025-02-03,repeat,Tours,Centre-Val de Loire
+2858,2024-11-03,repeat,Villeurbanne,Auvergne-Rhône-Alpes
+2859,2024-09-09,new,Rouen,Normandie
+2860,2025-06-22,repeat,Le Havre,Normandie
+2861,2025-06-23,new,Toulouse,Occitanie
+2862,2025-05-31,new,Béziers,Occitanie
+2863,2025-04-06,new,Metz,Grand Est
+2864,2024-10-07,new,Vannes,Bretagne
+2865,2025-04-18,repeat,Quimper,Bretagne
+2866,2024-11-09,repeat,Lorient,Bretagne
+2867,2024-10-07,repeat,Reims,Grand Est
+2868,2025-03-21,new,Belfort,Bourgogne-Franche-Comté
+2869,2024-07-02,repeat,Saint-Denis,Île-de-France
+2870,2024-06-20,repeat,Caen,Normandie
+2871,2024-11-24,new,Grenoble,Auvergne-Rhône-Alpes
+2872,2024-11-23,repeat,Lille,Hauts-de-France
+2873,2025-05-19,repeat,Le Havre,Normandie
+2874,2024-07-20,repeat,Perpignan,Occitanie
+2875,2024-07-19,repeat,Blois,Centre-Val de Loire
+2876,2024-07-29,repeat,Avignon,Provence-Alpes-Côte d'Azur
+2877,2024-06-12,repeat,Poitiers,Nouvelle-Aquitaine
+2878,2024-06-29,new,Metz,Grand Est
+2879,2025-02-15,repeat,Le Mans,Pays de la Loire
+2880,2024-11-18,new,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+2881,2025-03-28,repeat,Dunkerque,Hauts-de-France
+2882,2025-06-27,repeat,Rennes,Bretagne
+2883,2025-02-15,repeat,Montpellier,Occitanie
+2884,2024-06-20,repeat,Toulouse,Occitanie
+2885,2024-07-12,repeat,Perpignan,Occitanie
+2886,2025-05-14,repeat,Quimper,Bretagne
+2887,2024-12-25,repeat,Angers,Pays de la Loire
+2888,2025-04-21,repeat,Nancy,Grand Est
+2889,2025-05-04,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+2890,2025-06-01,new,Lorient,Bretagne
+2891,2025-06-10,repeat,Amiens,Hauts-de-France
+2892,2025-01-05,repeat,Reims,Grand Est
+2893,2024-10-13,new,Dunkerque,Hauts-de-France
+2894,2025-06-14,repeat,Mulhouse,Grand Est
+2895,2025-01-02,repeat,Nantes,Pays de la Loire
+2896,2024-06-26,repeat,Limoges,Nouvelle-Aquitaine
+2897,2025-02-09,repeat,Amiens,Hauts-de-France
+2898,2025-01-18,repeat,Brest,Bretagne
+2899,2025-05-19,repeat,Mulhouse,Grand Est
+2900,2025-02-13,repeat,Perpignan,Occitanie
+2901,2024-10-16,new,Nevers,Bourgogne-Franche-Comté
+2902,2025-06-16,new,Évreux,Normandie
+2903,2025-04-12,repeat,Montpellier,Occitanie
+2904,2025-02-04,repeat,Montreuil,Île-de-France
+2905,2024-09-24,new,Bordeaux,Nouvelle-Aquitaine
+2906,2024-10-26,repeat,Limoges,Nouvelle-Aquitaine
+2907,2025-02-19,new,Toulouse,Occitanie
+2908,2024-06-29,repeat,Nice,Provence-Alpes-Côte d'Azur
+2909,2024-09-10,new,Cholet,Pays de la Loire
+2910,2025-03-09,new,Tourcoing,Hauts-de-France
+2911,2024-12-07,new,Quimper,Bretagne
+2912,2024-11-06,repeat,Bordeaux,Nouvelle-Aquitaine
+2913,2024-07-30,repeat,Béziers,Occitanie
+2914,2024-11-22,new,Perpignan,Occitanie
+2915,2025-03-31,repeat,Cholet,Pays de la Loire
+2916,2024-09-13,new,Nantes,Pays de la Loire
+2917,2024-06-03,repeat,Grenoble,Auvergne-Rhône-Alpes
+2918,2025-02-19,repeat,Annecy,Auvergne-Rhône-Alpes
+2919,2025-06-19,repeat,Nice,Provence-Alpes-Côte d'Azur
+2920,2025-01-26,repeat,Belfort,Bourgogne-Franche-Comté
+2921,2024-07-18,new,Mâcon,Bourgogne-Franche-Comté
+2922,2024-10-05,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+2923,2025-05-08,repeat,Boulogne-Billancourt,Île-de-France
+2924,2024-08-31,repeat,Toulon,Provence-Alpes-Côte d'Azur
+2925,2025-01-26,new,Metz,Grand Est
+2926,2024-11-06,repeat,Angers,Pays de la Loire
+2927,2024-08-21,repeat,Belfort,Bourgogne-Franche-Comté
+2928,2025-04-17,repeat,Vannes,Bretagne
+2929,2025-03-20,new,Reims,Grand Est
+2930,2025-02-16,repeat,Lille,Hauts-de-France
+2931,2024-09-02,new,Perpignan,Occitanie
+2932,2024-07-09,repeat,Toulon,Provence-Alpes-Côte d'Azur
+2933,2025-01-14,new,Montpellier,Occitanie
+2934,2025-01-05,repeat,Poitiers,Nouvelle-Aquitaine
+2935,2024-08-14,repeat,Argenteuil,Île-de-France
+2936,2024-06-23,new,Poitiers,Nouvelle-Aquitaine
+2937,2024-07-02,new,Boulogne-Billancourt,Île-de-France
+2938,2025-06-27,new,Villeurbanne,Auvergne-Rhône-Alpes
+2939,2025-04-05,repeat,Toulouse,Occitanie
+2940,2025-05-30,repeat,Boulogne-Billancourt,Île-de-France
+2941,2024-08-16,repeat,Chartres,Centre-Val de Loire
+2942,2025-06-14,new,Besançon,Bourgogne-Franche-Comté
+2943,2024-07-27,repeat,Blois,Centre-Val de Loire
+2944,2024-12-18,repeat,Tours,Centre-Val de Loire
+2945,2025-04-23,repeat,Rouen,Normandie
+2946,2024-10-16,repeat,Dijon,Bourgogne-Franche-Comté
+2947,2024-11-15,repeat,Mulhouse,Grand Est
+2948,2024-07-21,repeat,Saint-Denis,Île-de-France
+2949,2024-07-19,repeat,Argenteuil,Île-de-France
+2950,2025-01-31,new,Nancy,Grand Est
+2951,2025-02-22,new,Nîmes,Occitanie
+2952,2025-04-03,repeat,Toulouse,Occitanie
+2953,2025-01-06,repeat,Orléans,Centre-Val de Loire
+2954,2025-02-10,new,Reims,Grand Est
+2955,2024-06-06,new,Mâcon,Bourgogne-Franche-Comté
+2956,2024-08-03,repeat,Chartres,Centre-Val de Loire
+2957,2025-06-24,repeat,La Rochelle,Nouvelle-Aquitaine
+2958,2024-06-30,new,Le Havre,Normandie
+2959,2025-02-23,repeat,Vannes,Bretagne
+2960,2024-08-09,repeat,Roubaix,Hauts-de-France
+2961,2025-03-10,repeat,Le Havre,Normandie
+2962,2025-03-06,new,Nîmes,Occitanie
+2963,2024-09-01,repeat,Brest,Bretagne
+2964,2024-09-15,repeat,Annecy,Auvergne-Rhône-Alpes
+2965,2025-02-13,new,Toulon,Provence-Alpes-Côte d'Azur
+2966,2024-11-01,repeat,Bourges,Centre-Val de Loire
+2967,2024-08-16,repeat,Saint-Denis,Île-de-France
+2968,2025-03-16,new,Reims,Grand Est
+2969,2024-07-31,repeat,Nancy,Grand Est
+2970,2025-05-04,new,Montreuil,Île-de-France
+2971,2024-12-20,new,Bourges,Centre-Val de Loire
+2972,2024-07-12,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+2973,2025-03-01,new,Dunkerque,Hauts-de-France
+2974,2024-12-22,repeat,Avignon,Provence-Alpes-Côte d'Azur
+2975,2024-09-26,repeat,Quimper,Bretagne
+2976,2024-11-14,new,Toulon,Provence-Alpes-Côte d'Azur
+2977,2024-09-26,new,Brest,Bretagne
+2978,2024-09-12,repeat,Aix-en-Provence,Provence-Alpes-Côte d'Azur
+2979,2024-08-04,repeat,Tourcoing,Hauts-de-France
+2980,2024-10-21,new,Roubaix,Hauts-de-France
+2981,2024-09-07,new,Béziers,Occitanie
+2982,2025-02-25,repeat,Saint-Denis,Île-de-France
+2983,2025-02-25,new,Dunkerque,Hauts-de-France
+2984,2024-12-15,repeat,Vannes,Bretagne
+2985,2025-04-03,repeat,Roubaix,Hauts-de-France
+2986,2025-04-28,repeat,Toulouse,Occitanie
+2987,2025-01-15,new,Nancy,Grand Est
+2988,2025-01-30,new,Vannes,Bretagne
+2989,2024-09-20,repeat,Béziers,Occitanie
+2990,2025-05-19,new,Bordeaux,Nouvelle-Aquitaine
+2991,2024-06-10,new,Limoges,Nouvelle-Aquitaine
+2992,2024-10-16,repeat,Lyon,Auvergne-Rhône-Alpes
+2993,2025-03-12,new,Marseille,Provence-Alpes-Côte d'Azur
+2994,2024-07-02,repeat,Montreuil,Île-de-France
+2995,2024-08-12,repeat,Saint-Nazaire,Pays de la Loire
+2996,2025-01-19,repeat,Rouen,Normandie
+2997,2025-01-07,repeat,Montpellier,Occitanie
+2998,2025-03-19,repeat,Metz,Grand Est
+2999,2025-04-17,new,Rouen,Normandie
+3000,2024-07-21,repeat,Strasbourg,Grand Est
